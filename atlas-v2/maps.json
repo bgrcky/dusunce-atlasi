@@ -1,0 +1,115 @@
+{
+  "version": 1,
+  "maps": [
+    {
+      "id": "west",
+      "title": "Batı",
+      "status": "legacy",
+      "href": "../harita.html"
+    },
+    {
+      "id": "far-east",
+      "title": "Uzak Doğu",
+      "status": "pilot",
+      "periods": [
+        {
+          "id": "fe-1",
+          "title": "Kozmosu ve Düzeni Anlamak",
+          "date": "MÖ 1600–770"
+        },
+        {
+          "id": "fe-2",
+          "title": "İnsanı ve Toplumu Anlamak",
+          "date": "MÖ 770–221"
+        },
+        {
+          "id": "fe-3",
+          "title": "İmparatorluk, Devlet ve Doğa",
+          "date": "MÖ 221 – MS 220"
+        },
+        {
+          "id": "fe-4",
+          "title": "Varlık, Boşluk ve İnanç",
+          "date": "220–589"
+        },
+        {
+          "id": "fe-5",
+          "title": "Zihni ve Hakikati Anlamak",
+          "date": "589–960"
+        },
+        {
+          "id": "fe-6",
+          "title": "Geleneği Yeniden Yorumlamak",
+          "date": "960–1368"
+        },
+        {
+          "id": "fe-7",
+          "title": "Bilinç, Erdem ve İktidar",
+          "date": "1368–1644"
+        },
+        {
+          "id": "fe-8",
+          "title": "Gelenek, Eleştiri ve Değişim",
+          "date": "1644–1840"
+        },
+        {
+          "id": "fe-9",
+          "title": "Modernleşme ve Kimlik",
+          "date": "1840–1945"
+        },
+        {
+          "id": "fe-10",
+          "title": "Modern İnsan ve Küresel Dünya",
+          "date": "1945–Günümüz"
+        }
+      ],
+      "records": [
+        {
+          "id": "fe-cn-shijing",
+          "period": "fe-1",
+          "region": "Çin",
+          "category": "Edebiyat",
+          "title": "Şiirler Kitabı",
+          "original": "Shijing",
+          "author": "Anonim",
+          "date": "MÖ 11–7. yy",
+          "description": "Ritüel, doğa ve toplumsal yaşam.",
+          "verification": "draft"
+        },
+        {
+          "id": "fe-cn-yijing",
+          "period": "fe-1",
+          "region": "Çin",
+          "category": "Felsefe",
+          "title": "Değişimler Kitabı",
+          "original": "Yijing",
+          "author": "Anonim",
+          "date": "Çok dönemli",
+          "description": "Değişim ve kozmik düzen; yorum katmanları daha geç tarihlidir.",
+          "verification": "draft"
+        },
+        {
+          "id": "fe-cn-yinxu",
+          "period": "fe-1",
+          "region": "Çin",
+          "category": "Mimari",
+          "title": "Yinxu",
+          "author": "Shang kültürü",
+          "date": "MÖ 1300–1046 civarı",
+          "description": "Saray ve ritüel mekânları.",
+          "verification": "draft"
+        }
+      ]
+    },
+    {
+      "id": "india",
+      "title": "Hindistan",
+      "status": "planned"
+    },
+    {
+      "id": "middle-east",
+      "title": "Orta Doğu",
+      "status": "planned"
+    }
+  ]
+}
