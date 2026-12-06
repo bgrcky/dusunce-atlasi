@@ -97,7 +97,8 @@
           "author": "Anonim",
           "date": "Çok dönemli",
           "description": "Değişim ve kozmik düzen; yorum katmanları daha geç tarihlidir.",
-          "verification": "draft"
+          "verification": "draft",
+          "priority": "Mutlaka oku"
         },
         {
           "id": "fe-cn-yinxu",
@@ -120,7 +121,8 @@
           "author": "Anonim",
           "date": "Çok dönemli",
           "description": "Yönetim, tarih ve ahlaki meşruiyet.",
-          "verification": "draft"
+          "verification": "draft",
+          "priority": "Önerilen"
         },
         {
           "id": "fe-cn-shang",
@@ -240,7 +242,8 @@
           "author": "Konfüçyüs ve takipçileri",
           "date": "MÖ 5–3. yy",
           "description": "Erdem, ritüel ve insan ilişkileri.",
-          "verification": "draft"
+          "verification": "draft",
+          "priority": "Mutlaka oku"
         },
         {
           "id": "fe-cn-daodejing",
@@ -252,7 +255,8 @@
           "author": "Laozi'ye atfedilir",
           "date": "MÖ 4–3. yy civarı",
           "description": "Dao, doğallık ve eylemsizlik.",
-          "verification": "draft"
+          "verification": "draft",
+          "priority": "Mutlaka oku"
         },
         {
           "id": "fe-cn-mengzi",
@@ -267,7 +271,8 @@
           "verification": "draft",
           "prerequisites": [
             "fe-cn-lunyu"
-          ]
+          ],
+          "priority": "Mutlaka oku"
         },
         {
           "id": "fe-cn-xunzi",
@@ -279,7 +284,8 @@
           "author": "Xunzi",
           "date": "MÖ 3. yy",
           "description": "Eğitim, ritüel ve insan doğası.",
-          "verification": "draft"
+          "verification": "draft",
+          "priority": "Mutlaka oku"
         },
         {
           "id": "fe-cn-mozi",
@@ -291,7 +297,8 @@
           "author": "Mozi ve takipçileri",
           "date": "MÖ 5–3. yy",
           "description": "Ayrım gözetmeyen ilgi ve toplumsal yarar.",
-          "verification": "draft"
+          "verification": "draft",
+          "priority": "Mutlaka oku"
         },
         {
           "id": "fe-cn-zhuangzi",
@@ -306,7 +313,8 @@
           "verification": "draft",
           "prerequisites": [
             "fe-cn-daodejing"
-          ]
+          ],
+          "priority": "Mutlaka oku"
         },
         {
           "id": "fe-cn-hanfeizi",
@@ -318,7 +326,8 @@
           "author": "Han Fei",
           "date": "MÖ 3. yy",
           "description": "Hukuk, yönetim ve iktidar.",
-          "verification": "draft"
+          "verification": "draft",
+          "priority": "Mutlaka oku"
         },
         {
           "id": "fe-cn-sunzi",
@@ -330,7 +339,8 @@
           "author": "Sunzi'ye atfedilir",
           "date": "MÖ 5–3. yy civarı",
           "description": "Strateji ve çatışma.",
-          "verification": "draft"
+          "verification": "draft",
+          "priority": "Önerilen"
         },
         {
           "id": "fe-cn-shangjun",
@@ -342,7 +352,8 @@
           "author": "Shang Yang geleneği",
           "date": "MÖ 4–3. yy",
           "description": "Devlet ve hukuk.",
-          "verification": "draft"
+          "verification": "draft",
+          "priority": "Derinleşme"
         },
         {
           "id": "fe-cn-gongsun",
@@ -354,7 +365,8 @@
           "author": "Gongsun Long'a atfedilir",
           "date": "MÖ 3. yy",
           "description": "Dil ve mantık.",
-          "verification": "draft"
+          "verification": "draft",
+          "priority": "Derinleşme"
         },
         {
           "id": "fe-cn-lushi",
@@ -366,7 +378,8 @@
           "author": "Lü Buwei himayesinde derleme",
           "date": "MÖ 239 civarı",
           "description": "Farklı düşünce okullarının sentezi.",
-          "verification": "draft"
+          "verification": "draft",
+          "priority": "Derinleşme"
         },
         {
           "id": "fe-cn-schools",
