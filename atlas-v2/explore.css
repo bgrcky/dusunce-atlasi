@@ -39,3 +39,26 @@
   margin-top: 8px;
 }
 .node.fe-target { outline: 3px solid var(--gold); outline-offset: 3px; }
+
+.far-east-map #map .period-heading-wrap,
+.far-east-map #map .col-sub-rep {
+  overflow-wrap: anywhere;
+}
+.far-east-map #map .col-progress {
+  min-height: 1.18em;
+}
+.far-east-map #map :is(.node .t, .node .why) {
+  display: block;
+  overflow: visible;
+  overflow-wrap: anywhere;
+}
+.far-east-map #map :is(.node .s, .node .kw, .node .tag-uslup) {
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+.far-east-map #map .node:hover {
+  transform: none;
+}
+@media (max-width: 640px) {
+  .far-east-map #map .period-heading-wrap { padding-bottom: 18px; }
+}
