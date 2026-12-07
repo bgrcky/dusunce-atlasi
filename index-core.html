@@ -317,6 +317,7 @@ function toPositional(raw){
 
 async function main(){
 const {western, akim, doguAkim, olaylar, dogu, eraMusic, eraArch, doguMusic, doguArch, romanLayer, doguRoman, ozetLinks, nedenKavram} = toPositional(await loadRawData());
+const fitContent = document.body.classList.contains('far-east-map');
 
 const flat = [];
 western.forEach((col,ci)=>{
@@ -326,14 +327,16 @@ western.forEach((col,ci)=>{
 });
 const dflat = dogu.map((d,i)=>({col:d[0],eser:d[1],yazar:d[2],donem:d[3],idx:1000+i,section:'east'}));
 
-const COLW=228, GAP_X=64, LEFT=20, TOP=116;
+const COLW=228, GAP_X=64, LEFT=20;
+let TOP=116;
 const NODEH=80, GAP_Y=14;      // standard cards (müzik, roman)
 const NODEH_R=156, GAP_Y_R=18; // main grid + doğu readings (extra neden+kavram rows)
 const NODEH_M=104, GAP_Y_M=14; // mimari cards (extra üslup row + wiki link)
 
 const westColCounts = western.map(c=>c[2].length);
 const westMaxCount = Math.max(...westColCounts);
-let cursorY = TOP + westMaxCount*(NODEH_R+GAP_Y_R) + 20;
+let mainCardHeight = NODEH_R;
+let cursorY;
 
 const mapW = western.length*(COLW+GAP_X)+LEFT;
 const mapEl = document.getElementById('map');
@@ -341,12 +344,31 @@ const mapEl = document.getElementById('map');
 western.forEach((col,ci)=>{
   const x = LEFT+ci*(COLW+GAP_X);
   const h = document.createElement('div');
+  if(fitContent) h.className = 'period-heading-wrap';
   h.style.cssText = 'position:absolute;left:'+x+'px;top:16px;width:'+COLW+'px';
   h.innerHTML = '<div class="col-title">'+col[0]+'</div><div class="col-sub">'+col[1]+'</div>'+
     '<div class="col-akim">'+akim[ci]+'</div><div class="col-olay">'+olaylar[ci]+'</div>'+
     '<div class="col-progress" data-col="'+ci+'"></div>';
   mapEl.appendChild(h);
 });
+
+if(fitContent){
+  await document.fonts?.ready;
+  TOP = 16 + Math.max(...Array.from(mapEl.children, heading => heading.offsetHeight)) + 20;
+}
+cursorY = TOP + westMaxCount*(NODEH_R+GAP_Y_R) + 20;
+
+function fitCardRows(cards, top, height, gap){
+  if(!fitContent || !cards.length) return height;
+  for(const card of cards) card.style.height = 'auto';
+  const measuredHeight = Math.max(height, ...Array.from(cards, card => card.offsetHeight + 2));
+  for(const card of cards){
+    const row = Math.round((parseFloat(card.style.top)-top)/(height+gap));
+    card.style.top = (top+row*(measuredHeight+gap))+'px';
+    card.style.height = measuredHeight+'px';
+  }
+  return measuredHeight;
+}
 
 function addDivider(y){
   const d = document.createElement('div');
@@ -361,7 +383,7 @@ function addSectionTitle(label, y){
   mapEl.appendChild(t);
 }
 function addColumnEraLabels(y, cols, isDogu){
-  cols.forEach(ci=>{
+  const labels = cols.map(ci=>{
     const x = LEFT+ci*(COLW+GAP_X);
     const lab = document.createElement('div');
     lab.className = 'col-sub-rep';
@@ -372,14 +394,16 @@ function addColumnEraLabels(y, cols, isDogu){
       (akimText?'<div class="akim-rep">'+akimText+'</div>':'')+
       (olayText?'<div class="olay-rep">'+olayText+'</div>':'');
     mapEl.appendChild(lab);
+    return lab;
   });
+  return fitContent ? Math.max(86, 20 + Math.max(...labels.map(label => label.offsetHeight)) + 20) : 86;
 }
 
 function westPos(item){
   const x = LEFT+item.col*(COLW+GAP_X);
   const ri = western[item.col][2].findIndex(b=>b[0]===item.eser);
-  const y = TOP+ri*(NODEH_R+GAP_Y_R);
-  return {x,y,w:COLW,h:NODEH_R};
+  const y = TOP+ri*(mainCardHeight+GAP_Y_R);
+  return {x,y,w:COLW,h:mainCardHeight};
 }
 
 let readState = {};
@@ -648,6 +672,10 @@ flat.forEach(item=>{
   renderNode(item.eser, item.eser, item.yazar, p, tierClass, tag, "'"+item.eser+"' hakkında bilgi ver", null, ozetLinks[item.eser]);
 });
 
+if(fitContent){
+  mainCardHeight = fitCardRows(mapEl.querySelectorAll('.node'), TOP, NODEH_R, GAP_Y_R);
+  cursorY = TOP + westMaxCount*(mainCardHeight+GAP_Y_R) + 20;
+}
 addDivider(cursorY); cursorY += 20;
 
 // --- Doğu Düşüncesi (readings) ---
@@ -678,8 +706,7 @@ addDivider(cursorY); cursorY += 20;
 // --- Müzik: 8 per western column + 8 per doğu column (cols 0-3) ---
 const navMuzikY = cursorY;
 addSectionTitle('Müzik — dönem imzaları', cursorY);
-addColumnEraLabels(cursorY+20, [0,1,2,3,4,5,6,7,8,9]);
-cursorY += 86;
+cursorY += addColumnEraLabels(cursorY+20, [0,1,2,3,4,5,6,7,8,9]);
 const muzikTop = cursorY;
 eraMusic.forEach((items,ci)=>{
   items.forEach((it,ri)=>{
@@ -696,15 +723,15 @@ Object.keys(doguMusic).forEach(ci=>{
     renderNode('muzik-dogu:'+it[0]+ci+ri, it[0], it[1], {x,y,w:COLW,h:NODEH}, 'tier-Dogu', '', "'"+it[0]+"' hakkında bilgi ver");
   });
 });
-cursorY = muzikTop + 16*(NODEH+GAP_Y) + 20;
+cursorY = muzikTop + (fitContent ? Math.max(...eraMusic.map(items => items.length)) : 16)*
+  (fitCardRows(mapEl.querySelectorAll('.tier-Muzik'), muzikTop, NODEH, GAP_Y)+GAP_Y) + 20;
 
 addDivider(cursorY); cursorY += 20;
 
 // --- Mimari: 8 per western column + 8 per doğu column (cols 0-3), with üslup tag ---
 const navMimariY = cursorY;
 addSectionTitle('Mimari — dönem imzaları ve üslupları', cursorY);
-addColumnEraLabels(cursorY+20, [0,1,2,3,4,5,6,7,8,9]);
-cursorY += 86;
+cursorY += addColumnEraLabels(cursorY+20, [0,1,2,3,4,5,6,7,8,9]);
 const mimariTop = cursorY;
 eraArch.forEach((items,ci)=>{
   items.forEach((it,ri)=>{
@@ -723,15 +750,15 @@ Object.keys(doguArch).forEach(ci=>{
     renderNode('mimari-dogu:'+it[0]+ci+ri, it[0], it[1], {x,y,w:COLW,h:NODEH_M}, 'tier-Dogu', uslupTag, "'"+it[0]+"' yapısı ve "+it[2]+" üslubu hakkında bilgi ver", it[3]);
   });
 });
-cursorY = mimariTop + 16*(NODEH_M+GAP_Y_M) + 20;
+cursorY = mimariTop + (fitContent ? Math.max(...eraArch.map(items => items.length)) : 16)*
+  (fitCardRows(mapEl.querySelectorAll('.tier-Mimari'), mimariTop, NODEH_M, GAP_Y_M)+GAP_Y_M) + 20;
 
 addDivider(cursorY); cursorY += 20;
 
 // --- Roman ---
 const navRomanY = cursorY;
 addSectionTitle('Roman — dönemin romanları', cursorY);
-addColumnEraLabels(cursorY+20, [0,1,2,3,4,5,6,7,8,9]);
-cursorY += 86;
+cursorY += addColumnEraLabels(cursorY+20, [0,1,2,3,4,5,6,7,8,9]);
 const romanTop = cursorY;
 let romanMaxRows = 0;
 romanLayer.forEach((colBooks,ci)=>{
@@ -751,7 +778,8 @@ Object.keys(doguRoman).forEach(ci=>{
   });
 });
 const doguRomanMax = Math.max(0, ...Object.values(doguRoman).map(a=>a.length));
-cursorY = romanTop + (romanMaxRows+doguRomanMax)*(NODEH_R+GAP_Y_R) + 30;
+cursorY = romanTop + (romanMaxRows+doguRomanMax)*
+  (fitCardRows(mapEl.querySelectorAll('.tier-Roman'), romanTop, NODEH_R, GAP_Y_R)+GAP_Y_R) + 30;
 
 mapEl.style.width = mapW+'px';
 mapEl.style.height = cursorY+'px';
@@ -827,7 +855,9 @@ layerTargets.forEach(([label,y])=>{
   btn.className = 'nav-btn nav-btn-wide';
   btn.textContent = label;
   btn.addEventListener('click', ()=>{
-    window.scrollTo({top: Math.max(0,y-90), behavior:'smooth'});
+    const top = fitContent ? window.scrollY + mapEl.getBoundingClientRect().top +
+      y*(window.__atlasZoom || 1)-20 : y-90;
+    window.scrollTo({top: Math.max(0,top), behavior:'smooth'});
   });
   navLayersEl.appendChild(btn);
 });
