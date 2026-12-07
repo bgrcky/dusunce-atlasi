@@ -574,10 +574,15 @@
           "category": "Felsefe",
           "title": "Chunqiu Fanlu",
           "author": "Dong Zhongshu",
-          "date": "",
-          "description": "",
+          "date": "MÖ 2. yy ve sonrası",
+          "description": "İlkbahar ve Sonbahar Yıllıkları üzerinden hükümdarlık ile kozmik düzeni ilişkilendiren, atfı tartışmalı derleme.",
           "verification": "draft",
-          "priority": "Önerilen"
+          "priority": "Önerilen",
+          "concepts": [
+            "gök",
+            "yönetim",
+            "yin-yang"
+          ]
         },
         {
           "id": "fe-add-3-38",
@@ -586,10 +591,15 @@
           "category": "Felsefe",
           "title": "Shiji",
           "author": "Sima Qian",
-          "date": "",
-          "description": "",
+          "date": "MÖ 1. yy",
+          "description": "Çin tarihini hükümdarlar, kurumlar ve bireylerin yaşamları üzerinden anlatan kapsamlı tarih eseri.",
           "verification": "draft",
-          "priority": "Önerilen"
+          "priority": "Önerilen",
+          "concepts": [
+            "tarih",
+            "biyografi",
+            "iktidar"
+          ]
         },
         {
           "id": "fe-add-3-39",
@@ -666,10 +676,15 @@
           "category": "Felsefe",
           "title": "Huangdi Neijing",
           "author": "Anonim",
-          "date": "",
-          "description": "",
+          "date": "MÖ son yüzyıllar–MS ilk yüzyıllar",
+          "description": "Sağlığı beden, çevre ve kozmik döngüler arasındaki ilişkilerle açıklayan tıp klasiği.",
           "verification": "draft",
-          "priority": "Önerilen"
+          "priority": "Önerilen",
+          "concepts": [
+            "qi",
+            "yin-yang",
+            "sağlık"
+          ]
         },
         {
           "id": "fe-add-3-44",
@@ -678,10 +693,15 @@
           "category": "Felsefe",
           "title": "Matematik Sanatının Dokuz Bölümü",
           "author": "Anonim",
-          "date": "",
-          "description": "",
+          "date": "MS ilk yüzyıllar",
+          "description": "Arazi ölçümü, oranlar ve denklem çözümü için yöntemler sunan matematik klasiği.",
           "verification": "draft",
-          "priority": "Önerilen"
+          "priority": "Önerilen",
+          "concepts": [
+            "hesap",
+            "geometri",
+            "algoritma"
+          ]
         },
         {
           "id": "fe-add-4-45",
@@ -690,10 +710,15 @@
           "category": "Felsefe",
           "title": "Tao Te Ching Yorumu",
           "author": "Wang Bi",
-          "date": "",
-          "description": "",
+          "date": "3. yy",
+          "description": "Dao ile varlıkların ilişkisini yokluk ve temel ilke üzerinden yorumlar.",
           "verification": "draft",
-          "priority": "Önerilen"
+          "priority": "Önerilen",
+          "concepts": [
+            "dao",
+            "wu",
+            "metafizik"
+          ]
         },
         {
           "id": "fe-add-4-46",
@@ -702,10 +727,15 @@
           "category": "Felsefe",
           "title": "Zhuangzi Yorumu",
           "author": "Guo Xiang",
-          "date": "",
-          "description": "",
+          "date": "3–4. yy",
+          "description": "Varlıkların kendiliğinden oluşunu ve kendi doğalarına uygun yaşamalarını vurgular.",
           "verification": "draft",
-          "priority": "Önerilen"
+          "priority": "Önerilen",
+          "concepts": [
+            "kendiliğindenlik",
+            "doğa",
+            "özgürlük"
+          ]
         },
         {
           "id": "fe-add-4-47",
@@ -714,10 +744,15 @@
           "category": "Felsefe",
           "title": "Baopuzi",
           "author": "Ge Hong",
-          "date": "",
-          "description": "",
+          "date": "4. yy",
+          "description": "Ölümsüzlük arayışı, simya ve toplumsal ahlakı ayrı bölümlerde tartışır.",
           "verification": "draft",
-          "priority": "Önerilen"
+          "priority": "Önerilen",
+          "concepts": [
+            "simya",
+            "Taoizm",
+            "ahlak"
+          ]
         },
         {
           "id": "fe-add-4-48",
@@ -726,10 +761,15 @@
           "category": "Felsefe",
           "title": "Ruhun Yok Oluşu Üzerine",
           "author": "Fan Zhen",
-          "date": "",
-          "description": "",
+          "date": "5–6. yy",
+          "description": "Ruhun bedenden bağımsız biçimde yaşamayı sürdürdüğü görüşüne karşı çıkar.",
           "verification": "draft",
-          "priority": "Önerilen"
+          "priority": "Önerilen",
+          "concepts": [
+            "beden",
+            "ruh",
+            "ölüm"
+          ]
         },
         {
           "id": "fe-add-4-49",
@@ -738,10 +778,15 @@
           "category": "Felsefe",
           "title": "Lotus Sutra",
           "author": "Anonim",
-          "date": "",
-          "description": "",
+          "date": "MS ilk yüzyıllar",
+          "description": "Buda olma yolunun geniş kapsamını ve öğretim yöntemlerinin çeşitliliğini anlatır.",
           "verification": "draft",
-          "priority": "Önerilen"
+          "priority": "Önerilen",
+          "concepts": [
+            "tek araç",
+            "bodhisattva",
+            "mahayana"
+          ]
         },
         {
           "id": "fe-add-4-50",
@@ -750,10 +795,15 @@
           "category": "Felsefe",
           "title": "Vimalakirti Sutra",
           "author": "Anonim",
-          "date": "",
-          "description": "",
+          "date": "MS ilk yüzyıllar",
+          "description": "Bir laik uygulayıcının diyaloglarıyla ikiliklerin aşılmasını ve bilgeliği işler.",
           "verification": "draft",
-          "priority": "Önerilen"
+          "priority": "Önerilen",
+          "concepts": [
+            "boşluk",
+            "ikiliksizlik",
+            "laik pratik"
+          ]
         },
         {
           "id": "fe-add-4-51",
@@ -762,10 +812,15 @@
           "category": "Felsefe",
           "title": "Zhao Lun",
           "author": "Sengzhao",
-          "date": "",
-          "description": "",
+          "date": "5. yy",
+          "description": "Madhyamaka düşüncesini Çin felsefesinin diliyle yorumlayan incelemeler.",
           "verification": "draft",
-          "priority": "Önerilen"
+          "priority": "Önerilen",
+          "concepts": [
+            "boşluk",
+            "hareket",
+            "bilgelik"
+          ]
         },
         {
           "id": "fe-add-5-52",
@@ -791,10 +846,15 @@
           "category": "Felsefe",
           "title": "Büyük Sakinlik ve İçgörü",
           "author": "Zhiyi",
-          "date": "",
-          "description": "",
+          "date": "594",
+          "description": "Tiantai meditasyonunun sakinleşme ve kavrayış yöntemlerini sistemleştirir.",
           "verification": "draft",
-          "priority": "Önerilen"
+          "priority": "Önerilen",
+          "concepts": [
+            "meditasyon",
+            "Tiantai",
+            "içgörü"
+          ]
         },
         {
           "id": "fe-add-5-54",
@@ -803,10 +863,14 @@
           "category": "Felsefe",
           "title": "Altın Aslan",
           "author": "Fazang",
-          "date": "",
-          "description": "",
+          "date": "7–8. yy",
+          "description": "Altın ve aslan biçimi benzetmesiyle bütün ile parçaların karşılıklı ilişkisini açıklar.",
           "verification": "draft",
-          "priority": "Önerilen"
+          "priority": "Önerilen",
+          "concepts": [
+            "Huayan",
+            "karşılıklı bağımlılık"
+          ]
         },
         {
           "id": "fe-add-5-55",
@@ -815,10 +879,15 @@
           "category": "Felsefe",
           "title": "Cheng Weishi Lun",
           "author": "Xuanzang",
-          "date": "",
-          "description": "",
+          "date": "659",
+          "description": "Yogācāra geleneğinin bilinç ve deneyim çözümlemelerini sistemleştirir.",
           "verification": "draft",
-          "priority": "Önerilen"
+          "priority": "Önerilen",
+          "concepts": [
+            "bilinç",
+            "Yogācāra",
+            "algı"
+          ]
         },
         {
           "id": "fe-add-5-56",
@@ -827,10 +896,15 @@
           "category": "Felsefe",
           "title": "Yuan Dao",
           "author": "Han Yu",
-          "date": "",
-          "description": "",
+          "date": "9. yy",
+          "description": "Konfüçyüsçü ahlaki geleneği yeniden savunur ve rakip öğretileri eleştirir.",
           "verification": "draft",
-          "priority": "Önerilen"
+          "priority": "Önerilen",
+          "concepts": [
+            "Konfüçyüsçülük",
+            "ahlak",
+            "gelenek"
+          ]
         },
         {
           "id": "fe-add-5-57",
@@ -839,10 +913,15 @@
           "category": "Felsefe",
           "title": "Tian Shuo",
           "author": "Liu Zongyuan",
-          "date": "",
-          "description": "",
+          "date": "9. yy",
+          "description": "Göğün insan davranışlarını ödüllendiren veya cezalandıran bir irade olduğu fikrini sorgular.",
           "verification": "draft",
-          "priority": "Önerilen"
+          "priority": "Önerilen",
+          "concepts": [
+            "doğa",
+            "gök",
+            "nedensellik"
+          ]
         },
         {
           "id": "fe-add-5-58",
@@ -851,10 +930,15 @@
           "category": "Felsefe",
           "title": "Mahayana İnancının Uyanışı Yorumu",
           "author": "Wonhyo",
-          "date": "",
-          "description": "",
+          "date": "7. yy",
+          "description": "Budist öğretilerdeki farklılıkları zihin ve uyanış kavramları üzerinden uzlaştırır.",
           "verification": "draft",
-          "priority": "Önerilen"
+          "priority": "Önerilen",
+          "concepts": [
+            "tek zihin",
+            "uzlaştırma",
+            "mahayana"
+          ]
         },
         {
           "id": "fe-add-5-59",
@@ -863,10 +947,14 @@
           "category": "Felsefe",
           "title": "Dharmadhatu Diyagramı",
           "author": "Uisang",
-          "date": "",
-          "description": "",
+          "date": "668",
+          "description": "Huayan öğretisinin karşılıklı içerilme anlayışını şiirsel bir diyagramla gösterir.",
           "verification": "draft",
-          "priority": "Önerilen"
+          "priority": "Önerilen",
+          "concepts": [
+            "dharmadhatu",
+            "bütünlük"
+          ]
         },
         {
           "id": "fe-add-5-60",
@@ -875,10 +963,15 @@
           "category": "Felsefe",
           "title": "Gyeweon Pilgyeong",
           "author": "Choe Chiwon",
-          "date": "",
-          "description": "",
+          "date": "9. yy",
+          "description": "Tang Çin'indeki görevler sırasında yazılan şiir ve resmi metinleri bir araya getirir.",
           "verification": "draft",
-          "priority": "Önerilen"
+          "priority": "Önerilen",
+          "concepts": [
+            "edebiyat",
+            "diplomasi",
+            "bürokrasi"
+          ]
         },
         {
           "id": "fe-add-5-61",
@@ -887,10 +980,15 @@
           "category": "Felsefe",
           "title": "On Yedi Maddelik Anayasa",
           "author": "Shōtoku",
-          "date": "",
-          "description": "",
+          "date": "604 geleneksel tarih",
+          "description": "Görevlilerin uyum, ahlak ve yönetime bağlılık ilkelerini belirleyen tarihsel metin.",
           "verification": "draft",
-          "priority": "Önerilen"
+          "priority": "Önerilen",
+          "concepts": [
+            "uyum",
+            "yönetim",
+            "Budizm"
+          ]
         },
         {
           "id": "fe-add-5-62",
@@ -899,10 +997,15 @@
           "category": "Felsefe",
           "title": "On Zihin Aşaması",
           "author": "Kūkai",
-          "date": "",
-          "description": "",
+          "date": "830",
+          "description": "Dini ve felsefi yönelimleri Shingon Budizmi açısından aşamalı biçimde sınıflandırır.",
           "verification": "draft",
-          "priority": "Önerilen"
+          "priority": "Önerilen",
+          "concepts": [
+            "Shingon",
+            "zihin",
+            "aydınlanma"
+          ]
         },
         {
           "id": "fe-add-5-63",
@@ -911,10 +1014,15 @@
           "category": "Felsefe",
           "title": "Sange Gakusho Shiki",
           "author": "Saichō",
-          "date": "",
-          "description": "",
+          "date": "818–819",
+          "description": "Tendai keşişlerinin eğitim ve disiplinine ilişkin kurallar önerir.",
           "verification": "draft",
-          "priority": "Önerilen"
+          "priority": "Önerilen",
+          "concepts": [
+            "Tendai",
+            "eğitim",
+            "manastır"
+          ]
         },
         {
           "id": "fe-add-6-64",
@@ -923,10 +1031,15 @@
           "category": "Felsefe",
           "title": "Yüce Nihai İlkenin Diyagramı",
           "author": "Zhou Dunyi",
-          "date": "",
-          "description": "",
+          "date": "11. yy",
+          "description": "Kozmik oluşum ile ahlaki insan yaşamı arasında bağlantı kurar.",
           "verification": "draft",
-          "priority": "Önerilen"
+          "priority": "Önerilen",
+          "concepts": [
+            "taiji",
+            "yin-yang",
+            "erdem"
+          ]
         },
         {
           "id": "fe-add-6-65",
@@ -935,10 +1048,15 @@
           "category": "Felsefe",
           "title": "Batı Yazıtı",
           "author": "Zhang Zai",
-          "date": "",
-          "description": "",
+          "date": "11. yy",
+          "description": "İnsanları ve diğer varlıkları ortak kozmik köken üzerinden ahlaki bir bütün olarak düşünür.",
           "verification": "draft",
-          "priority": "Önerilen"
+          "priority": "Önerilen",
+          "concepts": [
+            "qi",
+            "akrabalık",
+            "sorumluluk"
+          ]
         },
         {
           "id": "fe-add-6-66",
@@ -947,10 +1065,15 @@
           "category": "Felsefe",
           "title": "Yakındaki Şeyler Üzerine Düşünceler",
           "author": "Zhu Xi ve Lü Zuqian",
-          "date": "",
-          "description": "",
+          "date": "1175",
+          "description": "Song düşünürlerinin ahlaki gelişim ve dünya düzeni hakkındaki metinlerini derler.",
           "verification": "draft",
-          "priority": "Önerilen"
+          "priority": "Önerilen",
+          "concepts": [
+            "li",
+            "öz yetiştirme",
+            "öğrenme"
+          ]
         },
         {
           "id": "fe-add-6-67",
@@ -959,10 +1082,15 @@
           "category": "Felsefe",
           "title": "Dört Kitap Yorumları",
           "author": "Zhu Xi",
-          "date": "",
-          "description": "",
+          "date": "12. yy",
+          "description": "Dört Konfüçyüsçü klasiği ahlaki eğitim ve ilke araştırması açısından yorumlar.",
           "verification": "draft",
-          "priority": "Önerilen"
+          "priority": "Önerilen",
+          "concepts": [
+            "li",
+            "öğrenme",
+            "erdem"
+          ]
         },
         {
           "id": "fe-add-6-68",
@@ -971,10 +1099,15 @@
           "category": "Felsefe",
           "title": "Toplu Yazılar",
           "author": "Lu Jiuyuan",
-          "date": "",
-          "description": "",
+          "date": "12. yy",
+          "description": "Ahlaki kavrayışın kişinin kendi zihninde temellendiğini vurgulayan yazılar.",
           "verification": "draft",
-          "priority": "Önerilen"
+          "priority": "Önerilen",
+          "concepts": [
+            "zihin",
+            "ilke",
+            "öz bilgi"
+          ]
         },
         {
           "id": "fe-add-6-69",
@@ -983,10 +1116,15 @@
           "category": "Felsefe",
           "title": "Er Cheng Yishu",
           "author": "Cheng kardeşler",
-          "date": "",
-          "description": "",
+          "date": "11–12. yy",
+          "description": "Cheng kardeşlerin kozmik ilke ve ahlaki eğitim üzerine aktarılan konuşmaları.",
           "verification": "draft",
-          "priority": "Önerilen"
+          "priority": "Önerilen",
+          "concepts": [
+            "li",
+            "doğa",
+            "erdem"
+          ]
         },
         {
           "id": "fe-add-6-70",
@@ -995,10 +1133,15 @@
           "category": "Felsefe",
           "title": "Rüya Havuzu Denemeleri",
           "author": "Shen Kuo",
-          "date": "",
-          "description": "",
+          "date": "1088 civarı",
+          "description": "Bilim, teknoloji, doğa gözlemleri ve tarihsel anekdotları bir araya getirir.",
           "verification": "draft",
-          "priority": "Önerilen"
+          "priority": "Önerilen",
+          "concepts": [
+            "gözlem",
+            "bilim",
+            "teknoloji"
+          ]
         },
         {
           "id": "fe-add-6-71",
@@ -1007,10 +1150,15 @@
           "category": "Felsefe",
           "title": "Ōjōyōshū",
           "author": "Genshin",
-          "date": "",
-          "description": "",
+          "date": "985",
+          "description": "Saf Ülke'de yeniden doğuşa yönelik düşünce ve uygulamaları derler.",
           "verification": "draft",
-          "priority": "Önerilen"
+          "priority": "Önerilen",
+          "concepts": [
+            "Amida",
+            "Saf Ülke",
+            "nembutsu"
+          ]
         },
         {
           "id": "fe-add-6-72",
@@ -1036,10 +1184,15 @@
           "category": "Felsefe",
           "title": "Tannishō",
           "author": "Yuien",
-          "date": "",
-          "description": "",
+          "date": "13. yy sonu",
+          "description": "Shinran'ın öğretilerini aktararak inanç ve Amida'nın kurtarıcı gücünü tartışır.",
           "verification": "draft",
-          "priority": "Önerilen"
+          "priority": "Önerilen",
+          "concepts": [
+            "inanç",
+            "diğer güç",
+            "Saf Ülke"
+          ]
         },
         {
           "id": "fe-add-6-74",
@@ -1048,10 +1201,15 @@
           "category": "Felsefe",
           "title": "Kōzen Gokokuron",
           "author": "Eisai",
-          "date": "",
-          "description": "",
+          "date": "1198",
+          "description": "Zen pratiğinin Budist disiplin ve ülkenin korunması açısından önemini savunur.",
           "verification": "draft",
-          "priority": "Önerilen"
+          "priority": "Önerilen",
+          "concepts": [
+            "Zen",
+            "disiplin",
+            "devlet"
+          ]
         },
         {
           "id": "fe-add-6-75",
@@ -1060,10 +1218,15 @@
           "category": "Felsefe",
           "title": "Risshō Ankoku Ron",
           "author": "Nichiren",
-          "date": "",
-          "description": "",
+          "date": "1260",
+          "description": "Toplumsal huzursuzluğu dini öğretiyle ilişkilendiren ve Lotus Sutra'yı savunan metin.",
           "verification": "draft",
-          "priority": "Önerilen"
+          "priority": "Önerilen",
+          "concepts": [
+            "Lotus Sutra",
+            "din",
+            "siyaset"
+          ]
         },
         {
           "id": "fe-add-6-76",
@@ -1072,10 +1235,15 @@
           "category": "Felsefe",
           "title": "Kyōgyōshinshō",
           "author": "Shinran",
-          "date": "",
-          "description": "",
+          "date": "13. yy",
+          "description": "Saf Ülke öğretisini pratik, inanç ve gerçekleşme kavramlarıyla sistemleştirir.",
           "verification": "draft",
-          "priority": "Önerilen"
+          "priority": "Önerilen",
+          "concepts": [
+            "Shin Budizmi",
+            "inanç",
+            "Amida"
+          ]
         },
         {
           "id": "fe-add-6-77",
@@ -1084,10 +1252,14 @@
           "category": "Felsefe",
           "title": "Senchakushū",
           "author": "Hōnen",
-          "date": "",
-          "description": "",
+          "date": "1198",
+          "description": "Amida'nın adını anmayı Saf Ülke yolunun merkezine yerleştirir.",
           "verification": "draft",
-          "priority": "Önerilen"
+          "priority": "Önerilen",
+          "concepts": [
+            "nembutsu",
+            "Saf Ülke"
+          ]
         },
         {
           "id": "fe-add-6-78",
@@ -1096,10 +1268,15 @@
           "category": "Felsefe",
           "title": "Jinnō Shōtōki",
           "author": "Kitabatake Chikafusa",
-          "date": "",
-          "description": "",
+          "date": "1339",
+          "description": "Japon imparatorluk soyunun meşruiyetini tarihsel ve dini anlatıyla savunur.",
           "verification": "draft",
-          "priority": "Önerilen"
+          "priority": "Önerilen",
+          "concepts": [
+            "meşruiyet",
+            "imparatorluk",
+            "Şinto"
+          ]
         },
         {
           "id": "fe-add-6-79",
@@ -1108,10 +1285,15 @@
           "category": "Felsefe",
           "title": "Zihni Geliştirmenin Sırları",
           "author": "Jinul",
-          "date": "",
-          "description": "",
+          "date": "12–13. yy",
+          "description": "Ani uyanış ile sonrasında sürdürülen aşamalı zihinsel eğitimi birleştirir.",
           "verification": "draft",
-          "priority": "Önerilen"
+          "priority": "Önerilen",
+          "concepts": [
+            "Seon",
+            "uyanış",
+            "pratik"
+          ]
         },
         {
           "id": "fe-add-6-80",
@@ -1120,10 +1302,15 @@
           "category": "Felsefe",
           "title": "Khóa Hư Lục",
           "author": "Trần Thái Tông",
-          "date": "",
-          "description": "",
+          "date": "13. yy",
+          "description": "Budist öğütler, tövbe ve meditasyon metinleriyle manevi eğitimi ele alır.",
           "verification": "draft",
-          "priority": "Önerilen"
+          "priority": "Önerilen",
+          "concepts": [
+            "Thiền",
+            "tövbe",
+            "meditasyon"
+          ]
         },
         {
           "id": "fe-add-6-81",
@@ -1132,10 +1319,15 @@
           "category": "Felsefe",
           "title": "Tuệ Trung Thượng Sĩ Ngữ Lục",
           "author": "Tuệ Trung",
-          "date": "",
-          "description": "",
+          "date": "13. yy",
+          "description": "Laik bir Thiền ustasının ikilikleri aşmaya yönelik konuşma ve şiirlerini aktarır.",
           "verification": "draft",
-          "priority": "Önerilen"
+          "priority": "Önerilen",
+          "concepts": [
+            "Thiền",
+            "ikiliksizlik",
+            "özgürlük"
+          ]
         },
         {
           "id": "fe-add-6-82",
@@ -1144,10 +1336,15 @@
           "category": "Felsefe",
           "title": "Thiền Uyển Tập Anh",
           "author": "Anonim",
-          "date": "",
-          "description": "",
+          "date": "14. yy civarı",
+          "description": "Vietnam Budist ustalarının yaşamlarını ve öğretim silsilelerini derler.",
           "verification": "draft",
-          "priority": "Önerilen"
+          "priority": "Önerilen",
+          "concepts": [
+            "Thiền",
+            "biyografi",
+            "aktarım"
+          ]
         },
         {
           "id": "fe-add-6-83",
@@ -1156,10 +1353,15 @@
           "category": "Felsefe",
           "title": "Aydınlanma Yolunun Lambası",
           "author": "Atisha",
-          "date": "",
-          "description": "",
+          "date": "11. yy",
+          "description": "Budist yolu farklı manevi kapasitelere göre aşamalı olarak açıklar.",
           "verification": "draft",
-          "priority": "Önerilen"
+          "priority": "Önerilen",
+          "concepts": [
+            "bodhicitta",
+            "lamrim",
+            "etik"
+          ]
         },
         {
           "id": "fe-add-6-84",
@@ -1168,10 +1370,15 @@
           "category": "Felsefe",
           "title": "Kurtuluşun Mücevher Süsü",
           "author": "Gampopa",
-          "date": "",
-          "description": "",
+          "date": "12. yy",
+          "description": "Mahayana yolunun temel uygulamalarını ve aydınlanmaya ilerleyişi sistemleştirir.",
           "verification": "draft",
-          "priority": "Önerilen"
+          "priority": "Önerilen",
+          "concepts": [
+            "Kagyu",
+            "bodhicitta",
+            "meditasyon"
+          ]
         },
         {
           "id": "fe-add-6-85",
@@ -1180,10 +1387,15 @@
           "category": "Felsefe",
           "title": "Üç Yemin",
           "author": "Sakya Pandita",
-          "date": "",
-          "description": "",
+          "date": "13. yy",
+          "description": "Manastır, bodhisattva ve tantrik yeminlerin ilişkisini inceler.",
           "verification": "draft",
-          "priority": "Önerilen"
+          "priority": "Önerilen",
+          "concepts": [
+            "Sakya",
+            "etik",
+            "yemin"
+          ]
         },
         {
           "id": "fe-add-6-86",
@@ -1192,10 +1404,15 @@
           "category": "Felsefe",
           "title": "Yedi Hazine",
           "author": "Longchenpa",
-          "date": "",
-          "description": "",
+          "date": "14. yy",
+          "description": "Dzogchen geleneğinin görüş ve uygulamalarını kapsamlı biçimde açıklar.",
           "verification": "draft",
-          "priority": "Önerilen"
+          "priority": "Önerilen",
+          "concepts": [
+            "Dzogchen",
+            "farkındalık",
+            "doğa"
+          ]
         },
         {
           "id": "fe-add-7-87",
@@ -1220,10 +1437,15 @@
           "category": "Felsefe",
           "title": "Yakılacak Kitap",
           "author": "Li Zhi",
-          "date": "",
-          "description": "",
+          "date": "1590",
+          "description": "Yerleşik ahlaki otoriteleri ve düşünsel ikiyüzlülüğü eleştiren yazılar.",
           "verification": "draft",
-          "priority": "Önerilen"
+          "priority": "Önerilen",
+          "concepts": [
+            "özgünlük",
+            "otorite",
+            "eleştiri"
+          ]
         },
         {
           "id": "fe-add-7-89",
@@ -1232,10 +1454,15 @@
           "category": "Felsefe",
           "title": "Bilgeliğin On Diyagramı",
           "author": "Yi Hwang",
-          "date": "",
-          "description": "",
+          "date": "1568",
+          "description": "Neo-Konfüçyüsçü ahlaki gelişimi diyagramlar ve yorumlarla öğretir.",
           "verification": "draft",
-          "priority": "Önerilen"
+          "priority": "Önerilen",
+          "concepts": [
+            "zihin",
+            "saygılı dikkat",
+            "erdem"
+          ]
         },
         {
           "id": "fe-add-7-90",
@@ -1244,10 +1471,15 @@
           "category": "Felsefe",
           "title": "Bilgeliği Öğrenmenin Esasları",
           "author": "Yi I",
-          "date": "",
-          "description": "",
+          "date": "1575",
+          "description": "Klasik metinlerden hareketle kişisel eğitim ve iyi yönetim ilkelerini düzenler.",
           "verification": "draft",
-          "priority": "Önerilen"
+          "priority": "Önerilen",
+          "concepts": [
+            "eğitim",
+            "yönetim",
+            "erdem"
+          ]
         },
         {
           "id": "fe-add-7-91",
@@ -1256,10 +1488,15 @@
           "category": "Felsefe",
           "title": "Budizme Karşı Argümanlar",
           "author": "Jeong Do-jeon",
-          "date": "",
-          "description": "",
+          "date": "1398",
+          "description": "Budist öğretileri Konfüçyüsçü toplumsal ahlak açısından eleştirir.",
           "verification": "draft",
-          "priority": "Önerilen"
+          "priority": "Önerilen",
+          "concepts": [
+            "Budizm",
+            "Konfüçyüsçülük",
+            "ahlak"
+          ]
         },
         {
           "id": "fe-add-7-92",
@@ -1268,10 +1505,15 @@
           "category": "Felsefe",
           "title": "Dört-Yedi Mektupları",
           "author": "Yi Hwang ve Gi Dae-seung",
-          "date": "",
-          "description": "",
+          "date": "1559–1566",
+          "description": "Dört ahlaki başlangıç ile yedi duygunun ilke ve maddi güçle ilişkisini tartışır.",
           "verification": "draft",
-          "priority": "Önerilen"
+          "priority": "Önerilen",
+          "concepts": [
+            "li",
+            "qi",
+            "duygular"
+          ]
         },
         {
           "id": "fe-add-7-93",
@@ -1280,10 +1522,15 @@
           "category": "Felsefe",
           "title": "Hyeonjeongnon",
           "author": "Gihwa",
-          "date": "",
-          "description": "",
+          "date": "15. yy",
+          "description": "Budizmi Konfüçyüsçü eleştirilere karşı savunur ve öğretiler arasında uyum arar.",
           "verification": "draft",
-          "priority": "Önerilen"
+          "priority": "Önerilen",
+          "concepts": [
+            "Budizm",
+            "etik",
+            "uzlaştırma"
+          ]
         },
         {
           "id": "fe-add-7-94",
@@ -1292,10 +1539,15 @@
           "category": "Felsefe",
           "title": "Seonga Gwigam",
           "author": "Hyujeong",
-          "date": "",
-          "description": "",
+          "date": "16. yy",
+          "description": "Seon uygulamasına ilişkin öğütleri ve klasik Budist ifadeleri derler.",
           "verification": "draft",
-          "priority": "Önerilen"
+          "priority": "Önerilen",
+          "concepts": [
+            "Seon",
+            "meditasyon",
+            "disiplin"
+          ]
         },
         {
           "id": "fe-add-7-95",
@@ -1304,10 +1556,15 @@
           "category": "Felsefe",
           "title": "Hwadam Jip",
           "author": "Seo Gyeong-deok",
-          "date": "",
-          "description": "",
+          "date": "16. yy",
+          "description": "Maddi güç ve kozmik dönüşüm üzerine Seo'nun yazılarını içerir.",
           "verification": "draft",
-          "priority": "Önerilen"
+          "priority": "Önerilen",
+          "concepts": [
+            "qi",
+            "kozmoloji",
+            "doğa"
+          ]
         },
         {
           "id": "fe-add-7-96",
@@ -1316,10 +1573,15 @@
           "category": "Felsefe",
           "title": "Çiçeğin Aktarımı",
           "author": "Zeami",
-          "date": "",
-          "description": "",
+          "date": "15. yy başı",
+          "description": "Nō oyunculuğunda eğitim, estetik etki ve ustalığın aktarımını inceler.",
           "verification": "draft",
-          "priority": "Önerilen"
+          "priority": "Önerilen",
+          "concepts": [
+            "Nō",
+            "hana",
+            "performans"
+          ]
         },
         {
           "id": "fe-add-7-97",
@@ -1328,10 +1590,15 @@
           "category": "Felsefe",
           "title": "Zincirsiz Zihin",
           "author": "Takuan Sōhō",
-          "date": "",
-          "description": "",
+          "date": "17. yy",
+          "description": "Zen düşüncesini kılıç ustalığında takılıp kalmayan dikkatle ilişkilendiren yazılar.",
           "verification": "draft",
-          "priority": "Önerilen"
+          "priority": "Önerilen",
+          "concepts": [
+            "Zen",
+            "dikkat",
+            "eylem"
+          ]
         },
         {
           "id": "fe-add-7-98",
@@ -1340,10 +1607,15 @@
           "category": "Felsefe",
           "title": "Okina Mondō",
           "author": "Nakae Tōju",
-          "date": "",
-          "description": "",
+          "date": "17. yy",
+          "description": "Konfüçyüsçü ahlakı diyalog biçiminde gündelik yaşama bağlar.",
           "verification": "draft",
-          "priority": "Önerilen"
+          "priority": "Önerilen",
+          "concepts": [
+            "ahlak",
+            "aile",
+            "öğrenme"
+          ]
         },
         {
           "id": "fe-add-7-99",
@@ -1352,10 +1624,15 @@
           "category": "Felsefe",
           "title": "Lamrim Chenmo",
           "author": "Tsongkhapa",
-          "date": "",
-          "description": "",
+          "date": "1402",
+          "description": "Tibet Budizminin aydınlanma yolunu aşamalı biçimde sistemleştirir.",
           "verification": "draft",
-          "priority": "Önerilen"
+          "priority": "Önerilen",
+          "concepts": [
+            "lamrim",
+            "boşluk",
+            "bodhicitta"
+          ]
         },
         {
           "id": "fe-add-7-100",
@@ -1364,10 +1641,15 @@
           "category": "Felsefe",
           "title": "Tibet Ölüler Kitabı",
           "author": "Karma Lingpa",
-          "date": "",
-          "description": "",
+          "date": "14. yy geleneği",
+          "description": "Ölüm ve yeniden doğuş arasındaki geçiş için ritüel rehberlik sunar.",
           "verification": "draft",
-          "priority": "Önerilen"
+          "priority": "Önerilen",
+          "concepts": [
+            "bardo",
+            "ölüm",
+            "yeniden doğuş"
+          ]
         },
         {
           "id": "fe-add-7-101",
@@ -1376,10 +1658,15 @@
           "category": "Felsefe",
           "title": "Bạch Vân",
           "author": "Nguyễn Bỉnh Khiêm",
-          "date": "",
-          "description": "",
+          "date": "16. yy",
+          "description": "Toplumsal yaşam, doğa ve ahlaki bağımsızlık üzerine şiirler.",
           "verification": "draft",
-          "priority": "Önerilen"
+          "priority": "Önerilen",
+          "concepts": [
+            "şiir",
+            "erdem",
+            "inziva"
+          ]
         },
         {
           "id": "fe-add-8-102",
@@ -1405,10 +1692,15 @@
           "category": "Felsefe",
           "title": "Günlük Bilgi Kayıtları",
           "author": "Gu Yanwu",
-          "date": "",
-          "description": "",
+          "date": "17. yy",
+          "description": "Klasik metinler, tarih ve kurumları somut kanıtlar üzerinden inceler.",
           "verification": "draft",
-          "priority": "Önerilen"
+          "priority": "Önerilen",
+          "concepts": [
+            "filoloji",
+            "tarih",
+            "yönetim"
+          ]
         },
         {
           "id": "fe-add-8-104",
@@ -1417,10 +1709,15 @@
           "category": "Felsefe",
           "title": "Mengzi’deki Terimlerin Anlamları",
           "author": "Dai Zhen",
-          "date": "",
-          "description": "",
+          "date": "18. yy",
+          "description": "Ahlaki kavramları insanın gerçek ihtiyaçları ve duyguları üzerinden yeniden yorumlar.",
           "verification": "draft",
-          "priority": "Önerilen"
+          "priority": "Önerilen",
+          "concepts": [
+            "duygu",
+            "arzu",
+            "ahlak"
+          ]
         },
         {
           "id": "fe-add-8-105",
@@ -1429,10 +1726,15 @@
           "category": "Felsefe",
           "title": "Zhengmeng Yorumu",
           "author": "Wang Fuzhi",
-          "date": "",
-          "description": "",
+          "date": "17. yy",
+          "description": "Zhang Zai'nin düşüncesini maddi güç ve kozmik süreçler açısından yorumlar.",
           "verification": "draft",
-          "priority": "Önerilen"
+          "priority": "Önerilen",
+          "concepts": [
+            "qi",
+            "kozmoloji",
+            "gerçeklik"
+          ]
         },
         {
           "id": "fe-add-8-106",
@@ -1441,10 +1743,15 @@
           "category": "Felsefe",
           "title": "Zhouyi Waizhuan",
           "author": "Wang Fuzhi",
-          "date": "",
-          "description": "",
+          "date": "17. yy",
+          "description": "Değişimler Kitabı üzerinden doğa ve tarihsel dönüşümü inceler.",
           "verification": "draft",
-          "priority": "Önerilen"
+          "priority": "Önerilen",
+          "concepts": [
+            "değişim",
+            "qi",
+            "tarih"
+          ]
         },
         {
           "id": "fe-add-8-107",
@@ -1453,10 +1760,15 @@
           "category": "Felsefe",
           "title": "Gomō Jigi",
           "author": "Itō Jinsai",
-          "date": "",
-          "description": "",
+          "date": "17–18. yy",
+          "description": "Konuşmalar ve Mengzi'deki temel kavramları klasik dil ve insan ilişkileri üzerinden açıklar.",
           "verification": "draft",
-          "priority": "Önerilen"
+          "priority": "Önerilen",
+          "concepts": [
+            "ren",
+            "dil",
+            "ilişkiler"
+          ]
         },
         {
           "id": "fe-add-8-108",
@@ -1465,10 +1777,15 @@
           "category": "Felsefe",
           "title": "Bendō",
           "author": "Ogyū Sorai",
-          "date": "",
-          "description": "",
+          "date": "18. yy",
+          "description": "Antik bilgelerin yolunu kurumlar, ritüel ve siyasal düzen üzerinden tanımlar.",
           "verification": "draft",
-          "priority": "Önerilen"
+          "priority": "Önerilen",
+          "concepts": [
+            "ritüel",
+            "kurumlar",
+            "yönetim"
+          ]
         },
         {
           "id": "fe-add-8-109",
@@ -1477,10 +1794,15 @@
           "category": "Felsefe",
           "title": "Kojiki-den",
           "author": "Motoori Norinaga",
-          "date": "",
-          "description": "",
+          "date": "1798 tamamlanma",
+          "description": "Kojiki'nin dilini ve Japon mitolojik geleneğini ayrıntılı biçimde yorumlar.",
           "verification": "draft",
-          "priority": "Önerilen"
+          "priority": "Önerilen",
+          "concepts": [
+            "Kokugaku",
+            "mitoloji",
+            "filoloji"
+          ]
         },
         {
           "id": "fe-add-8-110",
@@ -1506,10 +1828,15 @@
           "category": "Felsefe",
           "title": "Orategama",
           "author": "Hakuin",
-          "date": "",
-          "description": "",
+          "date": "18. yy",
+          "description": "Zen pratiği ve meditasyonun gündelik yaşamda sürdürülmesine ilişkin öğütler.",
           "verification": "draft",
-          "priority": "Önerilen"
+          "priority": "Önerilen",
+          "concepts": [
+            "Zen",
+            "meditasyon",
+            "kōan"
+          ]
         },
         {
           "id": "fe-add-8-112",
@@ -1518,10 +1845,15 @@
           "category": "Felsefe",
           "title": "Tama no Mihashira",
           "author": "Hirata Atsutane",
-          "date": "",
-          "description": "",
+          "date": "1812",
+          "description": "Japon mitolojisi üzerinden ruhun ölüm sonrası kaderini tartışır.",
           "verification": "draft",
-          "priority": "Önerilen"
+          "priority": "Önerilen",
+          "concepts": [
+            "Kokugaku",
+            "ruh",
+            "ölüm"
+          ]
         },
         {
           "id": "fe-add-8-113",
@@ -1530,10 +1862,15 @@
           "category": "Felsefe",
           "title": "Seikyō Yōroku",
           "author": "Yamaga Sokō",
-          "date": "",
-          "description": "",
+          "date": "1665",
+          "description": "Konfüçyüsçü bilgelerin öğretisini ahlaki ve toplumsal görevler açısından yorumlar.",
           "verification": "draft",
-          "priority": "Önerilen"
+          "priority": "Önerilen",
+          "concepts": [
+            "erdem",
+            "görev",
+            "klasikler"
+          ]
         },
         {
           "id": "fe-add-8-114",
@@ -1542,10 +1879,15 @@
           "category": "Felsefe",
           "title": "Kuzey Öğrenimi Üzerine Söylem",
           "author": "Bak Je-ga",
-          "date": "",
-          "description": "",
+          "date": "1778",
+          "description": "Qing Çin'indeki üretim ve ticaret uygulamalarından Kore için reform önerileri çıkarır.",
           "verification": "draft",
-          "priority": "Önerilen"
+          "priority": "Önerilen",
+          "concepts": [
+            "Silhak",
+            "ticaret",
+            "reform"
+          ]
         },
         {
           "id": "fe-add-8-115",
@@ -1554,10 +1896,15 @@
           "category": "Felsefe",
           "title": "Halkı Yönetmek Üzerine Öğütler",
           "author": "Jeong Yak-yong",
-          "date": "",
-          "description": "",
+          "date": "1818",
+          "description": "Yerel yöneticilerin adalet, dürüstlük ve halkın refahına ilişkin görevlerini açıklar.",
           "verification": "draft",
-          "priority": "Önerilen"
+          "priority": "Önerilen",
+          "concepts": [
+            "kamu yönetimi",
+            "etik",
+            "adalet"
+          ]
         },
         {
           "id": "fe-add-8-116",
@@ -1566,10 +1913,15 @@
           "category": "Felsefe",
           "title": "Seongho Saseol",
           "author": "Yi Ik",
-          "date": "",
-          "description": "",
+          "date": "18. yy",
+          "description": "Tarih, doğa ve toplumsal kurumlara ilişkin gözlem ve eleştirileri derler.",
           "verification": "draft",
-          "priority": "Önerilen"
+          "priority": "Önerilen",
+          "concepts": [
+            "Silhak",
+            "gözlem",
+            "kurumlar"
+          ]
         },
         {
           "id": "fe-add-8-117",
@@ -1578,10 +1930,15 @@
           "category": "Felsefe",
           "title": "Uisan Mundap",
           "author": "Hong Dae-yong",
-          "date": "",
-          "description": "",
+          "date": "18. yy",
+          "description": "Kozmos ve insanın konumu üzerine kurgusal bir diyalogla geleneksel kabulleri sorgular.",
           "verification": "draft",
-          "priority": "Önerilen"
+          "priority": "Önerilen",
+          "concepts": [
+            "kozmoloji",
+            "doğa",
+            "insan"
+          ]
         },
         {
           "id": "fe-add-8-118",
@@ -1590,10 +1947,15 @@
           "category": "Felsefe",
           "title": "Jehol Günlüğü",
           "author": "Park Ji-won",
-          "date": "",
-          "description": "",
+          "date": "1780",
+          "description": "Çin yolculuğundaki gözlemlerle Kore'nin ekonomik ve kültürel uygulamalarını karşılaştırır.",
           "verification": "draft",
-          "priority": "Önerilen"
+          "priority": "Önerilen",
+          "concepts": [
+            "seyahat",
+            "reform",
+            "teknoloji"
+          ]
         },
         {
           "id": "fe-add-8-119",
@@ -1602,10 +1964,15 @@
           "category": "Felsefe",
           "title": "Vân Đài Loại Ngữ",
           "author": "Lê Quý Đôn",
-          "date": "",
-          "description": "",
+          "date": "1773",
+          "description": "Doğa, toplum ve klasik bilgi alanlarını sınıflandıran ansiklopedik derleme.",
           "verification": "draft",
-          "priority": "Önerilen"
+          "priority": "Önerilen",
+          "concepts": [
+            "bilgi",
+            "doğa",
+            "klasikler"
+          ]
         },
         {
           "id": "fe-add-8-120",
@@ -1614,10 +1981,15 @@
           "category": "Felsefe",
           "title": "Kiến Văn Tiểu Lục",
           "author": "Lê Quý Đôn",
-          "date": "",
-          "description": "",
+          "date": "18. yy",
+          "description": "Vietnam tarihi, kurumları ve kültürel gelenekleri üzerine gözlemler.",
           "verification": "draft",
-          "priority": "Önerilen"
+          "priority": "Önerilen",
+          "concepts": [
+            "tarih",
+            "kurumlar",
+            "kültür"
+          ]
         },
         {
           "id": "fe-add-8-121",
@@ -1626,10 +1998,15 @@
           "category": "Felsefe",
           "title": "Trúc Lâm Tông Chỉ Nguyên Thanh",
           "author": "Ngô Thì Nhậm",
-          "date": "",
-          "description": "",
+          "date": "18. yy sonu",
+          "description": "Trúc Lâm Budizmini Konfüçyüsçü kavramlarla birlikte yorumlayan diyaloglar.",
           "verification": "draft",
-          "priority": "Önerilen"
+          "priority": "Önerilen",
+          "concepts": [
+            "Thiền",
+            "Konfüçyüsçülük",
+            "sentez"
+          ]
         },
         {
           "id": "fe-add-9-122",
@@ -1638,10 +2015,15 @@
           "category": "Felsefe",
           "title": "Büyük Birlik Kitabı",
           "author": "Kang Youwei",
-          "date": "",
-          "description": "",
+          "date": "20. yy başı",
+          "description": "Toplumsal ayrımların aşılacağı evrensel bir düzen tasarlar.",
           "verification": "draft",
-          "priority": "Önerilen"
+          "priority": "Önerilen",
+          "concepts": [
+            "ütopya",
+            "eşitlik",
+            "reform"
+          ]
         },
         {
           "id": "fe-add-9-123",
@@ -1650,10 +2032,15 @@
           "category": "Felsefe",
           "title": "Yeni Yurttaş",
           "author": "Liang Qichao",
-          "date": "",
-          "description": "",
+          "date": "1902–1906",
+          "description": "Modern bir toplum için yurttaşlık bilinci ve kamusal sorumluluğu tartışır.",
           "verification": "draft",
-          "priority": "Önerilen"
+          "priority": "Önerilen",
+          "concepts": [
+            "yurttaşlık",
+            "eğitim",
+            "modernleşme"
+          ]
         },
         {
           "id": "fe-add-9-124",
@@ -1662,10 +2049,15 @@
           "category": "Felsefe",
           "title": "Halkın Üç İlkesi",
           "author": "Sun Yat-sen",
-          "date": "",
-          "description": "",
+          "date": "1924",
+          "description": "Milliyetçilik, halk egemenliği ve geçim ilkeleri üzerinden siyasal program sunar.",
           "verification": "draft",
-          "priority": "Önerilen"
+          "priority": "Önerilen",
+          "concepts": [
+            "milliyetçilik",
+            "demokrasi",
+            "refah"
+          ]
         },
         {
           "id": "fe-add-9-125",
@@ -1674,10 +2066,15 @@
           "category": "Felsefe",
           "title": "Çin Felsefesi Tarihi",
           "author": "Feng Youlan",
-          "date": "",
-          "description": "",
+          "date": "1930'lar",
+          "description": "Çin düşünce okullarını tarihsel gelişimleri ve kavramsal ayrımlarıyla inceler.",
           "verification": "draft",
-          "priority": "Önerilen"
+          "priority": "Önerilen",
+          "concepts": [
+            "felsefe tarihi",
+            "okullar",
+            "yöntem"
+          ]
         },
         {
           "id": "fe-add-9-126",
@@ -1686,10 +2083,15 @@
           "category": "Felsefe",
           "title": "Çelişki Üzerine",
           "author": "Mao Zedong",
-          "date": "",
-          "description": "",
+          "date": "1937",
+          "description": "Diyalektik materyalizmde çelişkinin değişim ve siyasal çözümlemedeki rolünü açıklar.",
           "verification": "draft",
-          "priority": "Önerilen"
+          "priority": "Önerilen",
+          "concepts": [
+            "diyalektik",
+            "çelişki",
+            "materyalizm"
+          ]
         },
         {
           "id": "fe-add-9-127",
@@ -1698,10 +2100,15 @@
           "category": "Felsefe",
           "title": "Tianyan Lun",
           "author": "Yan Fu",
-          "date": "",
-          "description": "",
+          "date": "1898",
+          "description": "Huxley'nin evrim ve etik tartışmasını Çin reform bağlamına uyarlayan çeviri ve yorum.",
           "verification": "draft",
-          "priority": "Önerilen"
+          "priority": "Önerilen",
+          "concepts": [
+            "evrim",
+            "etik",
+            "reform"
+          ]
         },
         {
           "id": "fe-add-9-128",
@@ -1710,10 +2117,15 @@
           "category": "Felsefe",
           "title": "Doğu ve Batı Kültürleri",
           "author": "Liang Shuming",
-          "date": "",
-          "description": "",
+          "date": "1921",
+          "description": "Çin, Hint ve Batı kültürlerinin yaşam yönelimlerini karşılaştırır.",
           "verification": "draft",
-          "priority": "Önerilen"
+          "priority": "Önerilen",
+          "concepts": [
+            "kültür",
+            "modernlik",
+            "karşılaştırma"
+          ]
         },
         {
           "id": "fe-add-9-129",
@@ -1722,10 +2134,15 @@
           "category": "Felsefe",
           "title": "Xin Weishi Lun",
           "author": "Xiong Shili",
-          "date": "",
-          "description": "",
+          "date": "1932",
+          "description": "Budist bilinç felsefesini eleştirel biçimde yeniden yorumlayarak varlık ve zihni ilişkilendirir.",
           "verification": "draft",
-          "priority": "Önerilen"
+          "priority": "Önerilen",
+          "concepts": [
+            "bilinç",
+            "varlık",
+            "Yeni Konfüçyüsçülük"
+          ]
         },
         {
           "id": "fe-add-9-130",
@@ -1734,10 +2151,15 @@
           "category": "Felsefe",
           "title": "Kadınların Kurtuluşu Üzerine",
           "author": "He-Yin Zhen",
-          "date": "",
-          "description": "",
+          "date": "1907",
+          "description": "Kadınların bağımlılığını ekonomik ve siyasal hiyerarşilerle ilişkilendirir.",
           "verification": "draft",
-          "priority": "Önerilen"
+          "priority": "Önerilen",
+          "concepts": [
+            "anarşizm",
+            "toplumsal cinsiyet",
+            "emek"
+          ]
         },
         {
           "id": "fe-add-9-131",
@@ -1746,10 +2168,15 @@
           "category": "Felsefe",
           "title": "Pragmatizm Yazıları",
           "author": "Hu Shi",
-          "date": "",
-          "description": "",
+          "date": "20. yy başı",
+          "description": "Deneysel araştırma ve sorun odaklı düşünmeyi Çin'in entelektüel reformuyla ilişkilendirir.",
           "verification": "draft",
-          "priority": "Önerilen"
+          "priority": "Önerilen",
+          "concepts": [
+            "pragmatizm",
+            "deney",
+            "reform"
+          ]
         },
         {
           "id": "fe-add-9-132",
@@ -1758,10 +2185,15 @@
           "category": "Felsefe",
           "title": "Eğitim Üzerine Teşvik",
           "author": "Fukuzawa Yukichi",
-          "date": "",
-          "description": "",
+          "date": "1872–1876",
+          "description": "Bireysel bağımsızlık ve modern toplum için eğitimin önemini savunur.",
           "verification": "draft",
-          "priority": "Önerilen"
+          "priority": "Önerilen",
+          "concepts": [
+            "eğitim",
+            "bağımsızlık",
+            "yurttaşlık"
+          ]
         },
         {
           "id": "fe-add-9-133",
@@ -1804,10 +2236,15 @@
           "category": "Felsefe",
           "title": "Çay Kitabı",
           "author": "Okakura Kakuzō",
-          "date": "",
-          "description": "",
+          "date": "1906",
+          "description": "Çay kültürü üzerinden Japon estetiği ve gündelik yaşam felsefesini anlatır.",
           "verification": "draft",
-          "priority": "Önerilen"
+          "priority": "Önerilen",
+          "concepts": [
+            "estetik",
+            "sadelik",
+            "çay"
+          ]
         },
         {
           "id": "fe-add-9-136",
@@ -1816,10 +2253,15 @@
           "category": "Felsefe",
           "title": "Iki’nin Yapısı",
           "author": "Kuki Shūzō",
-          "date": "",
-          "description": "",
+          "date": "1930",
+          "description": "Japon kent kültüründeki iki estetik duyarlılığını fenomenolojik olarak inceler.",
           "verification": "draft",
-          "priority": "Önerilen"
+          "priority": "Önerilen",
+          "concepts": [
+            "iki",
+            "estetik",
+            "fenomenoloji"
+          ]
         },
         {
           "id": "fe-add-9-137",
@@ -1828,10 +2270,15 @@
           "category": "Felsefe",
           "title": "Gölgelerin Övgüsü",
           "author": "Tanizaki",
-          "date": "",
-          "description": "",
+          "date": "1933",
+          "description": "Geleneksel Japon mekânlarında gölge, malzeme ve ışığın estetik etkisini tartışır.",
           "verification": "draft",
-          "priority": "Önerilen"
+          "priority": "Önerilen",
+          "concepts": [
+            "gölge",
+            "mekân",
+            "estetik"
+          ]
         },
         {
           "id": "fe-add-9-138",
@@ -1840,10 +2287,15 @@
           "category": "Felsefe",
           "title": "Üç Sarhoşun Söyleşisi",
           "author": "Nakae Chōmin",
-          "date": "",
-          "description": "",
+          "date": "1887",
+          "description": "Farklı siyasal görüşleri temsil eden karakterlerle savaş ve demokrasi tartışması kurar.",
           "verification": "draft",
-          "priority": "Önerilen"
+          "priority": "Önerilen",
+          "concepts": [
+            "demokrasi",
+            "barış",
+            "siyaset"
+          ]
         },
         {
           "id": "fe-add-9-139",
@@ -1852,10 +2304,15 @@
           "category": "Felsefe",
           "title": "Nasıl Hristiyan Oldum",
           "author": "Uchimura Kanzō",
-          "date": "",
-          "description": "",
+          "date": "1895",
+          "description": "Japonya'da Hristiyan inancına yönelişini otobiyografik biçimde anlatır.",
           "verification": "draft",
-          "priority": "Önerilen"
+          "priority": "Önerilen",
+          "concepts": [
+            "inanç",
+            "kimlik",
+            "vicdan"
+          ]
         },
         {
           "id": "fe-add-9-140",
@@ -1864,10 +2321,15 @@
           "category": "Felsefe",
           "title": "Emperyalizm",
           "author": "Kōtoku Shūsui",
-          "date": "",
-          "description": "",
+          "date": "1901",
+          "description": "Milliyetçilik ve militarizmin emperyal genişlemeyle ilişkisini eleştirir.",
           "verification": "draft",
-          "priority": "Önerilen"
+          "priority": "Önerilen",
+          "concepts": [
+            "emperyalizm",
+            "militarizm",
+            "sosyalizm"
+          ]
         },
         {
           "id": "fe-add-9-141",
@@ -1876,10 +2338,15 @@
           "category": "Felsefe",
           "title": "Yaşam Üzerine Notlar",
           "author": "Miki Kiyoshi",
-          "date": "",
-          "description": "",
+          "date": "1938–1941",
+          "description": "Yalnızlık, mutluluk ve ölüm gibi gündelik varoluş sorunlarını denemelerle işler.",
           "verification": "draft",
-          "priority": "Önerilen"
+          "priority": "Önerilen",
+          "concepts": [
+            "varoluş",
+            "mutluluk",
+            "ölüm"
+          ]
         },
         {
           "id": "fe-add-9-142",
@@ -1888,10 +2355,15 @@
           "category": "Felsefe",
           "title": "Donggyeong Daejeon",
           "author": "Choe Je-u",
-          "date": "",
-          "description": "",
+          "date": "1880 basımı",
+          "description": "Donghak öğretisinin göksel ilke ve insanın manevi yaşamına ilişkin temel metinlerini içerir.",
           "verification": "draft",
-          "priority": "Önerilen"
+          "priority": "Önerilen",
+          "concepts": [
+            "Donghak",
+            "gök",
+            "manevi eğitim"
+          ]
         },
         {
           "id": "fe-add-9-143",
@@ -1900,10 +2372,15 @@
           "category": "Felsefe",
           "title": "Kore’nin Acı Tarihi",
           "author": "Park Eun-sik",
-          "date": "",
-          "description": "",
+          "date": "1915",
+          "description": "Kore'nin egemenliğini kaybetmesini tarihsel ve millî bilinç açısından anlatır.",
           "verification": "draft",
-          "priority": "Önerilen"
+          "priority": "Önerilen",
+          "concepts": [
+            "sömürgecilik",
+            "tarih",
+            "kimlik"
+          ]
         },
         {
           "id": "fe-add-9-144",
@@ -1912,10 +2389,15 @@
           "category": "Felsefe",
           "title": "Kore Budizmi Reformu",
           "author": "Han Yong-un",
-          "date": "",
-          "description": "",
+          "date": "1913",
+          "description": "Kore Budist kurumlarının eğitim ve toplumsal işlev bakımından yenilenmesini savunur.",
           "verification": "draft",
-          "priority": "Önerilen"
+          "priority": "Önerilen",
+          "concepts": [
+            "Budizm",
+            "reform",
+            "eğitim"
+          ]
         },
         {
           "id": "fe-add-9-145",
@@ -1924,10 +2406,15 @@
           "category": "Felsefe",
           "title": "Devrimci Yol",
           "author": "Ho Chi Minh",
-          "date": "",
-          "description": "",
+          "date": "1927",
+          "description": "Vietnam bağımsızlık hareketi için devrimci örgütlenme ve siyasal eğitim ilkeleri sunar.",
           "verification": "draft",
-          "priority": "Önerilen"
+          "priority": "Önerilen",
+          "concepts": [
+            "bağımsızlık",
+            "devrim",
+            "örgütlenme"
+          ]
         },
         {
           "id": "fe-add-9-146",
@@ -1936,10 +2423,15 @@
           "category": "Felsefe",
           "title": "Ahlak Konuşmaları",
           "author": "Phan Châu Trinh",
-          "date": "",
-          "description": "",
+          "date": "1925",
+          "description": "Toplumsal ahlak, yurttaşlık ve siyasal reformu tartışan konuşmalar.",
           "verification": "draft",
-          "priority": "Önerilen"
+          "priority": "Önerilen",
+          "concepts": [
+            "etik",
+            "yurttaşlık",
+            "reform"
+          ]
         },
         {
           "id": "fe-add-9-147",
@@ -1948,10 +2440,15 @@
           "category": "Felsefe",
           "title": "Kesinliğin Feneri",
           "author": "Mipham",
-          "date": "",
-          "description": "",
+          "date": "19. yy sonu",
+          "description": "Budist bilgi ve meditasyon gelenekleri arasındaki ilişkileri inceleyerek kesin kavrayışı tartışır.",
           "verification": "draft",
-          "priority": "Önerilen"
+          "priority": "Önerilen",
+          "concepts": [
+            "bilgi",
+            "Madhyamaka",
+            "Dzogchen"
+          ]
         },
         {
           "id": "fe-add-10-148",
@@ -1960,10 +2457,15 @@
           "category": "Felsefe",
           "title": "Zihin ve İnsan Doğası",
           "author": "Mou Zongsan",
-          "date": "",
-          "description": "",
+          "date": "1968–1969",
+          "description": "Konfüçyüsçü ahlaki metafiziği tarihsel ve felsefi açıdan yeniden kurar.",
           "verification": "draft",
-          "priority": "Önerilen"
+          "priority": "Önerilen",
+          "concepts": [
+            "zihin",
+            "insan doğası",
+            "ahlak"
+          ]
         },
         {
           "id": "fe-add-10-149",
@@ -1972,10 +2474,15 @@
           "category": "Felsefe",
           "title": "Güzelliğin Yolu",
           "author": "Li Zehou",
-          "date": "",
-          "description": "",
+          "date": "1981",
+          "description": "Çin sanat ve estetik tarihini toplumsal yaşam ve tarihsel değişimle ilişkilendirir.",
           "verification": "draft",
-          "priority": "Önerilen"
+          "priority": "Önerilen",
+          "concepts": [
+            "estetik",
+            "sanat tarihi",
+            "toplum"
+          ]
         },
         {
           "id": "fe-add-10-150",
@@ -1984,10 +2491,15 @@
           "category": "Felsefe",
           "title": "Çin Sanatının Ruhu",
           "author": "Xu Fuguan",
-          "date": "",
-          "description": "",
+          "date": "1966",
+          "description": "Çin sanatının özellikle Taoist düşünceyle ilişkili estetik temellerini inceler.",
           "verification": "draft",
-          "priority": "Önerilen"
+          "priority": "Önerilen",
+          "concepts": [
+            "Taoizm",
+            "sanat",
+            "estetik"
+          ]
         },
         {
           "id": "fe-add-10-151",
@@ -2013,10 +2525,15 @@
           "category": "Felsefe",
           "title": "Metanoetik Olarak Felsefe",
           "author": "Tanabe Hajime",
-          "date": "",
-          "description": "",
+          "date": "1946",
+          "description": "Aklın sınırları, tövbe ve kendini aşma üzerinden felsefenin yeniden kuruluşunu tartışır.",
           "verification": "draft",
-          "priority": "Önerilen"
+          "priority": "Önerilen",
+          "concepts": [
+            "metanoia",
+            "akıl",
+            "diğer güç"
+          ]
         },
         {
           "id": "fe-add-10-153",
@@ -2025,10 +2542,15 @@
           "category": "Felsefe",
           "title": "Asya Bir Yöntem Olarak",
           "author": "Takeuchi Yoshimi",
-          "date": "",
-          "description": "",
+          "date": "1960",
+          "description": "Asya'nın modernleşme deneyimini Batı merkezli düşünceyi sorgulamak için kullanır.",
           "verification": "draft",
-          "priority": "Önerilen"
+          "priority": "Önerilen",
+          "concepts": [
+            "modernlik",
+            "Asya",
+            "eleştiri"
+          ]
         },
         {
           "id": "fe-add-10-154",
@@ -2037,10 +2559,15 @@
           "category": "Felsefe",
           "title": "Dünya Tarihinin Yapısı",
           "author": "Karatani Kōjin",
-          "date": "",
-          "description": "",
+          "date": "2010",
+          "description": "Dünya tarihini üretimden ziyade mübadele biçimleri üzerinden yeniden yorumlar.",
           "verification": "draft",
-          "priority": "Önerilen"
+          "priority": "Önerilen",
+          "concepts": [
+            "mübadele",
+            "devlet",
+            "kapitalizm"
+          ]
         },
         {
           "id": "fe-add-10-155",
@@ -2049,10 +2576,15 @@
           "category": "Felsefe",
           "title": "Minjung Teolojisi Yazıları",
           "author": "An Byeong-mu",
-          "date": "",
-          "description": "",
+          "date": "20. yy ikinci yarısı",
+          "description": "Hristiyan teolojisini baskı altındaki halkın tarihsel deneyimiyle ilişkilendirir.",
           "verification": "draft",
-          "priority": "Önerilen"
+          "priority": "Önerilen",
+          "concepts": [
+            "Minjung",
+            "teoloji",
+            "adalet"
+          ]
         },
         {
           "id": "fe-add-10-156",
@@ -2093,10 +2625,14 @@
           "category": "Felsefe",
           "title": "Yaşayan Buda Yaşayan İsa",
           "author": "Thích Nhất Hạnh",
-          "date": "",
-          "description": "",
+          "date": "1995",
+          "description": "Budist ve Hristiyan gelenekleri arasında gündelik pratik ve manevi yaşam üzerinden diyalog kurar.",
           "verification": "draft",
-          "priority": "Önerilen"
+          "priority": "Önerilen",
+          "concepts": [
+            "dinlerarası diyalog",
+            "farkındalık"
+          ]
         },
         {
           "id": "fe-add-10-159",
@@ -2105,10 +2641,15 @@
           "category": "Felsefe",
           "title": "Yeni Binyıl İçin Etik",
           "author": "Dalai Lama",
-          "date": "",
-          "description": "",
+          "date": "1999",
+          "description": "Dini aidiyetten bağımsız ortak etik sorumluluk ve merhamet anlayışı önerir.",
           "verification": "draft",
-          "priority": "Önerilen"
+          "priority": "Önerilen",
+          "concepts": [
+            "merhamet",
+            "etik",
+            "sorumluluk"
+          ]
         },
         {
           "id": "fe-add-3-160",
