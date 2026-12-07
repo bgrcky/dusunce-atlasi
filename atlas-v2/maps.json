@@ -4050,8 +4050,7 @@
           "concepts": [
             "sözlü anlatı",
             "doğaçlama"
-          ],
-          "source": "https://ich.unesco.org/en/RL/cultural-space-of-jemaa-el-fna-square-00070"
+          ]
         },
         {
           "id": "fe-add-8-253",
@@ -4829,8 +4828,12 @@
           "title": "Kehanet kemikleri",
           "author": "",
           "date": "MÖ 13. yy",
-          "description": "",
-          "verification": "draft"
+          "description": "Kaplumbağa kabukları ve kemikler üzerindeki yazılar Shang ritüellerini ve erken Çin yazısını belgeler.",
+          "verification": "draft",
+          "concepts": [
+            "yazı",
+            "kehanet"
+          ]
         },
         {
           "id": "fe-add-1-305",
@@ -4840,8 +4843,12 @@
           "title": "Doğu Zhou başlangıcı",
           "author": "",
           "date": "MÖ 770",
-          "description": "",
-          "verification": "draft"
+          "description": "Merkezi otoritenin zayıflaması bölgesel devletlerin ve rakip yönetim anlayışlarının gelişmesine zemin hazırladı.",
+          "verification": "draft",
+          "concepts": [
+            "iktidar",
+            "çoğulculuk"
+          ]
         },
         {
           "id": "fe-add-2-306",
@@ -4851,8 +4858,12 @@
           "title": "İlkbahar ve Sonbahar dönemi",
           "author": "",
           "date": "MÖ 770–476",
-          "description": "",
-          "verification": "draft"
+          "description": "Devletler arası rekabet, ritüel düzen ve iyi yönetim üzerine Konfüçyüsçü sorgulamaların bağlamını oluşturdu.",
+          "verification": "draft",
+          "concepts": [
+            "ritüel",
+            "yönetim"
+          ]
         },
         {
           "id": "fe-add-2-307",
@@ -4862,8 +4873,12 @@
           "title": "Shang Yang reformları",
           "author": "",
           "date": "MÖ 4. yy",
-          "description": "",
-          "verification": "draft"
+          "description": "Qin devletinde merkezi yönetim, hukuk ve ödül-ceza düzeni güçlendirildi.",
+          "verification": "draft",
+          "concepts": [
+            "legalizm",
+            "devlet"
+          ]
         },
         {
           "id": "fe-add-2-308",
@@ -4873,8 +4888,12 @@
           "title": "Qin birleşmesi",
           "author": "",
           "date": "MÖ 221",
-          "description": "",
-          "verification": "draft"
+          "description": "Rakip krallıkların birleşmesi yazı ve ölçü standartlarıyla merkezi imparatorluk modelini güçlendirdi.",
+          "verification": "draft",
+          "concepts": [
+            "merkezileşme",
+            "standartlaşma"
+          ]
         },
         {
           "id": "fe-add-3-309",
@@ -4884,8 +4903,12 @@
           "title": "Han Hanedanı",
           "author": "",
           "date": "MÖ 206–MS 220",
-          "description": "",
-          "verification": "draft"
+          "description": "İmparatorluk kurumları ve klasik eğitim uzun süreli siyasi ve kültürel modeller oluşturdu.",
+          "verification": "draft",
+          "concepts": [
+            "imparatorluk",
+            "klasikler"
+          ]
         },
         {
           "id": "fe-add-3-310",
@@ -4895,8 +4918,12 @@
           "title": "İmparatorluk Akademisi",
           "author": "",
           "date": "MÖ 124",
-          "description": "",
-          "verification": "draft"
+          "description": "Klasik metinlerin devlet görevlilerinin eğitimindeki kurumsal rolü güçlendi.",
+          "verification": "draft",
+          "concepts": [
+            "eğitim",
+            "Konfüçyüsçülük"
+          ]
         },
         {
           "id": "fe-add-3-311",
@@ -4906,8 +4933,12 @@
           "title": "İpek Yolu bağlantıları",
           "author": "",
           "date": "MÖ 2. yy",
-          "description": "",
-          "verification": "draft"
+          "description": "Avrasya ticaret ağları dini öğretilerin, nesnelerin ve bilgilerin dolaşımını kolaylaştırdı.",
+          "verification": "draft",
+          "concepts": [
+            "ticaret",
+            "kültürel aktarım"
+          ]
         },
         {
           "id": "fe-add-3-312",
@@ -4917,8 +4948,12 @@
           "title": "Sarı Türban İsyanı",
           "author": "",
           "date": "184",
-          "description": "",
-          "verification": "draft"
+          "description": "Dini kurtuluş beklentileriyle toplumsal huzursuzluk Han yönetimine karşı birleşti.",
+          "verification": "draft",
+          "concepts": [
+            "din",
+            "toplumsal kriz"
+          ]
         },
         {
           "id": "fe-add-4-313",
@@ -4928,8 +4963,12 @@
           "title": "Üç Krallık",
           "author": "",
           "date": "220–280",
-          "description": "",
-          "verification": "draft"
+          "description": "Han sonrası siyasi parçalanma yönetim, sadakat ve meşruiyet tartışmalarına tarihsel malzeme sağladı.",
+          "verification": "draft",
+          "concepts": [
+            "meşruiyet",
+            "siyaset"
+          ]
         },
         {
           "id": "fe-add-4-314",
@@ -4939,8 +4978,12 @@
           "title": "Kumārajīva çevirileri",
           "author": "",
           "date": "401–413",
-          "description": "",
-          "verification": "draft"
+          "description": "Budist metinlerin Çince çevirileri boşluk öğretisinin ve Mahayana düşüncesinin yayılmasını kolaylaştırdı.",
+          "verification": "draft",
+          "concepts": [
+            "çeviri",
+            "Budizm"
+          ]
         },
         {
           "id": "fe-add-4-315",
@@ -4950,8 +4993,12 @@
           "title": "Sui birleşmesi",
           "author": "",
           "date": "589",
-          "description": "",
-          "verification": "draft"
+          "description": "Uzun siyasi parçalanmanın ardından merkezi yönetim yeniden kuruldu.",
+          "verification": "draft",
+          "concepts": [
+            "birleşme",
+            "devlet"
+          ]
         },
         {
           "id": "fe-add-4-316",
@@ -4961,8 +5008,12 @@
           "title": "Goguryeo’da Budizm",
           "author": "",
           "date": "372",
-          "description": "",
-          "verification": "draft"
+          "description": "Budizmin saray himayesi kazanması Kore'de dini kurumların gelişimini destekledi.",
+          "verification": "draft",
+          "concepts": [
+            "Budizm",
+            "himaye"
+          ]
         },
         {
           "id": "fe-add-4-317",
@@ -4972,8 +5023,12 @@
           "title": "Budizmin gelişi",
           "author": "",
           "date": "538/552",
-          "description": "",
-          "verification": "draft"
+          "description": "Kore üzerinden Japon sarayına ulaşan Budizm yeni ritüel ve sanat biçimleri getirdi.",
+          "verification": "draft",
+          "concepts": [
+            "Budizm",
+            "aktarım"
+          ]
         },
         {
           "id": "fe-add-5-318",
@@ -4983,8 +5038,12 @@
           "title": "Tang Hanedanı",
           "author": "",
           "date": "618–907",
-          "description": "",
-          "verification": "draft"
+          "description": "Uluslararası kültürel alışveriş ve saray himayesi şiir, sanat ve Budist okulların gelişimini destekledi.",
+          "verification": "draft",
+          "concepts": [
+            "kozmopolitlik",
+            "sanat"
+          ]
         },
         {
           "id": "fe-add-5-319",
@@ -4994,8 +5053,12 @@
           "title": "Xuanzang’ın yolculuğu",
           "author": "",
           "date": "629–645",
-          "description": "",
-          "verification": "draft"
+          "description": "Hindistan'dan getirilen metinler Çin Budist düşüncesinde yeni çeviri ve yorum çalışmalarına temel oldu.",
+          "verification": "draft",
+          "concepts": [
+            "çeviri",
+            "Yogācāra"
+          ]
         },
         {
           "id": "fe-add-5-320",
@@ -5005,8 +5068,12 @@
           "title": "Budizm karşıtı baskı",
           "author": "",
           "date": "845",
-          "description": "",
-          "verification": "draft"
+          "description": "Tang yönetiminin manastırlara yönelik yaptırımları dini kurumların ekonomik ve siyasi konumunu değiştirdi.",
+          "verification": "draft",
+          "concepts": [
+            "din",
+            "devlet"
+          ]
         },
         {
           "id": "fe-add-5-321",
@@ -5016,8 +5083,12 @@
           "title": "Silla birleşmesi",
           "author": "",
           "date": "676",
-          "description": "",
-          "verification": "draft"
+          "description": "Silla'nın yarımadanın büyük bölümünü denetlemesi Budist sanat ve kurumların geliştiği bir ortam yarattı.",
+          "verification": "draft",
+          "concepts": [
+            "Silla",
+            "Budizm"
+          ]
         },
         {
           "id": "fe-add-5-322",
@@ -5027,8 +5098,12 @@
           "title": "Nara dönemi",
           "author": "",
           "date": "710–794",
-          "description": "",
-          "verification": "draft"
+          "description": "Planlı başkent ve devlet destekli tapınaklar kıta Asyası kurumlarının Japonya'ya uyarlanmasını gösterdi.",
+          "verification": "draft",
+          "concepts": [
+            "kent",
+            "devlet Budizmi"
+          ]
         },
         {
           "id": "fe-add-5-323",
@@ -5038,8 +5113,12 @@
           "title": "Ngô bağımsızlığı",
           "author": "",
           "date": "939",
-          "description": "",
-          "verification": "draft"
+          "description": "Çin yönetiminden ayrılan Vietnam'da bağımsız hanedan kurumlarının gelişimi hızlandı.",
+          "verification": "draft",
+          "concepts": [
+            "bağımsızlık",
+            "devlet"
+          ]
         },
         {
           "id": "fe-add-6-324",
@@ -5049,8 +5128,12 @@
           "title": "Song Hanedanı",
           "author": "",
           "date": "960–1279",
-          "description": "",
-          "verification": "draft"
+          "description": "Kentleşme, basım ve klasik öğrenim Neo-Konfüçyüsçü düşüncenin geliştiği ortamı oluşturdu.",
+          "verification": "draft",
+          "concepts": [
+            "basım",
+            "Neo-Konfüçyüsçülük"
+          ]
         },
         {
           "id": "fe-add-6-325",
@@ -5060,8 +5143,12 @@
           "title": "Yuan Hanedanı",
           "author": "",
           "date": "1271–1368",
-          "description": "",
-          "verification": "draft"
+          "description": "Moğol yönetimi Avrasya bağlantılarını ve Çin'deki kültürel hiyerarşileri yeniden biçimlendirdi.",
+          "verification": "draft",
+          "concepts": [
+            "Avrasya",
+            "imparatorluk"
+          ]
         },
         {
           "id": "fe-add-6-326",
@@ -5071,8 +5158,12 @@
           "title": "Kamakura yönetimi",
           "author": "",
           "date": "1192–1333",
-          "description": "",
-          "verification": "draft"
+          "description": "Savaşçı yönetimin yükselişi ve yeni Budist hareketler Japon dini ve siyasi yaşamını dönüştürdü.",
+          "verification": "draft",
+          "concepts": [
+            "savaşçı sınıf",
+            "Budizm"
+          ]
         },
         {
           "id": "fe-add-6-327",
@@ -5082,8 +5173,12 @@
           "title": "Trúc Lâm geleneği",
           "author": "",
           "date": "13. yy",
-          "description": "",
-          "verification": "draft"
+          "description": "Vietnam'da saray ve manastır çevrelerini birleştiren yerel Thiền geleneği gelişti.",
+          "verification": "draft",
+          "concepts": [
+            "Thiền",
+            "yerel gelenek"
+          ]
         },
         {
           "id": "fe-add-7-328",
@@ -5093,8 +5188,12 @@
           "title": "Ming Hanedanı",
           "author": "",
           "date": "1368–1644",
-          "description": "",
-          "verification": "draft"
+          "description": "Klasik eğitim ve imparatorluk kurumları sürerken zihin merkezli ahlak yorumları gelişti.",
+          "verification": "draft",
+          "concepts": [
+            "ahlak",
+            "klasikler"
+          ]
         },
         {
           "id": "fe-add-7-329",
@@ -5104,8 +5203,12 @@
           "title": "Matteo Ricci’nin Pekin’e gelişi",
           "author": "",
           "date": "1601",
-          "description": "",
-          "verification": "draft"
+          "description": "Cizvit misyonu Avrupa matematiği, astronomisi ve Hristiyan düşüncesiyle karşılaşmaları artırdı.",
+          "verification": "draft",
+          "concepts": [
+            "bilim",
+            "dinlerarası diyalog"
+          ]
         },
         {
           "id": "fe-add-7-330",
@@ -5115,8 +5218,12 @@
           "title": "Joseon kuruluşu",
           "author": "",
           "date": "1392",
-          "description": "",
-          "verification": "draft"
+          "description": "Neo-Konfüçyüsçülük devlet kurumları ve eğitimde merkezi konum kazandı.",
+          "verification": "draft",
+          "concepts": [
+            "Neo-Konfüçyüsçülük",
+            "devlet"
+          ]
         },
         {
           "id": "fe-add-7-331",
@@ -5126,8 +5233,12 @@
           "title": "Hangul’un ilanı",
           "author": "",
           "date": "1446",
-          "description": "",
-          "verification": "draft"
+          "description": "Korece için geliştirilen yazı sistemi okuryazarlığın genişlemesine yeni olanaklar sundu.",
+          "verification": "draft",
+          "concepts": [
+            "yazı",
+            "eğitim"
+          ]
         },
         {
           "id": "fe-add-7-332",
@@ -5137,8 +5248,12 @@
           "title": "Tokugawa yönetimi",
           "author": "",
           "date": "1603",
-          "description": "",
-          "verification": "draft"
+          "description": "Uzun süreli siyasi düzen kent kültürü ve farklı Konfüçyüsçü öğrenim çevrelerinin gelişmesini destekledi.",
+          "verification": "draft",
+          "concepts": [
+            "Edo",
+            "kent kültürü"
+          ]
         },
         {
           "id": "fe-add-8-333",
@@ -5148,8 +5263,12 @@
           "title": "Qing Hanedanı",
           "author": "",
           "date": "1644–1912",
-          "description": "",
-          "verification": "draft"
+          "description": "Çok etnili imparatorluk yönetimi ve metin eleştirisine dayalı klasik araştırmalar gelişti.",
+          "verification": "draft",
+          "concepts": [
+            "filoloji",
+            "imparatorluk"
+          ]
         },
         {
           "id": "fe-add-8-334",
@@ -5159,8 +5278,12 @@
           "title": "Kaitai Shinsho",
           "author": "",
           "date": "1774",
-          "description": "",
-          "verification": "draft"
+          "description": "Avrupa anatomi bilgisinin Japoncaya aktarılması Hollanda öğreniminin gelişimini gösterdi.",
+          "verification": "draft",
+          "concepts": [
+            "anatomi",
+            "çeviri"
+          ]
         },
         {
           "id": "fe-add-8-335",
@@ -5170,8 +5293,12 @@
           "title": "Katolik cemaatinin oluşumu",
           "author": "",
           "date": "1784",
-          "description": "",
-          "verification": "draft"
+          "description": "Koreli öğrenim çevreleri aracılığıyla Katolik düşünce yerel dini tartışmalara katıldı.",
+          "verification": "draft",
+          "concepts": [
+            "Katoliklik",
+            "din"
+          ]
         },
         {
           "id": "fe-add-8-336",
@@ -5181,8 +5308,12 @@
           "title": "Nguyễn Hanedanı",
           "author": "",
           "date": "1802",
-          "description": "",
-          "verification": "draft"
+          "description": "Vietnam'ın hanedan birliği klasik bürokrasi ve saray kültürünün yeniden düzenlenmesini sağladı.",
+          "verification": "draft",
+          "concepts": [
+            "bürokrasi",
+            "devlet"
+          ]
         },
         {
           "id": "fe-add-9-337",
@@ -5192,8 +5323,12 @@
           "title": "Birinci Afyon Savaşı",
           "author": "",
           "date": "1839–1842",
-          "description": "",
-          "verification": "draft"
+          "description": "Askeri yenilgi ve eşitsiz antlaşmalar Çin'de egemenlik ve reform tartışmalarını derinleştirdi.",
+          "verification": "draft",
+          "concepts": [
+            "egemenlik",
+            "reform"
+          ]
         },
         {
           "id": "fe-add-9-338",
@@ -5203,8 +5338,12 @@
           "title": "Yüz Gün Reformu",
           "author": "",
           "date": "1898",
-          "description": "",
-          "verification": "draft"
+          "description": "Eğitim ve devlet kurumlarını yenileme girişimi reformcu düşüncenin siyasi sınırlarını gösterdi.",
+          "verification": "draft",
+          "concepts": [
+            "reform",
+            "eğitim"
+          ]
         },
         {
           "id": "fe-add-9-339",
@@ -5214,8 +5353,12 @@
           "title": "Sınav sisteminin kaldırılması",
           "author": "",
           "date": "1905",
-          "description": "",
-          "verification": "draft"
+          "description": "Klasik sınavlara dayalı bürokratik kariyer sona ererken modern eğitim kurumları önem kazandı.",
+          "verification": "draft",
+          "concepts": [
+            "eğitim",
+            "modernleşme"
+          ]
         },
         {
           "id": "fe-add-9-340",
@@ -5225,8 +5368,12 @@
           "title": "Cumhuriyet",
           "author": "",
           "date": "1912",
-          "description": "",
-          "verification": "draft"
+          "description": "Hanedan yönetiminin sona ermesi yurttaşlık ve cumhuriyetçi siyaset tartışmalarını güçlendirdi.",
+          "verification": "draft",
+          "concepts": [
+            "cumhuriyet",
+            "yurttaşlık"
+          ]
         },
         {
           "id": "fe-add-9-341",
@@ -5236,8 +5383,12 @@
           "title": "Dört Mayıs Hareketi",
           "author": "",
           "date": "1919",
-          "description": "",
-          "verification": "draft"
+          "description": "Öğrenci protestoları bilim, demokrasi, dil ve gelenek üzerine yeni kültürel tartışmaları hızlandırdı.",
+          "verification": "draft",
+          "concepts": [
+            "bilim",
+            "demokrasi"
+          ]
         },
         {
           "id": "fe-add-9-342",
@@ -5247,8 +5398,12 @@
           "title": "Meiji Restorasyonu",
           "author": "",
           "date": "1868",
-          "description": "",
-          "verification": "draft"
+          "description": "Japon devletinin yeniden örgütlenmesi modern eğitim, sanayi ve siyasi kimlik tartışmalarını hızlandırdı.",
+          "verification": "draft",
+          "concepts": [
+            "modernleşme",
+            "eğitim"
+          ]
         },
         {
           "id": "fe-add-9-343",
@@ -5258,8 +5413,12 @@
           "title": "Donghak ayaklanması",
           "author": "",
           "date": "1894",
-          "description": "",
-          "verification": "draft"
+          "description": "Dini ve toplumsal reform talepleri köylü hareketinde birleşti.",
+          "verification": "draft",
+          "concepts": [
+            "Donghak",
+            "eşitlik"
+          ]
         },
         {
           "id": "fe-add-9-344",
@@ -5269,8 +5428,12 @@
           "title": "Japon ilhakı",
           "author": "",
           "date": "1910",
-          "description": "",
-          "verification": "draft"
+          "description": "Kore'nin egemenliğini kaybetmesi bağımsızlık ve kültürel kimlik tartışmalarını derinleştirdi.",
+          "verification": "draft",
+          "concepts": [
+            "sömürgecilik",
+            "kimlik"
+          ]
         },
         {
           "id": "fe-add-9-345",
@@ -5280,8 +5443,12 @@
           "title": "Bir Mart Hareketi",
           "author": "",
           "date": "1919",
-          "description": "",
-          "verification": "draft"
+          "description": "Bağımsızlık gösterileri Kore'nin siyasi örgütlenmesini ve ulusal bilincini güçlendirdi.",
+          "verification": "draft",
+          "concepts": [
+            "bağımsızlık",
+            "yurttaşlık"
+          ]
         },
         {
           "id": "fe-add-9-346",
@@ -5291,8 +5458,12 @@
           "title": "Fransız Hindiçini",
           "author": "",
           "date": "1887",
-          "description": "",
-          "verification": "draft"
+          "description": "Sömürge yönetimi Vietnam'da eğitim, dil ve siyasi bağımsızlık tartışmalarını dönüştürdü.",
+          "verification": "draft",
+          "concepts": [
+            "sömürgecilik",
+            "eğitim"
+          ]
         },
         {
           "id": "fe-add-10-347",
@@ -5302,8 +5473,12 @@
           "title": "Çin Halk Cumhuriyeti",
           "author": "",
           "date": "1949",
-          "description": "",
-          "verification": "draft"
+          "description": "Yeni siyasi düzen Marksist düşünceyi devlet kurumları ve eğitimde merkezi konuma taşıdı.",
+          "verification": "draft",
+          "concepts": [
+            "Marksizm",
+            "devlet"
+          ]
         },
         {
           "id": "fe-add-10-348",
@@ -5313,8 +5488,12 @@
           "title": "Kültür Devrimi",
           "author": "",
           "date": "1966–1976",
-          "description": "",
-          "verification": "draft"
+          "description": "Siyasi kampanyalar eğitim, kültürel miras ve entelektüel yaşamda ağır kesintilere yol açtı.",
+          "verification": "draft",
+          "concepts": [
+            "kültür",
+            "ideoloji"
+          ]
         },
         {
           "id": "fe-add-10-349",
@@ -5324,8 +5503,12 @@
           "title": "Ekonomik reformlar",
           "author": "",
           "date": "1978",
-          "description": "",
-          "verification": "draft"
+          "description": "Piyasa mekanizmalarının genişlemesi kalkınma ve sosyalist yönetim üzerine yeni tartışmalar doğurdu.",
+          "verification": "draft",
+          "concepts": [
+            "piyasa",
+            "kalkınma"
+          ]
         },
         {
           "id": "fe-add-10-350",
@@ -5335,8 +5518,12 @@
           "title": "Tiananmen protestoları",
           "author": "",
           "date": "1989",
-          "description": "",
-          "verification": "draft"
+          "description": "Siyasi reform talepleri ve protestoların bastırılması özgürlük ve devlet otoritesi tartışmalarında dönüm noktası oldu.",
+          "verification": "draft",
+          "concepts": [
+            "özgürlük",
+            "otorite"
+          ]
         },
         {
           "id": "fe-add-10-351",
@@ -5346,8 +5533,12 @@
           "title": "Kore Savaşı",
           "author": "",
           "date": "1950–1953",
-          "description": "",
-          "verification": "draft"
+          "description": "Yarımadanın bölünmesini kalıcılaştıran savaş kimlik, ideoloji ve kolektif hafıza üzerinde derin izler bıraktı.",
+          "verification": "draft",
+          "concepts": [
+            "bölünme",
+            "hafıza"
+          ]
         },
         {
           "id": "fe-add-10-352",
@@ -5357,8 +5548,12 @@
           "title": "Demokratikleşme",
           "author": "",
           "date": "1987",
-          "description": "",
-          "verification": "draft"
+          "description": "Güney Kore'deki kitlesel hareketler doğrudan başkanlık seçimlerine geçişi sağladı.",
+          "verification": "draft",
+          "concepts": [
+            "demokrasi",
+            "yurttaşlık"
+          ]
         },
         {
           "id": "fe-add-10-353",
@@ -5368,8 +5563,12 @@
           "title": "Yeni anayasa",
           "author": "",
           "date": "1947",
-          "description": "",
-          "verification": "draft"
+          "description": "Japonya'nın savaş sonrası anayasal düzeni halk egemenliği ve barışçılık ilkelerini öne çıkardı.",
+          "verification": "draft",
+          "concepts": [
+            "anayasa",
+            "barışçılık"
+          ]
         },
         {
           "id": "fe-add-10-354",
@@ -5379,8 +5578,12 @@
           "title": "Vietnam Savaşı",
           "author": "",
           "date": "1955–1975",
-          "description": "",
-          "verification": "draft"
+          "description": "Savaş ve ardından birleşme Vietnam edebiyatında hafıza, kayıp ve siyasi kimlik temalarını güçlendirdi.",
+          "verification": "draft",
+          "concepts": [
+            "hafıza",
+            "birleşme"
+          ]
         },
         {
           "id": "fe-add-10-355",
@@ -5390,8 +5593,12 @@
           "title": "Đổi Mới",
           "author": "",
           "date": "1986",
-          "description": "",
-          "verification": "draft"
+          "description": "Ekonomik yenilenme politikaları piyasa, sosyalizm ve kalkınma ilişkisini yeniden şekillendirdi.",
+          "verification": "draft",
+          "concepts": [
+            "reform",
+            "kalkınma"
+          ]
         },
         {
           "id": "fe-add-2-356",
@@ -5399,10 +5606,14 @@
           "region": "Çin",
           "category": "Görsel sanatlar",
           "title": "Kadın, ejderha ve anka",
-          "author": "MÖ 3. yy",
-          "date": "",
-          "description": "",
-          "verification": "draft"
+          "author": "Anonim / gelenek",
+          "date": "MÖ 3. yy",
+          "description": "İpek üzerine çizilmiş cenaze resmi insan figürüyle mitolojik varlıkları birleştirir.",
+          "verification": "draft",
+          "concepts": [
+            "ipek",
+            "ölüm sonrası"
+          ]
         },
         {
           "id": "fe-add-2-357",
@@ -5410,10 +5621,14 @@
           "region": "Çin",
           "category": "Görsel sanatlar",
           "title": "Zeng Markisi Yi lake eserleri",
-          "author": "MÖ 5. yy",
-          "date": "",
-          "description": "",
-          "verification": "draft"
+          "author": "Anonim / gelenek",
+          "date": "MÖ 5. yy",
+          "description": "Lake kaplar ve süslemeler seçkin mezar kültürünün zanaat ve ritüel estetiğini gösterir.",
+          "verification": "draft",
+          "concepts": [
+            "lake",
+            "ritüel"
+          ]
         },
         {
           "id": "fe-add-2-358",
@@ -5421,10 +5636,14 @@
           "region": "Japonya",
           "category": "Görsel sanatlar",
           "title": "Shakōki Dogū",
-          "author": "MÖ 1. binyıl",
-          "date": "",
-          "description": "",
-          "verification": "draft"
+          "author": "Anonim / gelenek",
+          "date": "MÖ 1000–300 civarı",
+          "description": "Büyük gözlü pişmiş toprak figürler geç Jōmon döneminin simgesel sanatını temsil eder; işlevleri kesin değildir.",
+          "verification": "draft",
+          "concepts": [
+            "seramik",
+            "simge"
+          ]
         },
         {
           "id": "fe-add-3-359",
@@ -5432,10 +5651,14 @@
           "region": "Çin",
           "category": "Görsel sanatlar",
           "title": "Toprak Askerler",
-          "author": "MÖ 3. yy",
-          "date": "",
-          "description": "",
-          "verification": "draft"
+          "author": "Anonim / gelenek",
+          "date": "MÖ 3. yy",
+          "description": "Qin imparatorunun mezarındaki gerçek boyutlu kil figürler imparatorluk gücünü cenaze sanatına taşır.",
+          "verification": "draft",
+          "concepts": [
+            "heykel",
+            "mezar"
+          ]
         },
         {
           "id": "fe-add-3-360",
@@ -5443,10 +5666,14 @@
           "region": "Çin",
           "category": "Görsel sanatlar",
           "title": "Lady Dai cenaze sancağı",
-          "author": "MÖ 2. yy",
-          "date": "",
-          "description": "",
-          "verification": "draft"
+          "author": "Anonim / gelenek",
+          "date": "MÖ 2. yy",
+          "description": "İpek sancak göksel, dünyevi ve yeraltı imgeleriyle Han ölüm sonrası tasavvurlarını yansıtır.",
+          "verification": "draft",
+          "concepts": [
+            "ipek",
+            "kozmoloji"
+          ]
         },
         {
           "id": "fe-add-3-361",
@@ -5454,10 +5681,14 @@
           "region": "Çin",
           "category": "Görsel sanatlar",
           "title": "Gansu Uçan Atı",
-          "author": "MS 2. yy",
-          "date": "",
-          "description": "",
-          "verification": "draft"
+          "author": "Anonim / gelenek",
+          "date": "MS 2. yy civarı",
+          "description": "Bronz at heykeli hareket ve dengeyi tek ayak altındaki kuş figürüyle ifade eder.",
+          "verification": "draft",
+          "concepts": [
+            "bronz",
+            "hareket"
+          ]
         },
         {
           "id": "fe-add-3-362",
@@ -5465,10 +5696,14 @@
           "region": "Çin",
           "category": "Görsel sanatlar",
           "title": "Wu Liang kabartmaları",
-          "author": "MS 2. yy",
-          "date": "",
-          "description": "",
-          "verification": "draft"
+          "author": "Anonim / gelenek",
+          "date": "MS 2. yy",
+          "description": "Taş kabartmalar tarihsel ve mitolojik sahnelerle ahlaki örnekleri görselleştirir.",
+          "verification": "draft",
+          "concepts": [
+            "kabartma",
+            "erdem"
+          ]
         },
         {
           "id": "fe-add-4-363",
@@ -5477,9 +5712,13 @@
           "category": "Görsel sanatlar",
           "title": "Saray Hanımlarına Öğütler",
           "author": "Gu Kaizhi",
-          "date": "",
-          "description": "",
-          "verification": "draft"
+          "date": "4–5. yy özgün tasarım; sonraki kopya",
+          "description": "Gu Kaizhi'ye atfedilen figürlü rulo saray kadınlarına yönelik ahlaki öğütleri resimler.",
+          "verification": "draft",
+          "concepts": [
+            "figür",
+            "ahlak"
+          ]
         },
         {
           "id": "fe-add-4-364",
@@ -5488,9 +5727,13 @@
           "category": "Görsel sanatlar",
           "title": "Luo Nehri Tanrıçası",
           "author": "Gu Kaizhi",
-          "date": "",
-          "description": "",
-          "verification": "draft"
+          "date": "4. yy özgün tasarım; sonraki kopyalar",
+          "description": "Şiirsel bir karşılaşmayı manzara ve figürlerin ardışık düzeniyle anlatır.",
+          "verification": "draft",
+          "concepts": [
+            "şiir",
+            "mitoloji"
+          ]
         },
         {
           "id": "fe-add-4-365",
@@ -5498,10 +5741,14 @@
           "region": "Kore",
           "category": "Görsel sanatlar",
           "title": "Goguryeo mezar resimleri",
-          "author": "4–7. yy",
-          "date": "",
-          "description": "",
-          "verification": "draft"
+          "author": "Anonim / gelenek",
+          "date": "4–7. yy",
+          "description": "Mezar duvarlarındaki av, gündelik yaşam ve kozmik koruyucu imgeleri ölüm sonrası inançları gösterir.",
+          "verification": "draft",
+          "concepts": [
+            "duvar resmi",
+            "kozmoloji"
+          ]
         },
         {
           "id": "fe-add-5-366",
@@ -5510,9 +5757,13 @@
           "category": "Görsel sanatlar",
           "title": "On Üç İmparator",
           "author": "Yan Liben",
-          "date": "",
-          "description": "",
-          "verification": "draft"
+          "date": "7. yy tasarımına atfedilir",
+          "description": "Hükümdar portreleri siyasi karakter ve tarihsel meşruiyet üzerine görsel anlatı kurar.",
+          "verification": "draft",
+          "concepts": [
+            "portre",
+            "iktidar"
+          ]
         },
         {
           "id": "fe-add-5-367",
@@ -5521,9 +5772,14 @@
           "category": "Görsel sanatlar",
           "title": "Gece Parlayan Beyaz",
           "author": "Han Gan",
-          "date": "",
-          "description": "",
-          "verification": "draft"
+          "date": "750 civarı",
+          "description": "Mürekkep çizgileriyle imparatorluk atının canlılığını ve hareketini ifade eden rulo resimdir.",
+          "verification": "draft",
+          "concepts": [
+            "mürekkep",
+            "canlılık"
+          ],
+          "source": "https://www.metmuseum.org/exhibitions/listings/2008/anatomy-of-a-masterpiece/photo-gallery"
         },
         {
           "id": "fe-add-5-368",
@@ -5532,9 +5788,13 @@
           "category": "Görsel sanatlar",
           "title": "İpek Hazırlayan Saray Hanımları",
           "author": "Zhang Xuan",
-          "date": "",
-          "description": "",
-          "verification": "draft"
+          "date": "8. yy tasarımı; 12. yy kopyası",
+          "description": "Saray kadınlarının ipek işleme faaliyetlerini figürlü rulo biçiminde gösterir.",
+          "verification": "draft",
+          "concepts": [
+            "ipek",
+            "saray"
+          ]
         },
         {
           "id": "fe-add-5-369",
@@ -5543,9 +5803,13 @@
           "category": "Görsel sanatlar",
           "title": "Shaka Üçlüsü",
           "author": "Tori Busshi",
-          "date": "",
-          "description": "",
-          "verification": "draft"
+          "date": "623",
+          "description": "Bronz Buda ve iki eşlikçi figür erken Japon Budist heykelinin kıta Asyası etkilerini gösterir.",
+          "verification": "draft",
+          "concepts": [
+            "bronz",
+            "Budizm"
+          ]
         },
         {
           "id": "fe-add-5-370",
@@ -5553,10 +5817,14 @@
           "region": "Kore",
           "category": "Görsel sanatlar",
           "title": "Seokguram Buda heykeli",
-          "author": "8. yy",
-          "date": "",
-          "description": "",
-          "verification": "draft"
+          "author": "Anonim / gelenek",
+          "date": "8. yy",
+          "description": "Granit Buda figürü mağara tapınağının merkezi olarak aydınlanmayı temsil eder.",
+          "verification": "draft",
+          "concepts": [
+            "heykel",
+            "Budizm"
+          ]
         },
         {
           "id": "fe-add-6-371",
@@ -5565,9 +5833,13 @@
           "category": "Görsel sanatlar",
           "title": "Dağlar ve Dereler Arasında Yolcular",
           "author": "Fan Kuan",
-          "date": "",
-          "description": "",
-          "verification": "draft"
+          "date": "1000 civarı",
+          "description": "Anıtsal dağ kütlesi karşısındaki küçük yolcular insanın doğadaki ölçeğini vurgular.",
+          "verification": "draft",
+          "concepts": [
+            "shanshui",
+            "doğa"
+          ]
         },
         {
           "id": "fe-add-6-372",
@@ -5576,9 +5848,14 @@
           "category": "Görsel sanatlar",
           "title": "Erken İlkbahar",
           "author": "Guo Xi",
-          "date": "",
-          "description": "",
-          "verification": "draft"
+          "date": "1072",
+          "description": "Sisli dağlar ve farklı bakış düzlemleri mevsimsel dönüşümü geniş bir manzarada birleştirir.",
+          "verification": "draft",
+          "concepts": [
+            "shanshui",
+            "mevsim"
+          ],
+          "source": "https://mofa.fsu.edu/wp-content/uploads/sites/3/2018/05/Early-Spring-by-Guo-Xi-Abby-Mann.pdf"
         },
         {
           "id": "fe-add-6-373",
@@ -5587,9 +5864,13 @@
           "category": "Görsel sanatlar",
           "title": "Qingming Festivali",
           "author": "Zhang Zeduan",
-          "date": "",
-          "description": "",
-          "verification": "draft"
+          "date": "12. yy başı",
+          "description": "Uzun rulo üzerinde köprüler, ticaret ve gündelik kent yaşamı ayrıntılı biçimde betimlenir.",
+          "verification": "draft",
+          "concepts": [
+            "kent",
+            "gündelik yaşam"
+          ]
         },
         {
           "id": "fe-add-6-374",
@@ -5598,9 +5879,13 @@
           "category": "Görsel sanatlar",
           "title": "Fuchun Dağlarında Yaşam",
           "author": "Huang Gongwang",
-          "date": "",
-          "description": "",
-          "verification": "draft"
+          "date": "1347–1350",
+          "description": "Mürekkep manzarası nehir boyunca değişen görünümleri edebiyatçı resim geleneğiyle aktarır.",
+          "verification": "draft",
+          "concepts": [
+            "mürekkep",
+            "edebiyatçı resmi"
+          ]
         },
         {
           "id": "fe-add-6-375",
@@ -5609,9 +5894,13 @@
           "category": "Görsel sanatlar",
           "title": "Altı Trabzon Hurması",
           "author": "Muqi",
-          "date": "",
-          "description": "",
-          "verification": "draft"
+          "date": "13. yy",
+          "description": "Az sayıda fırça darbesiyle meyvelerin biçim ve tonlarını öne çıkaran Chan geleneğiyle ilişkilendirilen resimdir.",
+          "verification": "draft",
+          "concepts": [
+            "sadelik",
+            "Chan"
+          ]
         },
         {
           "id": "fe-add-6-376",
@@ -5619,10 +5908,14 @@
           "region": "Japonya",
           "category": "Görsel sanatlar",
           "title": "Genji resimli ruloları",
-          "author": "12. yy",
-          "date": "",
-          "description": "",
-          "verification": "draft"
+          "author": "Anonim / gelenek",
+          "date": "12. yy",
+          "description": "Romanın saray sahnelerini renkli resimler ve kaligrafiyle birleştirir.",
+          "verification": "draft",
+          "concepts": [
+            "yamato-e",
+            "edebiyat"
+          ]
         },
         {
           "id": "fe-add-6-377",
@@ -5631,9 +5924,13 @@
           "category": "Görsel sanatlar",
           "title": "Su-Ay Avalokitesvara",
           "author": "Goryeo",
-          "date": "",
-          "description": "",
-          "verification": "draft"
+          "date": "13–14. yy",
+          "description": "Goryeo Budist resimlerinde merhamet bodhisattvasını zarif renk ve ayrıntılarla betimleyen temadır.",
+          "verification": "draft",
+          "concepts": [
+            "merhamet",
+            "Budizm"
+          ]
         },
         {
           "id": "fe-add-7-378",
@@ -5642,9 +5939,13 @@
           "category": "Görsel sanatlar",
           "title": "Lu Dağı",
           "author": "Shen Zhou",
-          "date": "",
-          "description": "",
-          "verification": "draft"
+          "date": "1467",
+          "description": "Shen Zhou'nun anıtsal manzarası klasik ustalara saygıyı kişisel fırça üslubuyla birleştirir.",
+          "verification": "draft",
+          "concepts": [
+            "manzara",
+            "gelenek"
+          ]
         },
         {
           "id": "fe-add-7-379",
@@ -5653,9 +5954,13 @@
           "category": "Görsel sanatlar",
           "title": "Qingbian Dağları",
           "author": "Dong Qichang",
-          "date": "",
-          "description": "",
-          "verification": "draft"
+          "date": "1617",
+          "description": "Dağ biçimlerini katmanlı fırça hareketleriyle yeniden kuran edebiyatçı resmidir.",
+          "verification": "draft",
+          "concepts": [
+            "fırça",
+            "manzara"
+          ]
         },
         {
           "id": "fe-add-7-380",
@@ -5664,9 +5969,13 @@
           "category": "Görsel sanatlar",
           "title": "Kış Manzarası",
           "author": "Sesshū",
-          "date": "",
-          "description": "",
-          "verification": "draft"
+          "date": "15. yy sonu",
+          "description": "Keskin mürekkep çizgileri ve boş alanlar kış doğasının yalın etkisini kurar.",
+          "verification": "draft",
+          "concepts": [
+            "mürekkep",
+            "boşluk"
+          ]
         },
         {
           "id": "fe-add-7-381",
@@ -5675,9 +5984,13 @@
           "category": "Görsel sanatlar",
           "title": "Çam Ağaçları",
           "author": "Hasegawa Tōhaku",
-          "date": "",
-          "description": "",
-          "verification": "draft"
+          "date": "16. yy sonu",
+          "description": "Sis içinde beliren çamlar paravan yüzeyinde boşluk ve ton ilişkisini öne çıkarır.",
+          "verification": "draft",
+          "concepts": [
+            "paravan",
+            "sis"
+          ]
         },
         {
           "id": "fe-add-7-382",
@@ -5686,9 +5999,13 @@
           "category": "Görsel sanatlar",
           "title": "Selvi",
           "author": "Kanō Eitoku",
-          "date": "",
-          "description": "",
-          "verification": "draft"
+          "date": "16. yy sonu",
+          "description": "Altın zemin üzerindeki anıtsal ağaç Momoyama dekoratif resminin güçlü biçimlerini gösterir.",
+          "verification": "draft",
+          "concepts": [
+            "altın",
+            "paravan"
+          ]
         },
         {
           "id": "fe-add-7-383",
@@ -5697,9 +6014,13 @@
           "category": "Görsel sanatlar",
           "title": "Rüya Yolculuğu",
           "author": "An Gyeon",
-          "date": "",
-          "description": "",
-          "verification": "draft"
+          "date": "1447",
+          "description": "İdeal bir şeftali bahçesine yapılan düşsel yolculuğu dağ manzarasıyla canlandırır.",
+          "verification": "draft",
+          "concepts": [
+            "rüya",
+            "manzara"
+          ]
         },
         {
           "id": "fe-add-8-384",
@@ -5708,9 +6029,13 @@
           "category": "Görsel sanatlar",
           "title": "On Bin Mürekkep Noktası",
           "author": "Shitao",
-          "date": "",
-          "description": "",
-          "verification": "draft"
+          "date": "17. yy sonu–18. yy başı",
+          "description": "Yoğun mürekkep dokusu ve özgür fırça kullanımıyla kişisel manzara üslubunu gösterir.",
+          "verification": "draft",
+          "concepts": [
+            "mürekkep",
+            "bireysellik"
+          ]
         },
         {
           "id": "fe-add-8-385",
@@ -5719,9 +6044,13 @@
           "category": "Görsel sanatlar",
           "title": "Süsenler",
           "author": "Ogata Kōrin",
-          "date": "",
-          "description": "",
-          "verification": "draft"
+          "date": "18. yy başı",
+          "description": "Altın zemin üzerinde tekrarlanan çiçek biçimleri Rinpa estetiğinin dekoratif ritmini kurar.",
+          "verification": "draft",
+          "concepts": [
+            "Rinpa",
+            "desen"
+          ]
         },
         {
           "id": "fe-add-8-386",
@@ -5730,9 +6059,13 @@
           "category": "Görsel sanatlar",
           "title": "Büyük Dalga",
           "author": "Hokusai",
-          "date": "",
-          "description": "",
-          "verification": "draft"
+          "date": "1830–1832 civarı",
+          "description": "Ahşap baskıda dev dalga, tekneler ve Fuji Dağı doğanın gücüyle insanın kırılganlığını karşılaştırır.",
+          "verification": "draft",
+          "concepts": [
+            "ukiyo-e",
+            "doğa"
+          ]
         },
         {
           "id": "fe-add-8-387",
@@ -5741,9 +6074,13 @@
           "category": "Görsel sanatlar",
           "title": "Kızıl Fuji",
           "author": "Hokusai",
-          "date": "",
-          "description": "",
-          "verification": "draft"
+          "date": "1830–1832 civarı",
+          "description": "Fuji'nin sabah ışığındaki görünümünü yalın renk alanlarıyla sunan ahşap baskıdır.",
+          "verification": "draft",
+          "concepts": [
+            "ukiyo-e",
+            "renk"
+          ]
         },
         {
           "id": "fe-add-8-388",
@@ -5752,9 +6089,13 @@
           "category": "Görsel sanatlar",
           "title": "Yağmur Sonrası Inwang",
           "author": "Jeong Seon",
-          "date": "",
-          "description": "",
-          "verification": "draft"
+          "date": "1751",
+          "description": "Kore dağının yağmur sonrası görünümünü yerel manzara geleneğiyle betimler.",
+          "verification": "draft",
+          "concepts": [
+            "gerçek manzara",
+            "mürekkep"
+          ]
         },
         {
           "id": "fe-add-8-389",
@@ -5763,9 +6104,13 @@
           "category": "Görsel sanatlar",
           "title": "Güreş",
           "author": "Kim Hong-do",
-          "date": "",
-          "description": "",
-          "verification": "draft"
+          "date": "18. yy sonu",
+          "description": "Güreşçileri ve izleyicileri gündelik hayatın canlı bir sahnesinde bir araya getirir.",
+          "verification": "draft",
+          "concepts": [
+            "tür resmi",
+            "gündelik yaşam"
+          ]
         },
         {
           "id": "fe-add-8-390",
@@ -5774,9 +6119,13 @@
           "category": "Görsel sanatlar",
           "title": "Đông Hồ halk baskıları",
           "author": "Gelenek",
-          "date": "",
-          "description": "",
-          "verification": "draft"
+          "date": "Geleneksel; tarih kesin değil",
+          "description": "Ahşap kalıplarla üretilen renkli halk baskıları bayramları, hayvanları ve toplumsal hicvi işler.",
+          "verification": "draft",
+          "concepts": [
+            "halk sanatı",
+            "baskı"
+          ]
         },
         {
           "id": "fe-add-9-391",
@@ -5785,9 +6134,13 @@
           "category": "Görsel sanatlar",
           "title": "Ani Sağanak",
           "author": "Hiroshige",
-          "date": "",
-          "description": "",
-          "verification": "draft"
+          "date": "1857",
+          "description": "Köprü üzerindeki yağmuru eğik çizgiler ve hareketli figürlerle anlatan kent manzarasıdır.",
+          "verification": "draft",
+          "concepts": [
+            "ukiyo-e",
+            "kent"
+          ]
         },
         {
           "id": "fe-add-9-392",
@@ -5796,9 +6149,13 @@
           "category": "Görsel sanatlar",
           "title": "Somon",
           "author": "Takahashi Yuichi",
-          "date": "",
-          "description": "",
-          "verification": "draft"
+          "date": "1877 civarı",
+          "description": "Yağlıboya natürmort Japon sanatında Batı kökenli gerçekçi resim tekniklerinin kullanımını gösterir.",
+          "verification": "draft",
+          "concepts": [
+            "yōga",
+            "natürmort"
+          ]
         },
         {
           "id": "fe-add-9-393",
@@ -5807,9 +6164,13 @@
           "category": "Görsel sanatlar",
           "title": "Metempsikoz",
           "author": "Yokoyama Taikan",
-          "date": "",
-          "description": "",
-          "verification": "draft"
+          "date": "1923",
+          "description": "Uzun mürekkep rulosu suyun döngüsünü doğadaki dönüşümün görsel anlatısına çevirir.",
+          "verification": "draft",
+          "concepts": [
+            "nihonga",
+            "dönüşüm"
+          ]
         },
         {
           "id": "fe-add-9-394",
@@ -5818,9 +6179,13 @@
           "category": "Görsel sanatlar",
           "title": "Tian Heng ve Beş Yüz Takipçisi",
           "author": "Xu Beihong",
-          "date": "",
-          "description": "",
-          "verification": "draft"
+          "date": "1930",
+          "description": "Tarihsel bir sadakat anlatısını Batı akademik yağlıboya tekniğiyle sahneler.",
+          "verification": "draft",
+          "concepts": [
+            "tarih resmi",
+            "sadakat"
+          ]
         },
         {
           "id": "fe-add-9-395",
@@ -5829,9 +6194,13 @@
           "category": "Görsel sanatlar",
           "title": "Ô Ăn Quan",
           "author": "Nguyễn Phan Chánh",
-          "date": "",
-          "description": "",
-          "verification": "draft"
+          "date": "1931",
+          "description": "Geleneksel oyun oynayan çocukları ipek resmin yumuşak renkleriyle betimler.",
+          "verification": "draft",
+          "concepts": [
+            "ipek",
+            "gündelik yaşam"
+          ]
         },
         {
           "id": "fe-add-10-396",
@@ -5840,9 +6209,13 @@
           "category": "Görsel sanatlar",
           "title": "Bu Ülke Güzelliklerle Dolu",
           "author": "Fu Baoshi ve Guan Shanyue",
-          "date": "",
-          "description": "",
-          "verification": "draft"
+          "date": "1959",
+          "description": "Anıtsal manzara resmi geleneksel fırça tekniklerini modern ulusal temsil ile birleştirir.",
+          "verification": "draft",
+          "concepts": [
+            "manzara",
+            "ulusal kimlik"
+          ]
         },
         {
           "id": "fe-add-10-397",
@@ -5851,9 +6224,13 @@
           "category": "Görsel sanatlar",
           "title": "Ayçiçeği Tohumları",
           "author": "Ai Weiwei",
-          "date": "",
-          "description": "",
-          "verification": "draft"
+          "date": "2010",
+          "description": "El yapımı porselen tohumların kitlesel düzeni emek ve birey-kitle ilişkisini düşündürür.",
+          "verification": "draft",
+          "concepts": [
+            "yerleştirme",
+            "emek"
+          ]
         },
         {
           "id": "fe-add-10-398",
@@ -5862,9 +6239,13 @@
           "category": "Görsel sanatlar",
           "title": "Dokuzuncu Dalga",
           "author": "Cai Guo-Qiang",
-          "date": "",
-          "description": "",
-          "verification": "draft"
+          "date": "2014",
+          "description": "Hayvan figürleri taşıyan tekne yerleştirmesi çevresel kırılganlık ve ekolojik kriz üzerine düşünür.",
+          "verification": "draft",
+          "concepts": [
+            "yerleştirme",
+            "ekoloji"
+          ]
         },
         {
           "id": "fe-add-10-399",
@@ -5873,9 +6254,13 @@
           "category": "Görsel sanatlar",
           "title": "Sonsuzluk Aynalı Oda",
           "author": "Yayoi Kusama",
-          "date": "",
-          "description": "",
-          "verification": "draft"
+          "date": "1965 ilk örnek",
+          "description": "Aynalar ve tekrar eden biçimler izleyicinin mekân ve sonsuzluk algısını dönüştürür.",
+          "verification": "draft",
+          "concepts": [
+            "yerleştirme",
+            "tekrar"
+          ]
         },
         {
           "id": "fe-add-10-400",
@@ -5884,9 +6269,13 @@
           "category": "Görsel sanatlar",
           "title": "TV Buddha",
           "author": "Nam June Paik",
-          "date": "",
-          "description": "",
-          "verification": "draft"
+          "date": "1974",
+          "description": "Buda heykelinin kendi canlı video görüntüsüyle karşılaşması teknoloji ve tefekkür ilişkisini sorgular.",
+          "verification": "draft",
+          "concepts": [
+            "video sanatı",
+            "tefekkür"
+          ]
         },
         {
           "id": "fe-add-10-401",
@@ -5895,9 +6284,13 @@
           "category": "Görsel sanatlar",
           "title": "From Line",
           "author": "Lee Ufan",
-          "date": "",
-          "description": "",
-          "verification": "draft"
+          "date": "1970'ler",
+          "description": "Tekrarlanan fırça çizgilerinin giderek solması zaman, beden ve malzeme ilişkisini görünür kılar.",
+          "verification": "draft",
+          "concepts": [
+            "minimalizm",
+            "zaman"
+          ]
         },
         {
           "id": "fe-add-10-402",
@@ -5906,9 +6299,13 @@
           "category": "Görsel sanatlar",
           "title": "The Colony",
           "author": "Dinh Q. Lê",
-          "date": "",
-          "description": "",
-          "verification": "draft"
+          "date": "2016",
+          "description": "Video yerleştirmesi uzak adalardaki guano çıkarımı üzerinden sömürgecilik ve emek tarihini inceler.",
+          "verification": "draft",
+          "concepts": [
+            "video",
+            "sömürgecilik"
+          ]
         }
       ],
       "links": [
