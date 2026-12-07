@@ -1,0 +1,568 @@
+{
+  "version": 1,
+  "maps": [
+    {
+      "id": "west",
+      "title": "Batı",
+      "status": "legacy",
+      "href": "../harita.html"
+    },
+    {
+      "id": "far-east",
+      "title": "Uzak Doğu",
+      "status": "pilot",
+      "periods": [
+        {
+          "id": "fe-1",
+          "title": "Kozmosu ve Düzeni Anlamak",
+          "date": "MÖ 1600–770",
+          "schools": [
+            "Erken Zhou ritüel düşüncesi"
+          ]
+        },
+        {
+          "id": "fe-2",
+          "title": "İnsanı ve Toplumu Anlamak",
+          "date": "MÖ 770–221",
+          "schools": [
+            "Konfüçyüsçülük",
+            "Taoizm",
+            "Mohizm",
+            "Legalizm",
+            "İsimler Okulu",
+            "Yin-Yang"
+          ]
+        },
+        {
+          "id": "fe-3",
+          "title": "İmparatorluk, Devlet ve Doğa",
+          "date": "MÖ 221 – MS 220"
+        },
+        {
+          "id": "fe-4",
+          "title": "Varlık, Boşluk ve İnanç",
+          "date": "220–589"
+        },
+        {
+          "id": "fe-5",
+          "title": "Zihni ve Hakikati Anlamak",
+          "date": "589–960"
+        },
+        {
+          "id": "fe-6",
+          "title": "Geleneği Yeniden Yorumlamak",
+          "date": "960–1368"
+        },
+        {
+          "id": "fe-7",
+          "title": "Bilinç, Erdem ve İktidar",
+          "date": "1368–1644"
+        },
+        {
+          "id": "fe-8",
+          "title": "Gelenek, Eleştiri ve Değişim",
+          "date": "1644–1840"
+        },
+        {
+          "id": "fe-9",
+          "title": "Modernleşme ve Kimlik",
+          "date": "1840–1945"
+        },
+        {
+          "id": "fe-10",
+          "title": "Modern İnsan ve Küresel Dünya",
+          "date": "1945–Günümüz"
+        }
+      ],
+      "records": [
+        {
+          "id": "fe-cn-shijing",
+          "period": "fe-1",
+          "region": "Çin",
+          "category": "Edebiyat",
+          "title": "Şiirler Kitabı",
+          "original": "Shijing",
+          "author": "Anonim",
+          "date": "MÖ 11–7. yy",
+          "description": "Ritüel, doğa ve toplumsal yaşam.",
+          "verification": "draft"
+        },
+        {
+          "id": "fe-cn-yijing",
+          "period": "fe-1",
+          "region": "Çin",
+          "category": "Felsefe",
+          "title": "Değişimler Kitabı",
+          "original": "Yijing",
+          "author": "Anonim",
+          "date": "Çok dönemli",
+          "description": "Değişim ve kozmik düzen; yorum katmanları daha geç tarihlidir.",
+          "verification": "draft",
+          "priority": "Mutlaka oku"
+        },
+        {
+          "id": "fe-cn-yinxu",
+          "period": "fe-1",
+          "region": "Çin",
+          "category": "Mimari",
+          "title": "Yinxu",
+          "author": "Shang kültürü",
+          "date": "MÖ 1300–1046 civarı",
+          "description": "Saray ve ritüel mekânları.",
+          "verification": "draft"
+        },
+        {
+          "id": "fe-cn-shujing",
+          "period": "fe-1",
+          "region": "Çin",
+          "category": "Felsefe",
+          "title": "Belgeler Kitabı",
+          "original": "Shujing",
+          "author": "Anonim",
+          "date": "Çok dönemli",
+          "description": "Yönetim, tarih ve ahlaki meşruiyet.",
+          "verification": "draft",
+          "priority": "Önerilen"
+        },
+        {
+          "id": "fe-cn-shang",
+          "period": "fe-1",
+          "region": "Çin",
+          "category": "Tarih",
+          "title": "Shang Hanedanı",
+          "original": "",
+          "author": "",
+          "date": "MÖ 1600–1046 civarı",
+          "description": "Ritüel yönetim ve kehanet yazıtları.",
+          "verification": "draft"
+        },
+        {
+          "id": "fe-cn-zhou",
+          "period": "fe-1",
+          "region": "Çin",
+          "category": "Tarih",
+          "title": "Zhou ve Göğün Yetkisi",
+          "original": "",
+          "author": "",
+          "date": "MÖ 1046 civarı",
+          "description": "Siyasi meşruiyetin ahlaki temeli.",
+          "verification": "draft"
+        },
+        {
+          "id": "fe-cn-bianzhong",
+          "period": "fe-1",
+          "region": "Çin",
+          "category": "Müzik",
+          "title": "Bronz çan geleneği",
+          "original": "Bianzhong",
+          "author": "Anonim",
+          "date": "MÖ 2. binyıl",
+          "description": "Ritüel müzik; özgün ses kayıtları yoktur.",
+          "verification": "draft"
+        },
+        {
+          "id": "fe-cn-yayue",
+          "period": "fe-1",
+          "region": "Çin",
+          "category": "Müzik",
+          "title": "Saray ritüel müziği",
+          "original": "Yayue",
+          "author": "Zhou geleneği",
+          "date": "MÖ 11–8. yy",
+          "description": "Ritüel ve toplumsal düzen.",
+          "verification": "draft"
+        },
+        {
+          "id": "fe-cn-houmuwu",
+          "period": "fe-1",
+          "region": "Çin",
+          "category": "Görsel sanatlar",
+          "title": "Houmuwu Ding",
+          "original": "",
+          "author": "Shang kültürü",
+          "date": "MÖ 12–11. yy",
+          "description": "Bronz ritüel kabı.",
+          "verification": "draft"
+        },
+        {
+          "id": "fe-cn-sanxingdui",
+          "period": "fe-1",
+          "region": "Çin",
+          "category": "Görsel sanatlar",
+          "title": "Sanxingdui bronz maskeleri",
+          "original": "",
+          "author": "Shu kültürü",
+          "date": "MÖ 12–11. yy",
+          "description": "Ritüel sembolizm.",
+          "verification": "draft"
+        },
+        {
+          "id": "fe-jp-dogu",
+          "period": "fe-1",
+          "region": "Japonya",
+          "category": "Görsel sanatlar",
+          "title": "Geç Jōmon Dogū",
+          "original": "",
+          "author": "Jōmon kültürü",
+          "date": "MÖ 2–1. binyıl",
+          "description": "Beden ve ritüel; işlevi tartışmalıdır.",
+          "verification": "draft"
+        },
+        {
+          "id": "fe-cn-fenghao",
+          "period": "fe-1",
+          "region": "Çin",
+          "category": "Mimari",
+          "title": "Fenghao",
+          "original": "",
+          "author": "Zhou kültürü",
+          "date": "MÖ 11–8. yy",
+          "description": "Başkent yerleşimi.",
+          "verification": "draft"
+        },
+        {
+          "id": "fe-cn-panlongcheng",
+          "period": "fe-1",
+          "region": "Çin",
+          "category": "Mimari",
+          "title": "Panlongcheng",
+          "original": "",
+          "author": "Shang kültürü",
+          "date": "MÖ 16–13. yy",
+          "description": "Kentleşme ve hiyerarşi.",
+          "verification": "draft"
+        },
+        {
+          "id": "fe-cn-lunyu",
+          "period": "fe-2",
+          "region": "Çin",
+          "category": "Felsefe",
+          "title": "Konuşmalar",
+          "original": "Lunyu",
+          "author": "Konfüçyüs ve takipçileri",
+          "date": "MÖ 5–3. yy",
+          "description": "Erdem, ritüel ve insan ilişkileri.",
+          "verification": "draft",
+          "priority": "Mutlaka oku"
+        },
+        {
+          "id": "fe-cn-daodejing",
+          "period": "fe-2",
+          "region": "Çin",
+          "category": "Felsefe",
+          "title": "Tao Te Ching",
+          "original": "Daodejing",
+          "author": "Laozi'ye atfedilir",
+          "date": "MÖ 4–3. yy civarı",
+          "description": "Dao, doğallık ve eylemsizlik.",
+          "verification": "draft",
+          "priority": "Mutlaka oku"
+        },
+        {
+          "id": "fe-cn-mengzi",
+          "period": "fe-2",
+          "region": "Çin",
+          "category": "Felsefe",
+          "title": "Mengzi",
+          "original": "Mengzi",
+          "author": "Mengzi",
+          "date": "MÖ 4–3. yy",
+          "description": "İnsan doğasının iyiliği ve ahlaki gelişim.",
+          "verification": "draft",
+          "prerequisites": [
+            "fe-cn-lunyu"
+          ],
+          "priority": "Mutlaka oku"
+        },
+        {
+          "id": "fe-cn-xunzi",
+          "period": "fe-2",
+          "region": "Çin",
+          "category": "Felsefe",
+          "title": "Xunzi",
+          "original": "Xunzi",
+          "author": "Xunzi",
+          "date": "MÖ 3. yy",
+          "description": "Eğitim, ritüel ve insan doğası.",
+          "verification": "draft",
+          "priority": "Mutlaka oku"
+        },
+        {
+          "id": "fe-cn-mozi",
+          "period": "fe-2",
+          "region": "Çin",
+          "category": "Felsefe",
+          "title": "Mozi",
+          "original": "Mozi",
+          "author": "Mozi ve takipçileri",
+          "date": "MÖ 5–3. yy",
+          "description": "Ayrım gözetmeyen ilgi ve toplumsal yarar.",
+          "verification": "draft",
+          "priority": "Mutlaka oku"
+        },
+        {
+          "id": "fe-cn-zhuangzi",
+          "period": "fe-2",
+          "region": "Çin",
+          "category": "Felsefe",
+          "title": "Zhuangzi",
+          "original": "Zhuangzi",
+          "author": "Zhuang Zhou ve diğer yazarlar",
+          "date": "MÖ 4–2. yy",
+          "description": "Özgürlük, perspektif ve doğallık.",
+          "verification": "draft",
+          "prerequisites": [
+            "fe-cn-daodejing"
+          ],
+          "priority": "Mutlaka oku"
+        },
+        {
+          "id": "fe-cn-hanfeizi",
+          "period": "fe-2",
+          "region": "Çin",
+          "category": "Felsefe",
+          "title": "Han Feizi",
+          "original": "Han Feizi",
+          "author": "Han Fei",
+          "date": "MÖ 3. yy",
+          "description": "Hukuk, yönetim ve iktidar.",
+          "verification": "draft",
+          "priority": "Mutlaka oku"
+        },
+        {
+          "id": "fe-cn-sunzi",
+          "period": "fe-2",
+          "region": "Çin",
+          "category": "Felsefe",
+          "title": "Savaş Sanatı",
+          "original": "Sunzi Bingfa",
+          "author": "Sunzi'ye atfedilir",
+          "date": "MÖ 5–3. yy civarı",
+          "description": "Strateji ve çatışma.",
+          "verification": "draft",
+          "priority": "Önerilen"
+        },
+        {
+          "id": "fe-cn-shangjun",
+          "period": "fe-2",
+          "region": "Çin",
+          "category": "Felsefe",
+          "title": "Lord Shang'ın Kitabı",
+          "original": "Shangjun Shu",
+          "author": "Shang Yang geleneği",
+          "date": "MÖ 4–3. yy",
+          "description": "Devlet ve hukuk.",
+          "verification": "draft",
+          "priority": "Derinleşme"
+        },
+        {
+          "id": "fe-cn-gongsun",
+          "period": "fe-2",
+          "region": "Çin",
+          "category": "Felsefe",
+          "title": "Gongsun Longzi",
+          "original": "Gongsun Longzi",
+          "author": "Gongsun Long'a atfedilir",
+          "date": "MÖ 3. yy",
+          "description": "Dil ve mantık.",
+          "verification": "draft",
+          "priority": "Derinleşme"
+        },
+        {
+          "id": "fe-cn-lushi",
+          "period": "fe-2",
+          "region": "Çin",
+          "category": "Felsefe",
+          "title": "Lü Buwei'nin Yıllıkları",
+          "original": "Lüshi Chunqiu",
+          "author": "Lü Buwei himayesinde derleme",
+          "date": "MÖ 239 civarı",
+          "description": "Farklı düşünce okullarının sentezi.",
+          "verification": "draft",
+          "priority": "Derinleşme"
+        },
+        {
+          "id": "fe-cn-schools",
+          "period": "fe-2",
+          "region": "Çin",
+          "category": "Tarih",
+          "title": "Yüz Düşünce Okulu",
+          "original": "",
+          "author": "",
+          "date": "MÖ 6–3. yy",
+          "description": "Felsefi tartışmaların çeşitlenmesi.",
+          "verification": "draft"
+        },
+        {
+          "id": "fe-cn-warring",
+          "period": "fe-2",
+          "region": "Çin",
+          "category": "Tarih",
+          "title": "Savaşan Devletler",
+          "original": "",
+          "author": "",
+          "date": "MÖ 475–221 civarı",
+          "description": "Siyasi rekabet ve reform.",
+          "verification": "draft"
+        },
+        {
+          "id": "fe-cn-jixia",
+          "period": "fe-2",
+          "region": "Çin",
+          "category": "Tarih",
+          "title": "Jixia Akademisi",
+          "original": "",
+          "author": "",
+          "date": "MÖ 4–3. yy",
+          "description": "Düşünce okulları arasında etkileşim.",
+          "verification": "draft"
+        },
+        {
+          "id": "fe-cn-chuci",
+          "period": "fe-2",
+          "region": "Çin",
+          "category": "Edebiyat",
+          "title": "Chu Şarkıları",
+          "original": "Chuci",
+          "author": "Qu Yuan ve diğerleri",
+          "date": "MÖ 4–2. yy ve sonrası",
+          "description": "Şiir, sürgün ve mitoloji.",
+          "verification": "draft"
+        },
+        {
+          "id": "fe-cn-zuozhuan",
+          "period": "fe-2",
+          "region": "Çin",
+          "category": "Edebiyat",
+          "title": "Zuo Geleneği",
+          "original": "Zuo Zhuan",
+          "author": "Atfı tartışmalı",
+          "date": "MÖ 4. yy civarı",
+          "description": "Tarihsel anlatı ve siyasi ahlak.",
+          "verification": "draft"
+        },
+        {
+          "id": "fe-cn-ritual",
+          "period": "fe-2",
+          "region": "Çin",
+          "category": "Müzik",
+          "title": "Konfüçyüsçü ritüel müziği",
+          "original": "",
+          "author": "Anonim",
+          "date": "MÖ 6–3. yy",
+          "description": "Müzik ve ahlaki eğitim.",
+          "verification": "draft"
+        },
+        {
+          "id": "fe-cn-zengbells",
+          "period": "fe-2",
+          "region": "Çin",
+          "category": "Müzik",
+          "title": "Zeng Markisi Yi'nin çanları",
+          "original": "",
+          "author": "Anonim",
+          "date": "MÖ 433 civarı",
+          "description": "Arkeolojik müzik repertuvarı kanıtı; özgün besteler bilinmiyor.",
+          "verification": "draft"
+        },
+        {
+          "id": "fe-cn-dragon",
+          "period": "fe-2",
+          "region": "Çin",
+          "category": "Görsel sanatlar",
+          "title": "Ejderhaya Binen Adam",
+          "original": "",
+          "author": "Anonim",
+          "date": "MÖ 3. yy",
+          "description": "Ruh ve ölüm sonrası yaşam.",
+          "verification": "draft"
+        },
+        {
+          "id": "fe-vn-ngoclu",
+          "period": "fe-2",
+          "region": "Vietnam",
+          "category": "Görsel sanatlar",
+          "title": "Ngọc Lũ Bronz Davulu",
+          "original": "",
+          "author": "Đông Sơn kültürü",
+          "date": "MÖ 1. binyıl ikinci yarısı",
+          "description": "Ritüel ve toplumsal yaşam.",
+          "verification": "draft"
+        },
+        {
+          "id": "fe-cn-qufu",
+          "period": "fe-2",
+          "region": "Çin",
+          "category": "Mimari",
+          "title": "Konfüçyüs Tapınağı",
+          "original": "",
+          "author": "",
+          "date": "MÖ 478 ilk kuruluş",
+          "description": "Mevcut yapılar daha geç tarihlidir.",
+          "verification": "draft"
+        },
+        {
+          "id": "fe-vn-coloa",
+          "period": "fe-2",
+          "region": "Vietnam",
+          "category": "Mimari",
+          "title": "Cổ Loa Kalesi",
+          "original": "",
+          "author": "",
+          "date": "MÖ 3. yy civarı",
+          "description": "Devletleşme ve savunma.",
+          "verification": "draft"
+        },
+        {
+          "id": "fe-jp-yoshinogari",
+          "period": "fe-2",
+          "region": "Japonya",
+          "category": "Mimari",
+          "title": "Yoshinogari Yerleşimi",
+          "original": "",
+          "author": "Yayoi kültürü",
+          "date": "MÖ 3. yy ve sonrası",
+          "description": "Tarım ve toplumsal örgütlenme.",
+          "verification": "draft"
+        }
+      ],
+      "links": [
+        {
+          "from": "fe-cn-lunyu",
+          "to": "fe-cn-mengzi",
+          "label": "Düşünsel devamlılık"
+        },
+        {
+          "from": "fe-cn-mengzi",
+          "to": "fe-cn-xunzi",
+          "label": "İnsan doğası tartışması"
+        },
+        {
+          "from": "fe-cn-daodejing",
+          "to": "fe-cn-zhuangzi",
+          "label": "Tematik yakınlık"
+        },
+        {
+          "from": "fe-cn-shangjun",
+          "to": "fe-cn-hanfeizi",
+          "label": "Legalist düşünce"
+        },
+        {
+          "from": "fe-cn-lunyu",
+          "to": "fe-cn-hanfeizi",
+          "label": "Yönetim anlayışlarının karşılaştırılması"
+        }
+      ]
+    },
+    {
+      "id": "india",
+      "title": "Hindistan",
+      "status": "planned"
+    },
+    {
+      "id": "middle-east",
+      "title": "Orta Doğu",
+      "status": "planned"
+    }
+  ]
+}
