@@ -2658,9 +2658,13 @@
           "category": "Edebiyat",
           "title": "Shanhaijing",
           "author": "Anonim",
-          "date": "",
-          "description": "",
-          "verification": "draft"
+          "date": "MÖ 4–MS 1. yy civarı",
+          "description": "Dağları, uzak ülkeleri, olağanüstü yaratıkları ve tanrıları betimleyen mitolojik coğrafya derlemesi.",
+          "verification": "draft",
+          "concepts": [
+            "mitoloji",
+            "coğrafya"
+          ]
         },
         {
           "id": "fe-add-3-161",
@@ -2669,9 +2673,13 @@
           "category": "Edebiyat",
           "title": "On Dokuz Eski Şiir",
           "author": "Anonim",
-          "date": "",
-          "description": "",
-          "verification": "draft"
+          "date": "2. yy civarı",
+          "description": "Ayrılık, dostluk ve yaşamın kısalığını beş karakterli dizelerle işler.",
+          "verification": "draft",
+          "concepts": [
+            "özlem",
+            "geçicilik"
+          ]
         },
         {
           "id": "fe-add-4-162",
@@ -2680,9 +2688,13 @@
           "category": "Edebiyat",
           "title": "Şeftali Çiçeği Kaynağı",
           "author": "Tao Yuanming",
-          "date": "",
-          "description": "",
-          "verification": "draft"
+          "date": "421 civarı",
+          "description": "Bir balıkçının dış dünyadan yalıtılmış huzurlu bir köy keşfetmesini anlatır.",
+          "verification": "draft",
+          "concepts": [
+            "ütopya",
+            "inziva"
+          ]
         },
         {
           "id": "fe-add-4-163",
@@ -2691,9 +2703,13 @@
           "category": "Edebiyat",
           "title": "Soushen Ji",
           "author": "Gan Bao",
-          "date": "",
-          "description": "",
-          "verification": "draft"
+          "date": "4. yy",
+          "description": "Hayaletler, ruhlar ve olağanüstü olaylara ilişkin kısa anlatılar derler.",
+          "verification": "draft",
+          "concepts": [
+            "folklor",
+            "doğaüstü"
+          ]
         },
         {
           "id": "fe-add-4-164",
@@ -2702,9 +2718,13 @@
           "category": "Edebiyat",
           "title": "Shishuo Xinyu",
           "author": "Liu Yiqing",
-          "date": "",
-          "description": "",
-          "verification": "draft"
+          "date": "5. yy",
+          "description": "Seçkinlerin davranışlarını ve zekâlarını kısa anekdotlarla aktarır.",
+          "verification": "draft",
+          "concepts": [
+            "kişilik",
+            "nüktedanlık"
+          ]
         },
         {
           "id": "fe-add-4-165",
@@ -2713,9 +2733,13 @@
           "category": "Edebiyat",
           "title": "Wenxin Diaolong",
           "author": "Liu Xie",
-          "date": "",
-          "description": "",
-          "verification": "draft"
+          "date": "5–6. yy",
+          "description": "Edebi türleri, üslubu ve yaratıcı yazının ilkelerini sistematik biçimde inceler.",
+          "verification": "draft",
+          "concepts": [
+            "poetika",
+            "üslup"
+          ]
         },
         {
           "id": "fe-add-5-166",
@@ -2724,9 +2748,13 @@
           "category": "Edebiyat",
           "title": "Kojiki",
           "author": "Ō no Yasumaro",
-          "date": "",
-          "description": "",
-          "verification": "draft"
+          "date": "712",
+          "description": "Japon adalarının yaratılışı, tanrılar ve erken hükümdarların anlatılarını bir araya getirir.",
+          "verification": "draft",
+          "concepts": [
+            "mitoloji",
+            "köken"
+          ]
         },
         {
           "id": "fe-add-5-167",
@@ -2735,9 +2763,13 @@
           "category": "Edebiyat",
           "title": "Man’yōshū",
           "author": "Derleme",
-          "date": "",
-          "description": "",
-          "verification": "draft"
+          "date": "8. yy",
+          "description": "Saray mensuplarından sıradan insanlara uzanan şiirlerde aşkı, doğayı ve ayrılığı işler.",
+          "verification": "draft",
+          "concepts": [
+            "waka",
+            "doğa"
+          ]
         },
         {
           "id": "fe-add-5-168",
@@ -2746,9 +2778,13 @@
           "category": "Edebiyat",
           "title": "Bambu Kesicisinin Hikâyesi",
           "author": "Anonim",
-          "date": "",
-          "description": "",
-          "verification": "draft"
+          "date": "9–10. yy",
+          "description": "Bambudan çıkan gizemli Kaguya'nın dünyadaki yaşamını ve ayla ilişkisini anlatır.",
+          "verification": "draft",
+          "concepts": [
+            "masal",
+            "aidiyet"
+          ]
         },
         {
           "id": "fe-add-5-169",
@@ -2757,9 +2793,13 @@
           "category": "Edebiyat",
           "title": "Kokinshū",
           "author": "Derleme",
-          "date": "",
-          "description": "",
-          "verification": "draft"
+          "date": "905",
+          "description": "Mevsimler ve insan duyguları etrafında düzenlenmiş imparatorluk şiir antolojisi.",
+          "verification": "draft",
+          "concepts": [
+            "waka",
+            "mevsimler"
+          ]
         },
         {
           "id": "fe-add-5-170",
@@ -2768,9 +2808,13 @@
           "category": "Edebiyat",
           "title": "Şiirler",
           "author": "Li Bai",
-          "date": "",
-          "description": "",
-          "verification": "draft"
+          "date": "8. yy",
+          "description": "Doğa, dostluk, şarap ve özgürlük arzusunu hayal gücü yüksek şiirlerle işler.",
+          "verification": "draft",
+          "concepts": [
+            "doğa",
+            "özgürlük"
+          ]
         },
         {
           "id": "fe-add-5-171",
@@ -2779,9 +2823,13 @@
           "category": "Edebiyat",
           "title": "Şiirler",
           "author": "Du Fu",
-          "date": "",
-          "description": "",
-          "verification": "draft"
+          "date": "8. yy",
+          "description": "Savaşın ve yoksulluğun insan yaşamına etkilerini kişisel deneyimle birleştirir.",
+          "verification": "draft",
+          "concepts": [
+            "savaş",
+            "merhamet"
+          ]
         },
         {
           "id": "fe-add-5-172",
@@ -2790,9 +2838,13 @@
           "category": "Edebiyat",
           "title": "Şiirler",
           "author": "Wang Wei",
-          "date": "",
-          "description": "",
-          "verification": "draft"
+          "date": "8. yy",
+          "description": "Doğa manzaralarını sessizlik ve Budist duyarlılıkla buluşturur.",
+          "verification": "draft",
+          "concepts": [
+            "doğa",
+            "tefekkür"
+          ]
         },
         {
           "id": "fe-add-5-173",
@@ -2801,9 +2853,13 @@
           "category": "Edebiyat",
           "title": "Şiirler",
           "author": "Bai Juyi",
-          "date": "",
-          "description": "",
-          "verification": "draft"
+          "date": "8–9. yy",
+          "description": "Toplumsal adaletsizliği ve kişisel duyguları anlaşılır şiir diliyle aktarır.",
+          "verification": "draft",
+          "concepts": [
+            "adalet",
+            "aşk"
+          ]
         },
         {
           "id": "fe-add-6-174",
@@ -2812,9 +2868,13 @@
           "category": "Edebiyat",
           "title": "Yastıkname",
           "author": "Sei Shōnagon",
-          "date": "",
-          "description": "",
-          "verification": "draft"
+          "date": "1000 civarı",
+          "description": "Heian sarayındaki gündelik yaşamı listeler, gözlemler ve nükteli notlarla anlatır.",
+          "verification": "draft",
+          "concepts": [
+            "saray",
+            "estetik"
+          ]
         },
         {
           "id": "fe-add-6-175",
@@ -2838,9 +2898,13 @@
           "category": "Edebiyat",
           "title": "Hōjōki",
           "author": "Kamo no Chōmei",
-          "date": "",
-          "description": "",
-          "verification": "draft"
+          "date": "1212",
+          "description": "Felaketler ve toplumsal değişim karşısında inzivayı ve dünyanın geçiciliğini düşünür.",
+          "verification": "draft",
+          "concepts": [
+            "inziva",
+            "geçicilik"
+          ]
         },
         {
           "id": "fe-add-6-177",
@@ -2849,9 +2913,13 @@
           "category": "Edebiyat",
           "title": "Heike’nin Hikâyesi",
           "author": "Anonim",
-          "date": "",
-          "description": "",
-          "verification": "draft"
+          "date": "13. yy",
+          "description": "Taira ailesinin yükseliş ve çöküşünü savaş anlatılarıyla aktarır.",
+          "verification": "draft",
+          "concepts": [
+            "iktidar",
+            "geçicilik"
+          ]
         },
         {
           "id": "fe-add-6-178",
@@ -2860,9 +2928,13 @@
           "category": "Edebiyat",
           "title": "Tsurezuregusa",
           "author": "Yoshida Kenkō",
-          "date": "",
-          "description": "",
-          "verification": "draft"
+          "date": "14. yy",
+          "description": "Gündelik yaşam, güzellik ve insan davranışları üzerine kısa denemeler.",
+          "verification": "draft",
+          "concepts": [
+            "estetik",
+            "geçicilik"
+          ]
         },
         {
           "id": "fe-add-6-179",
@@ -2871,9 +2943,13 @@
           "category": "Edebiyat",
           "title": "Samguk Yusa",
           "author": "Iryeon",
-          "date": "",
-          "description": "",
-          "verification": "draft"
+          "date": "13. yy sonu",
+          "description": "Kore'nin erken krallıklarına ilişkin efsaneleri, Budist anlatıları ve tarihsel gelenekleri derler.",
+          "verification": "draft",
+          "concepts": [
+            "mitoloji",
+            "Budizm"
+          ]
         },
         {
           "id": "fe-add-6-180",
@@ -2882,9 +2958,13 @@
           "category": "Edebiyat",
           "title": "Şiirler",
           "author": "Su Shi",
-          "date": "",
-          "description": "",
-          "verification": "draft"
+          "date": "11. yy",
+          "description": "Sürgün, dostluk ve doğa deneyimini şiirsel düşünceyle birleştirir.",
+          "verification": "draft",
+          "concepts": [
+            "sürgün",
+            "doğa"
+          ]
         },
         {
           "id": "fe-add-6-181",
@@ -2893,9 +2973,13 @@
           "category": "Edebiyat",
           "title": "Şiirler",
           "author": "Li Qingzhao",
-          "date": "",
-          "description": "",
-          "verification": "draft"
+          "date": "11–12. yy",
+          "description": "Aşk, kayıp ve savaşın yol açtığı yerinden edilmeyi lirik şiirlerle anlatır.",
+          "verification": "draft",
+          "concepts": [
+            "kayıp",
+            "ci şiiri"
+          ]
         },
         {
           "id": "fe-add-6-182",
@@ -2904,9 +2988,13 @@
           "category": "Edebiyat",
           "title": "Dou E’nin Haksızlığı",
           "author": "Guan Hanqing",
-          "date": "",
-          "description": "",
-          "verification": "draft"
+          "date": "13. yy",
+          "description": "Haksız yere mahkûm edilen bir kadının trajedisiyle adalet düzenini sorgular.",
+          "verification": "draft",
+          "concepts": [
+            "adalet",
+            "trajedi"
+          ]
         },
         {
           "id": "fe-add-6-183",
@@ -2915,9 +3003,13 @@
           "category": "Edebiyat",
           "title": "Batı Odası",
           "author": "Wang Shifu",
-          "date": "",
-          "description": "",
-          "verification": "draft"
+          "date": "13–14. yy",
+          "description": "Genç âşıkların aile ve toplumsal engeller karşısındaki mücadelesini sahneye taşır.",
+          "verification": "draft",
+          "concepts": [
+            "aşk",
+            "gelenek"
+          ]
         },
         {
           "id": "fe-add-6-184",
@@ -2926,9 +3018,14 @@
           "category": "Edebiyat",
           "title": "Moğolların Gizli Tarihi",
           "author": "Anonim",
-          "date": "",
-          "description": "",
-          "verification": "draft"
+          "date": "13. yy",
+          "description": "Temuçin'in yükselişini ve Moğol siyasi birliğinin oluşumunu anlatır.",
+          "verification": "draft",
+          "concepts": [
+            "soy",
+            "iktidar",
+            "destan"
+          ]
         },
         {
           "id": "fe-add-7-185",
@@ -2937,9 +3034,13 @@
           "category": "Edebiyat",
           "title": "Üç Krallığın Hikâyesi",
           "author": "Luo Guanzhong",
-          "date": "",
-          "description": "",
-          "verification": "draft"
+          "date": "14. yy civarı",
+          "description": "Han sonrası siyasi mücadeleleri strateji, sadakat ve rekabet üzerinden romanlaştırır.",
+          "verification": "draft",
+          "concepts": [
+            "strateji",
+            "sadakat"
+          ]
         },
         {
           "id": "fe-add-7-186",
@@ -2948,9 +3049,13 @@
           "category": "Edebiyat",
           "title": "Su Kenarı",
           "author": "Shi Nai’an",
-          "date": "",
-          "description": "",
-          "verification": "draft"
+          "date": "14–16. yy",
+          "description": "Kanun dışına itilen kahramanların yozlaşmış yönetime karşı birleşmesini anlatır.",
+          "verification": "draft",
+          "concepts": [
+            "adalet",
+            "isyan"
+          ]
         },
         {
           "id": "fe-add-7-187",
@@ -2975,9 +3080,13 @@
           "category": "Edebiyat",
           "title": "Jin Ping Mei",
           "author": "Anonim",
-          "date": "",
-          "description": "",
-          "verification": "draft"
+          "date": "16. yy sonu",
+          "description": "Bir tüccarın hanesindeki ilişkiler üzerinden servet, arzu ve yozlaşmayı inceler.",
+          "verification": "draft",
+          "concepts": [
+            "arzu",
+            "servet"
+          ]
         },
         {
           "id": "fe-add-7-189",
@@ -2986,9 +3095,13 @@
           "category": "Edebiyat",
           "title": "Şakayık Köşkü",
           "author": "Tang Xianzu",
-          "date": "",
-          "description": "",
-          "verification": "draft"
+          "date": "1598",
+          "description": "Rüyada başlayan aşkın ölüm ve toplumsal sınırları aşmasını anlatan tiyatro eseri.",
+          "verification": "draft",
+          "concepts": [
+            "aşk",
+            "rüya"
+          ]
         },
         {
           "id": "fe-add-7-190",
@@ -2997,9 +3110,13 @@
           "category": "Edebiyat",
           "title": "Geumo Sinhwa",
           "author": "Kim Si-seup",
-          "date": "",
-          "description": "",
-          "verification": "draft"
+          "date": "15. yy",
+          "description": "Aşk, ölüm ve ruhlarla karşılaşmaları konu alan klasik Kore öyküleri.",
+          "verification": "draft",
+          "concepts": [
+            "doğaüstü",
+            "aşk"
+          ]
         },
         {
           "id": "fe-add-7-191",
@@ -3008,9 +3125,13 @@
           "category": "Edebiyat",
           "title": "Sijo Şiirleri",
           "author": "Hwang Jini",
-          "date": "",
-          "description": "",
-          "verification": "draft"
+          "date": "16. yy",
+          "description": "Aşkı, ayrılığı ve zamanın geçişini kısa Kore şiir biçimiyle ifade eder.",
+          "verification": "draft",
+          "concepts": [
+            "sijo",
+            "özlem"
+          ]
         },
         {
           "id": "fe-add-7-192",
@@ -3019,9 +3140,13 @@
           "category": "Edebiyat",
           "title": "Hong Gildong",
           "author": "Heo Gyun",
-          "date": "",
-          "description": "",
-          "verification": "draft"
+          "date": "17. yy geleneği",
+          "description": "Toplumsal statü engelleriyle karşılaşan bir kahramanın adalet arayışını anlatır.",
+          "verification": "draft",
+          "concepts": [
+            "eşitsizlik",
+            "adalet"
+          ]
         },
         {
           "id": "fe-add-7-193",
@@ -3030,9 +3155,13 @@
           "category": "Edebiyat",
           "title": "Quốc Âm Thi Tập",
           "author": "Nguyễn Trãi",
-          "date": "",
-          "description": "",
-          "verification": "draft"
+          "date": "15. yy",
+          "description": "Vietnam dilinde doğa, ahlak ve kamu hizmeti üzerine şiirler sunar.",
+          "verification": "draft",
+          "concepts": [
+            "chữ Nôm",
+            "erdem"
+          ]
         },
         {
           "id": "fe-add-7-194",
@@ -3041,9 +3170,13 @@
           "category": "Edebiyat",
           "title": "Truyền Kỳ Mạn Lục",
           "author": "Nguyễn Dữ",
-          "date": "",
-          "description": "",
-          "verification": "draft"
+          "date": "16. yy",
+          "description": "Olağanüstü olaylar aracılığıyla toplumsal adaletsizlik ve ahlaki çatışmaları işler.",
+          "verification": "draft",
+          "concepts": [
+            "folklor",
+            "adalet"
+          ]
         },
         {
           "id": "fe-add-8-195",
@@ -3068,9 +3201,13 @@
           "category": "Edebiyat",
           "title": "Rulin Waishi",
           "author": "Wu Jingzi",
-          "date": "",
-          "description": "",
-          "verification": "draft"
+          "date": "18. yy",
+          "description": "Sınav sistemi ve statü peşindeki eğitimli sınıfı hicveder.",
+          "verification": "draft",
+          "concepts": [
+            "hiciv",
+            "bürokrasi"
+          ]
         },
         {
           "id": "fe-add-8-197",
@@ -3079,9 +3216,13 @@
           "category": "Edebiyat",
           "title": "Tuhaf Hikâyeler",
           "author": "Pu Songling",
-          "date": "",
-          "description": "",
-          "verification": "draft"
+          "date": "17–18. yy",
+          "description": "Tilki ruhları ve hayaletler aracılığıyla insan ilişkilerini ve toplumsal kusurları anlatır.",
+          "verification": "draft",
+          "concepts": [
+            "folklor",
+            "hiciv"
+          ]
         },
         {
           "id": "fe-add-8-198",
@@ -3090,9 +3231,13 @@
           "category": "Edebiyat",
           "title": "Kuzeye Giden İnce Yol",
           "author": "Matsuo Bashō",
-          "date": "",
-          "description": "",
-          "verification": "draft"
+          "date": "1702 basımı",
+          "description": "Japonya'nın kuzeyine yapılan yolculuğu düzyazı ve haikuyla aktarır.",
+          "verification": "draft",
+          "concepts": [
+            "haibun",
+            "yolculuk"
+          ]
         },
         {
           "id": "fe-add-8-199",
@@ -3101,9 +3246,13 @@
           "category": "Edebiyat",
           "title": "Bir Aşk Adamının Hayatı",
           "author": "Ihara Saikaku",
-          "date": "",
-          "description": "",
-          "verification": "draft"
+          "date": "1682",
+          "description": "Bir kentlinin aşk maceraları üzerinden Edo dönemi haz kültürünü betimler.",
+          "verification": "draft",
+          "concepts": [
+            "kent",
+            "arzu"
+          ]
         },
         {
           "id": "fe-add-8-200",
@@ -3112,9 +3261,13 @@
           "category": "Edebiyat",
           "title": "Sonezaki’de Aşk İntiharları",
           "author": "Chikamatsu Monzaemon",
-          "date": "",
-          "description": "",
-          "verification": "draft"
+          "date": "1703",
+          "description": "Toplumsal yükümlülüklerle aşk arasında sıkışan iki kişinin trajedisini anlatır.",
+          "verification": "draft",
+          "concepts": [
+            "aşk",
+            "görev"
+          ]
         },
         {
           "id": "fe-add-8-201",
@@ -3123,9 +3276,13 @@
           "category": "Edebiyat",
           "title": "Chūshingura",
           "author": "Takeda Izumo ve diğerleri",
-          "date": "",
-          "description": "",
-          "verification": "draft"
+          "date": "1748",
+          "description": "Efendilerinin ölümünün ardından intikam arayan savaşçıların hikâyesini dramatize eder.",
+          "verification": "draft",
+          "concepts": [
+            "sadakat",
+            "görev"
+          ]
         },
         {
           "id": "fe-add-8-202",
@@ -3134,9 +3291,13 @@
           "category": "Edebiyat",
           "title": "Dokuz Bulut Rüyası",
           "author": "Kim Man-jung",
-          "date": "",
-          "description": "",
-          "verification": "draft"
+          "date": "17. yy",
+          "description": "Dünyevi başarı ve aşklarla dolu bir yaşamı Budist rüya çerçevesinde sorgular.",
+          "verification": "draft",
+          "concepts": [
+            "rüya",
+            "arzu"
+          ]
         },
         {
           "id": "fe-add-8-203",
@@ -3145,9 +3306,13 @@
           "category": "Edebiyat",
           "title": "Chunhyang",
           "author": "Anonim",
-          "date": "",
-          "description": "",
-          "verification": "draft"
+          "date": "18–19. yy geleneği",
+          "description": "Bir genç kadının aşkına bağlılığını ve yozlaşmış yöneticiye direnişini anlatır.",
+          "verification": "draft",
+          "concepts": [
+            "sadakat",
+            "adalet"
+          ]
         },
         {
           "id": "fe-add-8-204",
@@ -3156,9 +3321,13 @@
           "category": "Edebiyat",
           "title": "Hanjungnok",
           "author": "Lady Hyegyeong",
-          "date": "",
-          "description": "",
-          "verification": "draft"
+          "date": "1795–1805",
+          "description": "Joseon sarayındaki aile trajedilerini ve siyasi gerilimleri bir kadının tanıklığıyla aktarır.",
+          "verification": "draft",
+          "concepts": [
+            "hafıza",
+            "saray"
+          ]
         },
         {
           "id": "fe-add-8-205",
@@ -3167,9 +3336,13 @@
           "category": "Edebiyat",
           "title": "Kiều’nun Hikâyesi",
           "author": "Nguyễn Du",
-          "date": "",
-          "description": "",
-          "verification": "draft"
+          "date": "19. yy başı",
+          "description": "Ailesini kurtarmak için fedakârlık yapan genç kadının zorlu yaşamını şiirle anlatır.",
+          "verification": "draft",
+          "concepts": [
+            "kader",
+            "fedakârlık"
+          ]
         },
         {
           "id": "fe-add-8-206",
@@ -3178,9 +3351,13 @@
           "category": "Edebiyat",
           "title": "Şiirler",
           "author": "Hồ Xuân Hương",
-          "date": "",
-          "description": "",
-          "verification": "draft"
+          "date": "18–19. yy",
+          "description": "Çift anlamlı şiirlerle kadınların deneyimini ve toplumsal ikiyüzlülüğü sorgular.",
+          "verification": "draft",
+          "concepts": [
+            "hiciv",
+            "kadın"
+          ]
         },
         {
           "id": "fe-add-9-207",
@@ -3189,9 +3366,13 @@
           "category": "Edebiyat",
           "title": "Bir Delinin Günlüğü",
           "author": "Lu Xun",
-          "date": "",
-          "description": "",
-          "verification": "draft"
+          "date": "1918",
+          "description": "Bir anlatıcının yamyamlık korkusu üzerinden geleneksel toplumun baskılarını eleştirir.",
+          "verification": "draft",
+          "concepts": [
+            "yabancılaşma",
+            "gelenek"
+          ]
         },
         {
           "id": "fe-add-9-208",
@@ -3200,9 +3381,13 @@
           "category": "Edebiyat",
           "title": "Ah Q’nun Gerçek Hikâyesi",
           "author": "Lu Xun",
-          "date": "",
-          "description": "",
-          "verification": "draft"
+          "date": "1921–1922",
+          "description": "Kendi yenilgilerini zihinsel zaferlere dönüştüren bir adam üzerinden toplumu hicveder.",
+          "verification": "draft",
+          "concepts": [
+            "özaldatma",
+            "hiciv"
+          ]
         },
         {
           "id": "fe-add-9-209",
@@ -3211,9 +3396,13 @@
           "category": "Edebiyat",
           "title": "Aile",
           "author": "Ba Jin",
-          "date": "",
-          "description": "",
-          "verification": "draft"
+          "date": "1931",
+          "description": "Genç kuşağın geleneksel aile otoritesiyle çatışmasını anlatır.",
+          "verification": "draft",
+          "concepts": [
+            "aile",
+            "özgürlük"
+          ]
         },
         {
           "id": "fe-add-9-210",
@@ -3222,9 +3411,13 @@
           "category": "Edebiyat",
           "title": "Çekçekçi",
           "author": "Lao She",
-          "date": "",
-          "description": "",
-          "verification": "draft"
+          "date": "1936–1937",
+          "description": "Pekin'de bağımsız geçim kurmaya çalışan bir işçinin yoksullukla mücadelesini anlatır.",
+          "verification": "draft",
+          "concepts": [
+            "emek",
+            "yoksulluk"
+          ]
         },
         {
           "id": "fe-add-9-211",
@@ -3233,9 +3426,13 @@
           "category": "Edebiyat",
           "title": "Sınır Kasabası",
           "author": "Shen Congwen",
-          "date": "",
-          "description": "",
-          "verification": "draft"
+          "date": "1934",
+          "description": "Kırsal bir kasabada genç bir kızın aşkını ve belirsiz geleceğini işler.",
+          "verification": "draft",
+          "concepts": [
+            "aşk",
+            "kırsal yaşam"
+          ]
         },
         {
           "id": "fe-add-9-212",
@@ -3244,9 +3441,13 @@
           "category": "Edebiyat",
           "title": "Ben Bir Kediyim",
           "author": "Natsume Sōseki",
-          "date": "",
-          "description": "",
-          "verification": "draft"
+          "date": "1905–1906",
+          "description": "Bir kedinin gözünden Meiji dönemi eğitimli orta sınıfını hicveder.",
+          "verification": "draft",
+          "concepts": [
+            "modernleşme",
+            "hiciv"
+          ]
         },
         {
           "id": "fe-add-9-213",
@@ -3255,9 +3456,13 @@
           "category": "Edebiyat",
           "title": "Gönül",
           "author": "Natsume Sōseki",
-          "date": "",
-          "description": "",
-          "verification": "draft"
+          "date": "1914",
+          "description": "Bir genç ile yaşlı dostunun ilişkisi üzerinden suçluluk ve yalnızlığı araştırır.",
+          "verification": "draft",
+          "concepts": [
+            "vicdan",
+            "yalnızlık"
+          ]
         },
         {
           "id": "fe-add-9-214",
@@ -3266,9 +3471,13 @@
           "category": "Edebiyat",
           "title": "Yaban Kazları",
           "author": "Mori Ōgai",
-          "date": "",
-          "description": "",
-          "verification": "draft"
+          "date": "1911–1913",
+          "description": "Bir kadının ekonomik bağımlılık içinde aşk ve özgürlük arayışını anlatır.",
+          "verification": "draft",
+          "concepts": [
+            "bağımlılık",
+            "arzu"
+          ]
         },
         {
           "id": "fe-add-9-215",
@@ -3277,9 +3486,13 @@
           "category": "Edebiyat",
           "title": "Rashōmon",
           "author": "Akutagawa Ryūnosuke",
-          "date": "",
-          "description": "",
-          "verification": "draft"
+          "date": "1915",
+          "description": "Yıkılmış Kyoto'da hayatta kalma zorunluluğunun ahlaki sınırlarını sorgular.",
+          "verification": "draft",
+          "concepts": [
+            "ahlak",
+            "hayatta kalma"
+          ]
         },
         {
           "id": "fe-add-9-216",
@@ -3288,9 +3501,13 @@
           "category": "Edebiyat",
           "title": "Kalpsiz",
           "author": "Yi Kwang-su",
-          "date": "",
-          "description": "",
-          "verification": "draft"
+          "date": "1917",
+          "description": "Aşk, eğitim ve modernleşme arasında kalan gençlerin seçimlerini anlatır.",
+          "verification": "draft",
+          "concepts": [
+            "eğitim",
+            "modernlik"
+          ]
         },
         {
           "id": "fe-add-9-217",
@@ -3299,9 +3516,13 @@
           "category": "Edebiyat",
           "title": "Kanatlar",
           "author": "Yi Sang",
-          "date": "",
-          "description": "",
-          "verification": "draft"
+          "date": "1936",
+          "description": "Kent yaşamında bağımlılık ve yabancılaşma yaşayan bir anlatıcının iç dünyasını işler.",
+          "verification": "draft",
+          "concepts": [
+            "modernizm",
+            "yabancılaşma"
+          ]
         },
         {
           "id": "fe-add-9-218",
@@ -3310,9 +3531,13 @@
           "category": "Edebiyat",
           "title": "Số Đỏ",
           "author": "Vũ Trọng Phụng",
-          "date": "",
-          "description": "",
-          "verification": "draft"
+          "date": "1936",
+          "description": "Tesadüflerle yükselen bir adam üzerinden sömürge dönemi kent seçkinlerini hicveder.",
+          "verification": "draft",
+          "concepts": [
+            "hiciv",
+            "sömürgecilik"
+          ]
         },
         {
           "id": "fe-add-9-219",
@@ -3321,9 +3546,13 @@
           "category": "Edebiyat",
           "title": "Chí Phèo",
           "author": "Nam Cao",
-          "date": "",
-          "description": "",
-          "verification": "draft"
+          "date": "1941",
+          "description": "Dışlanan bir köylünün insan onurunu yeniden kazanma çabasını anlatır.",
+          "verification": "draft",
+          "concepts": [
+            "dışlanma",
+            "onur"
+          ]
         },
         {
           "id": "fe-add-10-220",
@@ -3348,9 +3577,13 @@
           "category": "Edebiyat",
           "title": "Kızıl Darı Tarlaları",
           "author": "Mo Yan",
-          "date": "",
-          "description": "",
-          "verification": "draft"
+          "date": "1986–1987",
+          "description": "Bir ailenin geçmişini savaş, kırsal yaşam ve kuşaklar arası hafıza üzerinden anlatır.",
+          "verification": "draft",
+          "concepts": [
+            "hafıza",
+            "savaş"
+          ]
         },
         {
           "id": "fe-add-10-222",
@@ -3359,9 +3592,13 @@
           "category": "Edebiyat",
           "title": "Ruh Dağı",
           "author": "Gao Xingjian",
-          "date": "",
-          "description": "",
-          "verification": "draft"
+          "date": "1990",
+          "description": "Çin'deki yolculuğu kimlik, doğa ve anlatının sınırları üzerine düşüncelerle birleştirir.",
+          "verification": "draft",
+          "concepts": [
+            "kimlik",
+            "yolculuk"
+          ]
         },
         {
           "id": "fe-add-10-223",
@@ -3370,9 +3607,13 @@
           "category": "Edebiyat",
           "title": "Üç Cisim Problemi",
           "author": "Liu Cixin",
-          "date": "",
-          "description": "",
-          "verification": "draft"
+          "date": "2006–2008",
+          "description": "Dünya dışı bir uygarlıkla temas olasılığını bilim ve insanlığın geleceği üzerinden araştırır.",
+          "verification": "draft",
+          "concepts": [
+            "bilimkurgu",
+            "uygarlık"
+          ]
         },
         {
           "id": "fe-add-10-224",
@@ -3381,9 +3622,13 @@
           "category": "Edebiyat",
           "title": "İnsanlığımı Yitirirken",
           "author": "Dazai Osamu",
-          "date": "",
-          "description": "",
-          "verification": "draft"
+          "date": "1948",
+          "description": "Topluma uyum sağlayamayan bir adamın kendine yabancılaşmasını anlatır.",
+          "verification": "draft",
+          "concepts": [
+            "yabancılaşma",
+            "kimlik"
+          ]
         },
         {
           "id": "fe-add-10-225",
@@ -3392,9 +3637,13 @@
           "category": "Edebiyat",
           "title": "Altın Köşk",
           "author": "Mishima Yukio",
-          "date": "",
-          "description": "",
-          "verification": "draft"
+          "date": "1956",
+          "description": "Genç bir keşişin güzellik karşısındaki saplantısını ve yıkıcı çatışmasını işler.",
+          "verification": "draft",
+          "concepts": [
+            "güzellik",
+            "saplantı"
+          ]
         },
         {
           "id": "fe-add-10-226",
@@ -3403,9 +3652,13 @@
           "category": "Edebiyat",
           "title": "Kumların Kadını",
           "author": "Abe Kōbō",
-          "date": "",
-          "description": "",
-          "verification": "draft"
+          "date": "1962",
+          "description": "Kum çukurunda mahsur kalan bir adamın özgürlük ve gündelik emekle ilişkisini sorgular.",
+          "verification": "draft",
+          "concepts": [
+            "özgürlük",
+            "absürt"
+          ]
         },
         {
           "id": "fe-add-10-227",
@@ -3414,9 +3667,13 @@
           "category": "Edebiyat",
           "title": "Sessizlik",
           "author": "Endō Shūsaku",
-          "date": "",
-          "description": "",
-          "verification": "draft"
+          "date": "1966",
+          "description": "Japonya'daki Hristiyanlık baskısı sırasında bir misyonerin inanç ve vicdan çatışmasını anlatır.",
+          "verification": "draft",
+          "concepts": [
+            "inanç",
+            "vicdan"
+          ]
         },
         {
           "id": "fe-add-10-228",
@@ -3425,9 +3682,13 @@
           "category": "Edebiyat",
           "title": "Kişisel Bir Sorun",
           "author": "Ōe Kenzaburō",
-          "date": "",
-          "description": "",
-          "verification": "draft"
+          "date": "1964",
+          "description": "Engelli doğan bebeği karşısında bir babanın kaçış ve sorumluluk arasında kalışını işler.",
+          "verification": "draft",
+          "concepts": [
+            "sorumluluk",
+            "aile"
+          ]
         },
         {
           "id": "fe-add-10-229",
@@ -3436,9 +3697,13 @@
           "category": "Edebiyat",
           "title": "Sahilde Kafka",
           "author": "Murakami Haruki",
-          "date": "",
-          "description": "",
-          "verification": "draft"
+          "date": "2002",
+          "description": "Evden kaçan bir genç ile sıra dışı bir yaşlının kesişen yolculuklarını anlatır.",
+          "verification": "draft",
+          "concepts": [
+            "kimlik",
+            "kader"
+          ]
         },
         {
           "id": "fe-add-10-230",
@@ -3447,9 +3712,13 @@
           "category": "Edebiyat",
           "title": "Karlar Ülkesi",
           "author": "Kawabata Yasunari",
-          "date": "",
-          "description": "",
-          "verification": "draft"
+          "date": "1935–1948",
+          "description": "Bir kentli ile dağ kasabasındaki geyşanın ilişkisi üzerinden uzaklık ve geçiciliği işler.",
+          "verification": "draft",
+          "concepts": [
+            "aşk",
+            "geçicilik"
+          ]
         },
         {
           "id": "fe-add-10-231",
@@ -3474,9 +3743,13 @@
           "category": "Edebiyat",
           "title": "Çocuk Geliyor",
           "author": "Han Kang",
-          "date": "",
-          "description": "",
-          "verification": "draft"
+          "date": "2014",
+          "description": "Gwangju ayaklanmasının ardından şiddet ve yasın bireyler üzerindeki izlerini anlatır.",
+          "verification": "draft",
+          "concepts": [
+            "hafıza",
+            "yas"
+          ]
         },
         {
           "id": "fe-add-10-233",
@@ -3485,9 +3758,13 @@
           "category": "Edebiyat",
           "title": "Lütfen Anneme İyi Bak",
           "author": "Shin Kyung-sook",
-          "date": "",
-          "description": "",
-          "verification": "draft"
+          "date": "2008",
+          "description": "Kaybolan bir annenin ardından ailesinin geçmiş ilişkilerini yeniden değerlendirmesini anlatır.",
+          "verification": "draft",
+          "concepts": [
+            "aile",
+            "bakım"
+          ]
         },
         {
           "id": "fe-add-10-234",
@@ -3496,9 +3773,13 @@
           "category": "Edebiyat",
           "title": "Meydan",
           "author": "Choi In-hun",
-          "date": "",
-          "description": "",
-          "verification": "draft"
+          "date": "1960",
+          "description": "Kuzey ve Güney Kore arasında kalan bir aydının özgürlük arayışını işler.",
+          "verification": "draft",
+          "concepts": [
+            "ideoloji",
+            "özgürlük"
+          ]
         },
         {
           "id": "fe-add-10-235",
@@ -3507,9 +3788,13 @@
           "category": "Edebiyat",
           "title": "Savaşın Hüznü",
           "author": "Bảo Ninh",
-          "date": "",
-          "description": "",
-          "verification": "draft"
+          "date": "1990–1991",
+          "description": "Bir savaş gazisinin parçalı anıları üzerinden kayıp ve travmayı anlatır.",
+          "verification": "draft",
+          "concepts": [
+            "savaş",
+            "hafıza"
+          ]
         },
         {
           "id": "fe-add-10-236",
@@ -3518,9 +3803,13 @@
           "category": "Edebiyat",
           "title": "Paradise of the Blind",
           "author": "Dương Thu Hương",
-          "date": "",
-          "description": "",
-          "verification": "draft"
+          "date": "1988",
+          "description": "Bir genç kadının aile geçmişi üzerinden toprak reformu ve toplumsal baskının etkilerini işler.",
+          "verification": "draft",
+          "concepts": [
+            "aile",
+            "siyaset"
+          ]
         },
         {
           "id": "fe-add-10-237",
@@ -3529,9 +3818,13 @@
           "category": "Edebiyat",
           "title": "Sempatizan",
           "author": "Viet Thanh Nguyen",
-          "date": "",
-          "description": "",
-          "verification": "draft"
+          "date": "2015",
+          "description": "Vietnam Savaşı sonrasında bir çifte ajanın bölünmüş sadakatlerini ve sürgün deneyimini anlatır.",
+          "verification": "draft",
+          "concepts": [
+            "kimlik",
+            "sürgün"
+          ]
         },
         {
           "id": "fe-add-3-238",
