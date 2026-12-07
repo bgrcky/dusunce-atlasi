@@ -241,9 +241,14 @@
           "original": "Lunyu",
           "author": "Konfüçyüs ve takipçileri",
           "date": "MÖ 5–3. yy",
-          "description": "Erdem, ritüel ve insan ilişkileri.",
+          "description": "Erdemli insanın yetişmesi, ritüel ve toplumsal sorumluluk üzerine diyaloglar.",
           "verification": "draft",
-          "priority": "Mutlaka oku"
+          "priority": "Mutlaka oku",
+          "concepts": [
+            "ren",
+            "li",
+            "junzi"
+          ]
         },
         {
           "id": "fe-cn-daodejing",
@@ -254,9 +259,14 @@
           "original": "Daodejing",
           "author": "Laozi'ye atfedilir",
           "date": "MÖ 4–3. yy civarı",
-          "description": "Dao, doğallık ve eylemsizlik.",
+          "description": "Doğallık, zorlamadan eyleme ve yönetimin sınırları üzerine kısa metin.",
           "verification": "draft",
-          "priority": "Mutlaka oku"
+          "priority": "Mutlaka oku",
+          "concepts": [
+            "dao",
+            "wu wei",
+            "ziran"
+          ]
         },
         {
           "id": "fe-cn-mengzi",
@@ -267,12 +277,17 @@
           "original": "Mengzi",
           "author": "Mengzi",
           "date": "MÖ 4–3. yy",
-          "description": "İnsan doğasının iyiliği ve ahlaki gelişim.",
+          "description": "İnsan doğasının ahlaki gelişime elverişli olduğunu ve yönetimin halkı gözetmesi gerektiğini savunur.",
           "verification": "draft",
           "prerequisites": [
             "fe-cn-lunyu"
           ],
-          "priority": "Mutlaka oku"
+          "priority": "Mutlaka oku",
+          "concepts": [
+            "insan doğası",
+            "merhamet",
+            "yönetim"
+          ]
         },
         {
           "id": "fe-cn-xunzi",
@@ -283,9 +298,14 @@
           "original": "Xunzi",
           "author": "Xunzi",
           "date": "MÖ 3. yy",
-          "description": "Eğitim, ritüel ve insan doğası.",
+          "description": "İnsanın eğilimlerinin eğitim ve ritüelle dönüştürülmesini savunur.",
           "verification": "draft",
-          "priority": "Mutlaka oku"
+          "priority": "Mutlaka oku",
+          "concepts": [
+            "ritüel",
+            "eğitim",
+            "insan doğası"
+          ]
         },
         {
           "id": "fe-cn-mozi",
@@ -309,12 +329,17 @@
           "original": "Zhuangzi",
           "author": "Zhuang Zhou ve diğer yazarlar",
           "date": "MÖ 4–2. yy",
-          "description": "Özgürlük, perspektif ve doğallık.",
+          "description": "Sabit yargıları, bilgi sınırlarını ve özgür yaşamı öykülerle sorgular.",
           "verification": "draft",
           "prerequisites": [
             "fe-cn-daodejing"
           ],
-          "priority": "Mutlaka oku"
+          "priority": "Mutlaka oku",
+          "concepts": [
+            "perspektif",
+            "dönüşüm",
+            "özgürlük"
+          ]
         },
         {
           "id": "fe-cn-hanfeizi",
@@ -532,10 +557,15 @@
           "category": "Felsefe",
           "title": "Huainanzi",
           "author": "Liu An",
-          "date": "",
-          "description": "",
+          "date": "MÖ 139",
+          "description": "Kozmoloji, yönetim ve doğallığı bir araya getiren Han dönemi sentezi.",
           "verification": "draft",
-          "priority": "Önerilen"
+          "priority": "Önerilen",
+          "concepts": [
+            "dao",
+            "kozmoloji",
+            "yönetim"
+          ]
         },
         {
           "id": "fe-add-3-37",
@@ -568,10 +598,15 @@
           "category": "Felsefe",
           "title": "Lunheng",
           "author": "Wang Chong",
-          "date": "",
-          "description": "",
+          "date": "1. yy",
+          "description": "Yaygın kehanet ve doğaüstü açıklamaları eleştirel akıl yürütmeyle sorgular.",
           "verification": "draft",
-          "priority": "Önerilen"
+          "priority": "Önerilen",
+          "concepts": [
+            "doğa",
+            "nedensellik",
+            "eleştiri"
+          ]
         },
         {
           "id": "fe-add-3-40",
@@ -580,10 +615,15 @@
           "category": "Felsefe",
           "title": "Kadınlar İçin Öğütler",
           "author": "Ban Zhao",
-          "date": "",
-          "description": "",
+          "date": "1–2. yy",
+          "description": "Han toplumunda kadınların eğitimi ve davranışına ilişkin tarihsel bir normatif metin.",
           "verification": "draft",
-          "priority": "Önerilen"
+          "priority": "Önerilen",
+          "concepts": [
+            "toplumsal cinsiyet",
+            "ritüel",
+            "eğitim"
+          ]
         },
         {
           "id": "fe-add-3-41",
@@ -592,10 +632,15 @@
           "category": "Felsefe",
           "title": "Daxue",
           "author": "Anonim",
-          "date": "",
-          "description": "",
+          "date": "Antik Çin; tarihleme tartışmalı",
+          "description": "Kişisel ahlaki gelişim ile aile ve devlet düzeni arasındaki bağı kurar.",
           "verification": "draft",
-          "priority": "Önerilen"
+          "priority": "Önerilen",
+          "concepts": [
+            "öz yetiştirme",
+            "erdem",
+            "yönetim"
+          ]
         },
         {
           "id": "fe-add-3-42",
@@ -604,10 +649,15 @@
           "category": "Felsefe",
           "title": "Zhongyong",
           "author": "Anonim",
-          "date": "",
-          "description": "",
+          "date": "Antik Çin; tarihleme tartışmalı",
+          "description": "Ahlaki uyum, içtenlik ve ölçülülüğü ele alır.",
           "verification": "draft",
-          "priority": "Önerilen"
+          "priority": "Önerilen",
+          "concepts": [
+            "denge",
+            "içtenlik",
+            "uyum"
+          ]
         },
         {
           "id": "fe-add-3-43",
@@ -724,10 +774,15 @@
           "category": "Felsefe",
           "title": "Platform Sutra",
           "author": "Huineng",
-          "date": "",
-          "description": "",
+          "date": "8. yy; katmanlı metin",
+          "description": "Chan Budizminin ani aydınlanma ve zihnin doğası anlayışını aktarır.",
           "verification": "draft",
-          "priority": "Önerilen"
+          "priority": "Önerilen",
+          "concepts": [
+            "Chan",
+            "aydınlanma",
+            "zihin"
+          ]
         },
         {
           "id": "fe-add-5-53",
@@ -964,10 +1019,15 @@
           "category": "Felsefe",
           "title": "Shōbōgenzō",
           "author": "Dōgen",
-          "date": "",
-          "description": "",
+          "date": "13. yy",
+          "description": "Zen pratiği, zaman, varoluş ve aydınlanma üzerine Dōgen’in yazıları.",
           "verification": "draft",
-          "priority": "Önerilen"
+          "priority": "Önerilen",
+          "concepts": [
+            "Zen",
+            "zazen",
+            "varlık"
+          ]
         },
         {
           "id": "fe-add-6-73",
@@ -1144,10 +1204,14 @@
           "category": "Felsefe",
           "title": "Pratik Yaşam İçin Talimatlar",
           "author": "Wang Yangming",
-          "date": "",
-          "description": "",
+          "date": "16. yy",
+          "description": "Ahlaki bilginin eylemden ayrı düşünülemeyeceğini savunur.",
           "verification": "draft",
-          "priority": "Önerilen"
+          "priority": "Önerilen",
+          "concepts": [
+            "bilgi-eylem birliği",
+            "vicdan"
+          ]
         },
         {
           "id": "fe-add-7-88",
@@ -1324,10 +1388,15 @@
           "category": "Felsefe",
           "title": "Şafağı Beklemek",
           "author": "Huang Zongxi",
-          "date": "",
-          "description": "",
+          "date": "1663",
+          "description": "Hükümdarın yetkisini ve kamusal yarara dayalı yönetimi sorgular.",
           "verification": "draft",
-          "priority": "Önerilen"
+          "priority": "Önerilen",
+          "concepts": [
+            "iktidar",
+            "hukuk",
+            "kamu yararı"
+          ]
         },
         {
           "id": "fe-add-8-103",
@@ -1420,10 +1489,15 @@
           "category": "Felsefe",
           "title": "Beş Çember Kitabı",
           "author": "Miyamoto Musashi",
-          "date": "",
-          "description": "",
+          "date": "1645",
+          "description": "Kılıç ustalığı üzerinden strateji, algı ve disiplin ilkelerini işler.",
           "verification": "draft",
-          "priority": "Önerilen"
+          "priority": "Önerilen",
+          "concepts": [
+            "strateji",
+            "disiplin",
+            "algı"
+          ]
         },
         {
           "id": "fe-add-8-111",
@@ -1696,10 +1770,15 @@
           "category": "Felsefe",
           "title": "İyinin Araştırılması",
           "author": "Nishida Kitarō",
-          "date": "",
-          "description": "",
+          "date": "1911",
+          "description": "Saf deneyim kavramından hareketle bilgi, benlik ve ahlakı araştırır.",
           "verification": "draft",
-          "priority": "Önerilen"
+          "priority": "Önerilen",
+          "concepts": [
+            "saf deneyim",
+            "benlik",
+            "etik"
+          ]
         },
         {
           "id": "fe-add-9-134",
@@ -1708,10 +1787,15 @@
           "category": "Felsefe",
           "title": "Etik",
           "author": "Watsuji Tetsurō",
-          "date": "",
-          "description": "",
+          "date": "1937–1949",
+          "description": "İnsanın ilişkisel varoluşunu ve etik yaşamın toplumsal boyutunu inceler.",
           "verification": "draft",
-          "priority": "Önerilen"
+          "priority": "Önerilen",
+          "concepts": [
+            "aidagara",
+            "ilişkisellik",
+            "etik"
+          ]
         },
         {
           "id": "fe-add-9-135",
@@ -1912,10 +1996,15 @@
           "category": "Felsefe",
           "title": "Din ve Hiçlik",
           "author": "Nishitani Keiji",
-          "date": "",
-          "description": "",
+          "date": "1961",
+          "description": "Nihilizm sorununu Budist boşluk anlayışı ve din felsefesiyle tartışır.",
           "verification": "draft",
-          "priority": "Önerilen"
+          "priority": "Önerilen",
+          "concepts": [
+            "hiçlik",
+            "boşluk",
+            "nihilizm"
+          ]
         },
         {
           "id": "fe-add-10-152",
@@ -1972,10 +2061,14 @@
           "category": "Felsefe",
           "title": "Fenomenoloji ve Diyalektik Materyalizm",
           "author": "Trần Đức Thảo",
-          "date": "",
-          "description": "",
+          "date": "1951",
+          "description": "Fenomenolojik deneyim çözümlemesini materyalist tarih anlayışıyla ilişkilendirir.",
           "verification": "draft",
-          "priority": "Önerilen"
+          "priority": "Önerilen",
+          "concepts": [
+            "fenomenoloji",
+            "materyalizm"
+          ]
         },
         {
           "id": "fe-add-10-157",
@@ -1984,10 +2077,14 @@
           "category": "Felsefe",
           "title": "Farkındalık Mucizesi",
           "author": "Thích Nhất Hạnh",
-          "date": "",
-          "description": "",
+          "date": "1975",
+          "description": "Gündelik eylemlerde bilinçli dikkati geliştirmeye yönelik Budist pratikleri anlatır.",
           "verification": "draft",
-          "priority": "Önerilen"
+          "priority": "Önerilen",
+          "concepts": [
+            "farkındalık",
+            "meditasyon"
+          ]
         },
         {
           "id": "fe-add-10-158",
@@ -2185,9 +2282,13 @@
           "category": "Edebiyat",
           "title": "Genji’nin Hikâyesi",
           "author": "Murasaki Shikibu",
-          "date": "",
-          "description": "",
-          "verification": "draft"
+          "date": "11. yy başı",
+          "description": "Heian sarayında aşk, statü, kayıp ve geçicilik üzerine uzun anlatı.",
+          "verification": "draft",
+          "concepts": [
+            "saray kültürü",
+            "geçicilik"
+          ]
         },
         {
           "id": "fe-add-6-176",
@@ -2317,9 +2418,14 @@
           "category": "Edebiyat",
           "title": "Batıya Yolculuk",
           "author": "Wu Cheng’en",
-          "date": "",
-          "description": "",
-          "verification": "draft"
+          "date": "16. yy",
+          "description": "Budist kutsal metinleri arayan yolcuların mitolojik ve hicivli serüveni.",
+          "verification": "draft",
+          "concepts": [
+            "Budizm",
+            "dönüşüm",
+            "mitoloji"
+          ]
         },
         {
           "id": "fe-add-7-188",
@@ -2405,9 +2511,14 @@
           "category": "Edebiyat",
           "title": "Kızıl Odanın Rüyası",
           "author": "Cao Xueqin",
-          "date": "",
-          "description": "",
-          "verification": "draft"
+          "date": "18. yy",
+          "description": "Bir aristokrat ailenin çözülüşü üzerinden aşkı ve toplumsal düzeni işler.",
+          "verification": "draft",
+          "concepts": [
+            "aile",
+            "statü",
+            "geçicilik"
+          ]
         },
         {
           "id": "fe-add-8-196",
@@ -2680,9 +2791,14 @@
           "category": "Edebiyat",
           "title": "Yaşamak",
           "author": "Yu Hua",
-          "date": "",
-          "description": "",
-          "verification": "draft"
+          "date": "1993",
+          "description": "Çin’in toplumsal dönüşümleri içinde bir ailenin kayıplarını ve hayatta kalma çabasını anlatır.",
+          "verification": "draft",
+          "concepts": [
+            "aile",
+            "kayıp",
+            "dayanıklılık"
+          ]
         },
         {
           "id": "fe-add-10-221",
@@ -2801,9 +2917,14 @@
           "category": "Edebiyat",
           "title": "Vejetaryen",
           "author": "Han Kang",
-          "date": "",
-          "description": "",
-          "verification": "draft"
+          "date": "2007",
+          "description": "Bir kadının et yemeyi bırakması üzerinden beden, şiddet ve toplumsal baskıyı araştırır.",
+          "verification": "draft",
+          "concepts": [
+            "beden",
+            "özerklik",
+            "baskı"
+          ]
         },
         {
           "id": "fe-add-10-232",
