@@ -17,8 +17,12 @@
           "title": "Kozmosu ve Düzeni Anlamak",
           "date": "MÖ 1600–770",
           "schools": [
-            "Erken Zhou ritüel düşüncesi"
-          ]
+            "Shang ritüelleri",
+            "Zhou ritüel düşüncesi",
+            "Gök Yetkisi"
+          ],
+          "question": "Düzenin kaynağı nedir?",
+          "story": "Shang kehanetleri ve Zhou ritüelleri siyasi otoriteyi kozmik düzenle ilişkilendirir. Klasik metinlerin sonraki katmanları bu mirası yeniden yorumlar."
         },
         {
           "id": "fe-2",
@@ -31,47 +35,128 @@
             "Legalizm",
             "İsimler Okulu",
             "Yin-Yang"
-          ]
+          ],
+          "question": "İyi insan ve iyi devlet nasıl mümkün olur?",
+          "story": "Siyasi parçalanma ortamında erdem, doğallık, tarafsız ilgi ve hukuk farklı çözüm yolları olarak tartışılır."
         },
         {
           "id": "fe-3",
           "title": "İmparatorluk, Devlet ve Doğa",
-          "date": "MÖ 221 – MS 220"
+          "date": "MÖ 221 – MS 220",
+          "question": "İmparatorluk düzeni nasıl temellendirilir?",
+          "story": "Han döneminde klasik öğrenim, kozmoloji ve yönetim birleşirken eleştirel doğa araştırmaları ve dini Taoizm gelişir.",
+          "schools": [
+            "Han Konfüçyüsçülüğü",
+            "Huang-Lao",
+            "Kozmolojik düşünce",
+            "Dini Taoizm"
+          ]
         },
         {
           "id": "fe-4",
           "title": "Varlık, Boşluk ve İnanç",
-          "date": "220–589"
+          "date": "220–589",
+          "question": "Varlık ve benlik nasıl anlaşılır?",
+          "story": "Çin'de klasik Taoist metinlerin yeni yorumları ve Budist çeviriler metafizik tartışmaları genişletir; Budizm Kore ve Japonya'ya ulaşır.",
+          "schools": [
+            "Xuanxue",
+            "Madhyamaka",
+            "Mahayana",
+            "Dini Taoizm"
+          ]
         },
         {
           "id": "fe-5",
           "title": "Zihni ve Hakikati Anlamak",
-          "date": "589–960"
+          "date": "589–960",
+          "question": "Hakikate hangi pratikle ulaşılır?",
+          "story": "Çin Budist okulları farklı yorum ve uygulama yolları geliştirir. Kore ve Japonya kendi kurumlarını kurarken klasik ahlak düşüncesi de yeniden savunulur.",
+          "schools": [
+            "Chan",
+            "Tiantai",
+            "Huayan",
+            "Yogācāra",
+            "Tendai",
+            "Shingon",
+            "Saf Ülke"
+          ]
         },
         {
           "id": "fe-6",
           "title": "Geleneği Yeniden Yorumlamak",
-          "date": "960–1368"
+          "date": "960–1368",
+          "question": "Klasik miras nasıl yenilenir?",
+          "story": "Song düşünürleri ahlak ile kozmolojiyi yeniden birleştirir. Japonya'da Zen ve Saf Ülke, Kore'de Seon, Vietnam'da Thiền, Tibet'te farklı Budist gelenekler gelişir.",
+          "schools": [
+            "Neo-Konfüçyüsçülük",
+            "İlke Okulu",
+            "Zihin Okulu",
+            "Zen",
+            "Seon",
+            "Trúc Lâm",
+            "Kagyu",
+            "Sakya",
+            "Dzogchen"
+          ]
         },
         {
           "id": "fe-7",
           "title": "Bilinç, Erdem ve İktidar",
-          "date": "1368–1644"
+          "date": "1368–1644",
+          "question": "Ahlaki bilgi eyleme nasıl dönüşür?",
+          "story": "Ming Çin'inde zihin ve eylem ilişkisi, Joseon Kore'sinde duygular ve ahlaki ilkeler tartışılır. Japon sanat ve savaşçı kültüründe disiplin ve estetik yeni biçimler kazanır.",
+          "schools": [
+            "Wang Yangming Okulu",
+            "Joseon Neo-Konfüçyüsçülüğü",
+            "Dört-Yedi tartışması",
+            "Zen estetiği",
+            "Gelug"
+          ]
         },
         {
           "id": "fe-8",
           "title": "Gelenek, Eleştiri ve Değişim",
-          "date": "1644–1840"
+          "date": "1644–1840",
+          "question": "Gelenek nasıl eleştirilebilir?",
+          "story": "Çin'de kanıta dayalı klasik araştırmalar, Kore'de pratik reform düşüncesi ve Japonya'da klasiklerin farklı yorumları gelişir.",
+          "schools": [
+            "Kaozheng",
+            "Silhak",
+            "Kokugaku",
+            "Rangaku",
+            "Edo Konfüçyüsçülüğü"
+          ]
         },
         {
           "id": "fe-9",
           "title": "Modernleşme ve Kimlik",
-          "date": "1840–1945"
+          "date": "1840–1945",
+          "question": "Modernleşme karşısında kimlik nasıl kurulur?",
+          "story": "Sömürgecilik ve devlet reformları eğitim, ulus, özgürlük ve toplumsal eşitlik tartışmalarını yoğunlaştırır.",
+          "schools": [
+            "Pragmatizm",
+            "Marksizm",
+            "Liberalizm",
+            "Anarşizm",
+            "Donghak",
+            "Kyoto Okulu",
+            "Modern Konfüçyüsçülük"
+          ]
         },
         {
           "id": "fe-10",
           "title": "Modern İnsan ve Küresel Dünya",
-          "date": "1945–Günümüz"
+          "date": "1945–Günümüz",
+          "question": "Modern dünyada insan ve gelenek nasıl yeniden düşünülür?",
+          "story": "Savaş sonrası düşünce, sömürgecilik deneyimi, küreselleşme ve dini geleneklerin çağdaş yorumları farklı felsefi yönelimler doğurur.",
+          "schools": [
+            "Yeni Konfüçyüsçülük",
+            "Kyoto Okulu",
+            "Minjung teolojisi",
+            "Angaje Budizm",
+            "Çağdaş Marksizm",
+            "Postkolonyal düşünce"
+          ]
         }
       ],
       "records": [
@@ -6333,8 +6418,94 @@
           "from": "fe-cn-lunyu",
           "to": "fe-cn-hanfeizi",
           "label": "Yönetim anlayışlarının karşılaştırılması"
+        },
+        {
+          "from": "fe-cn-daodejing",
+          "to": "fe-add-4-45",
+          "label": "Yorum"
+        },
+        {
+          "from": "fe-cn-zhuangzi",
+          "to": "fe-add-4-46",
+          "label": "Yorum"
+        },
+        {
+          "from": "fe-cn-lunyu",
+          "to": "fe-add-6-67",
+          "label": "Klasik yorum"
+        },
+        {
+          "from": "fe-cn-mengzi",
+          "to": "fe-add-6-67",
+          "label": "Klasik yorum"
+        },
+        {
+          "from": "fe-add-3-41",
+          "to": "fe-add-6-67",
+          "label": "Klasik yorum"
+        },
+        {
+          "from": "fe-add-3-42",
+          "to": "fe-add-6-67",
+          "label": "Klasik yorum"
+        },
+        {
+          "from": "fe-add-6-69",
+          "to": "fe-add-6-66",
+          "label": "Derleme ve devamlılık"
+        },
+        {
+          "from": "fe-add-6-67",
+          "to": "fe-add-7-87",
+          "label": "İlke ve zihin tartışması"
+        },
+        {
+          "from": "fe-add-6-67",
+          "to": "fe-add-7-89",
+          "label": "Kore'de alımlanma"
+        },
+        {
+          "from": "fe-add-7-91",
+          "to": "fe-add-7-93",
+          "label": "Eleştiri ve yanıt"
+        },
+        {
+          "from": "fe-add-6-77",
+          "to": "fe-add-6-76",
+          "label": "Saf Ülke devamlılığı"
+        },
+        {
+          "from": "fe-add-4-49",
+          "to": "fe-add-6-75",
+          "label": "Metinsel temel"
+        },
+        {
+          "from": "fe-add-5-166",
+          "to": "fe-add-8-109",
+          "label": "Yorum"
+        },
+        {
+          "from": "fe-cn-mengzi",
+          "to": "fe-add-8-104",
+          "label": "Kavram yorumu"
+        },
+        {
+          "from": "fe-add-6-65",
+          "to": "fe-add-8-105",
+          "label": "Ortak düşünürün mirası"
+        },
+        {
+          "from": "fe-add-6-83",
+          "to": "fe-add-7-99",
+          "label": "Aşamalı yol geleneği"
+        },
+        {
+          "from": "fe-add-9-133",
+          "to": "fe-add-10-151",
+          "label": "Kyoto Okulu devamlılığı"
         }
-      ]
+      ],
+      "periodizationNote": "Dönem sınırları ağırlıklı olarak Çin kronolojisini izleyen editoryal bir çerçevedir; diğer bölgelerin kendi tarihsel dönemleri farklıdır."
     },
     {
       "id": "india",
