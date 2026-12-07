@@ -1,0 +1,41 @@
+#fe-explore {
+  display: grid;
+  gap: 6px;
+  margin: 8px 0 12px;
+  color: var(--text-sec);
+  font-size: 13px;
+}
+#fe-explore details, #fe-explore article {
+  border: 1px solid var(--border);
+  border-radius: 5px;
+  padding: 8px 12px;
+}
+#fe-explore details > div {
+  max-height: min(48vh, 32rem);
+  overflow: auto;
+  padding: 6px 2px;
+}
+#fe-explore summary { cursor: pointer; color: var(--gold); }
+#fe-explore p { margin: 5px 0; }
+#fe-explore h3, #fe-explore h4 { color: var(--text); margin: 4px 0; }
+#fe-explore label { display: inline-flex; flex-wrap: wrap; gap: 5px; margin: 4px 10px 8px 0; }
+#fe-explore select { max-width: 100%; }
+#fe-explore button, #fe-explore select {
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  padding: 4px 7px;
+  color: var(--gold);
+  background: var(--bg);
+  font: inherit;
+}
+#fe-explore button { cursor: pointer; }
+#fe-explore a { color: var(--gold); margin-inline-start: 8px; }
+#fe-explore ul { padding-inline-start: 20px; }
+#fe-explore li { margin: 0 0 9px; }
+#fe-explore .fe-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 230px), 1fr));
+  gap: 7px;
+  margin-top: 8px;
+}
+.node.fe-target { outline: 3px solid var(--gold); outline-offset: 3px; }
