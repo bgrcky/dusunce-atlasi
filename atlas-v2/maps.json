@@ -645,7 +645,7 @@
           "date": "MÖ 139",
           "description": "Kozmoloji, yönetim ve doğallığı bir araya getiren Han dönemi sentezi.",
           "verification": "draft",
-          "priority": "Önerilen",
+          "priority": "Mutlaka oku",
           "concepts": [
             "dao",
             "kozmoloji",
@@ -696,7 +696,7 @@
           "date": "1. yy",
           "description": "Yaygın kehanet ve doğaüstü açıklamaları eleştirel akıl yürütmeyle sorgular.",
           "verification": "draft",
-          "priority": "Önerilen",
+          "priority": "Mutlaka oku",
           "concepts": [
             "doğa",
             "nedensellik",
@@ -730,7 +730,7 @@
           "date": "Antik Çin; tarihleme tartışmalı",
           "description": "Kişisel ahlaki gelişim ile aile ve devlet düzeni arasındaki bağı kurar.",
           "verification": "draft",
-          "priority": "Önerilen",
+          "priority": "Mutlaka oku",
           "concepts": [
             "öz yetiştirme",
             "erdem",
@@ -747,7 +747,7 @@
           "date": "Antik Çin; tarihleme tartışmalı",
           "description": "Ahlaki uyum, içtenlik ve ölçülülüğü ele alır.",
           "verification": "draft",
-          "priority": "Önerilen",
+          "priority": "Mutlaka oku",
           "concepts": [
             "denge",
             "içtenlik",
@@ -803,6 +803,9 @@
             "dao",
             "wu",
             "metafizik"
+          ],
+          "prerequisites": [
+            "fe-cn-daodejing"
           ]
         },
         {
@@ -820,6 +823,9 @@
             "kendiliğindenlik",
             "doğa",
             "özgürlük"
+          ],
+          "prerequisites": [
+            "fe-cn-zhuangzi"
           ]
         },
         {
@@ -866,7 +872,7 @@
           "date": "MS ilk yüzyıllar",
           "description": "Buda olma yolunun geniş kapsamını ve öğretim yöntemlerinin çeşitliliğini anlatır.",
           "verification": "draft",
-          "priority": "Önerilen",
+          "priority": "Mutlaka oku",
           "concepts": [
             "tek araç",
             "bodhisattva",
@@ -883,7 +889,7 @@
           "date": "MS ilk yüzyıllar",
           "description": "Bir laik uygulayıcının diyaloglarıyla ikiliklerin aşılmasını ve bilgeliği işler.",
           "verification": "draft",
-          "priority": "Önerilen",
+          "priority": "Mutlaka oku",
           "concepts": [
             "boşluk",
             "ikiliksizlik",
@@ -917,7 +923,7 @@
           "date": "8. yy; katmanlı metin",
           "description": "Chan Budizminin ani aydınlanma ve zihnin doğası anlayışını aktarır.",
           "verification": "draft",
-          "priority": "Önerilen",
+          "priority": "Mutlaka oku",
           "concepts": [
             "Chan",
             "aydınlanma",
@@ -967,7 +973,7 @@
           "date": "659",
           "description": "Yogācāra geleneğinin bilinç ve deneyim çözümlemelerini sistemleştirir.",
           "verification": "draft",
-          "priority": "Önerilen",
+          "priority": "Derinleşme",
           "concepts": [
             "bilinç",
             "Yogācāra",
@@ -1035,7 +1041,7 @@
           "date": "668",
           "description": "Huayan öğretisinin karşılıklı içerilme anlayışını şiirsel bir diyagramla gösterir.",
           "verification": "draft",
-          "priority": "Önerilen",
+          "priority": "Derinleşme",
           "concepts": [
             "dharmadhatu",
             "bütünlük"
@@ -1102,7 +1108,7 @@
           "date": "818–819",
           "description": "Tendai keşişlerinin eğitim ve disiplinine ilişkin kurallar önerir.",
           "verification": "draft",
-          "priority": "Önerilen",
+          "priority": "Derinleşme",
           "concepts": [
             "Tendai",
             "eğitim",
@@ -1170,11 +1176,17 @@
           "date": "12. yy",
           "description": "Dört Konfüçyüsçü klasiği ahlaki eğitim ve ilke araştırması açısından yorumlar.",
           "verification": "draft",
-          "priority": "Önerilen",
+          "priority": "Mutlaka oku",
           "concepts": [
             "li",
             "öğrenme",
             "erdem"
+          ],
+          "prerequisites": [
+            "fe-cn-lunyu",
+            "fe-cn-mengzi",
+            "fe-add-3-41",
+            "fe-add-3-42"
           ]
         },
         {
@@ -1204,7 +1216,7 @@
           "date": "11–12. yy",
           "description": "Cheng kardeşlerin kozmik ilke ve ahlaki eğitim üzerine aktarılan konuşmaları.",
           "verification": "draft",
-          "priority": "Önerilen",
+          "priority": "Derinleşme",
           "concepts": [
             "li",
             "doğa",
@@ -1255,7 +1267,7 @@
           "date": "13. yy",
           "description": "Zen pratiği, zaman, varoluş ve aydınlanma üzerine Dōgen’in yazıları.",
           "verification": "draft",
-          "priority": "Önerilen",
+          "priority": "Mutlaka oku",
           "concepts": [
             "Zen",
             "zazen",
@@ -1311,6 +1323,9 @@
             "Lotus Sutra",
             "din",
             "siyaset"
+          ],
+          "prerequisites": [
+            "fe-add-4-49"
           ]
         },
         {
@@ -1328,6 +1343,9 @@
             "Shin Budizmi",
             "inanç",
             "Amida"
+          ],
+          "prerequisites": [
+            "fe-add-6-77"
           ]
         },
         {
@@ -1373,7 +1391,7 @@
           "date": "12–13. yy",
           "description": "Ani uyanış ile sonrasında sürdürülen aşamalı zihinsel eğitimi birleştirir.",
           "verification": "draft",
-          "priority": "Önerilen",
+          "priority": "Mutlaka oku",
           "concepts": [
             "Seon",
             "uyanış",
@@ -1390,7 +1408,7 @@
           "date": "13. yy",
           "description": "Budist öğütler, tövbe ve meditasyon metinleriyle manevi eğitimi ele alır.",
           "verification": "draft",
-          "priority": "Önerilen",
+          "priority": "Mutlaka oku",
           "concepts": [
             "Thiền",
             "tövbe",
@@ -1441,7 +1459,7 @@
           "date": "11. yy",
           "description": "Budist yolu farklı manevi kapasitelere göre aşamalı olarak açıklar.",
           "verification": "draft",
-          "priority": "Önerilen",
+          "priority": "Mutlaka oku",
           "concepts": [
             "bodhicitta",
             "lamrim",
@@ -1475,7 +1493,7 @@
           "date": "13. yy",
           "description": "Manastır, bodhisattva ve tantrik yeminlerin ilişkisini inceler.",
           "verification": "draft",
-          "priority": "Önerilen",
+          "priority": "Derinleşme",
           "concepts": [
             "Sakya",
             "etik",
@@ -1492,7 +1510,7 @@
           "date": "14. yy",
           "description": "Dzogchen geleneğinin görüş ve uygulamalarını kapsamlı biçimde açıklar.",
           "verification": "draft",
-          "priority": "Önerilen",
+          "priority": "Derinleşme",
           "concepts": [
             "Dzogchen",
             "farkındalık",
@@ -1509,10 +1527,13 @@
           "date": "16. yy",
           "description": "Ahlaki bilginin eylemden ayrı düşünülemeyeceğini savunur.",
           "verification": "draft",
-          "priority": "Önerilen",
+          "priority": "Mutlaka oku",
           "concepts": [
             "bilgi-eylem birliği",
             "vicdan"
+          ],
+          "prerequisites": [
+            "fe-add-6-67"
           ]
         },
         {
@@ -1542,11 +1563,14 @@
           "date": "1568",
           "description": "Neo-Konfüçyüsçü ahlaki gelişimi diyagramlar ve yorumlarla öğretir.",
           "verification": "draft",
-          "priority": "Önerilen",
+          "priority": "Mutlaka oku",
           "concepts": [
             "zihin",
             "saygılı dikkat",
             "erdem"
+          ],
+          "prerequisites": [
+            "fe-add-6-67"
           ]
         },
         {
@@ -1598,6 +1622,9 @@
             "li",
             "qi",
             "duygular"
+          ],
+          "prerequisites": [
+            "fe-add-7-89"
           ]
         },
         {
@@ -1712,11 +1739,14 @@
           "date": "1402",
           "description": "Tibet Budizminin aydınlanma yolunu aşamalı biçimde sistemleştirir.",
           "verification": "draft",
-          "priority": "Önerilen",
+          "priority": "Mutlaka oku",
           "concepts": [
             "lamrim",
             "boşluk",
             "bodhicitta"
+          ],
+          "prerequisites": [
+            "fe-add-6-83"
           ]
         },
         {
@@ -1763,7 +1793,7 @@
           "date": "1663",
           "description": "Hükümdarın yetkisini ve kamusal yarara dayalı yönetimi sorgular.",
           "verification": "draft",
-          "priority": "Önerilen",
+          "priority": "Mutlaka oku",
           "concepts": [
             "iktidar",
             "hukuk",
@@ -1797,11 +1827,14 @@
           "date": "18. yy",
           "description": "Ahlaki kavramları insanın gerçek ihtiyaçları ve duyguları üzerinden yeniden yorumlar.",
           "verification": "draft",
-          "priority": "Önerilen",
+          "priority": "Derinleşme",
           "concepts": [
             "duygu",
             "arzu",
             "ahlak"
+          ],
+          "prerequisites": [
+            "fe-cn-mengzi"
           ]
         },
         {
@@ -1814,11 +1847,14 @@
           "date": "17. yy",
           "description": "Zhang Zai'nin düşüncesini maddi güç ve kozmik süreçler açısından yorumlar.",
           "verification": "draft",
-          "priority": "Önerilen",
+          "priority": "Derinleşme",
           "concepts": [
             "qi",
             "kozmoloji",
             "gerçeklik"
+          ],
+          "prerequisites": [
+            "fe-add-6-65"
           ]
         },
         {
@@ -1831,7 +1867,7 @@
           "date": "17. yy",
           "description": "Değişimler Kitabı üzerinden doğa ve tarihsel dönüşümü inceler.",
           "verification": "draft",
-          "priority": "Önerilen",
+          "priority": "Derinleşme",
           "concepts": [
             "değişim",
             "qi",
@@ -1848,7 +1884,7 @@
           "date": "17–18. yy",
           "description": "Konuşmalar ve Mengzi'deki temel kavramları klasik dil ve insan ilişkileri üzerinden açıklar.",
           "verification": "draft",
-          "priority": "Önerilen",
+          "priority": "Derinleşme",
           "concepts": [
             "ren",
             "dil",
@@ -1882,7 +1918,7 @@
           "date": "1798 tamamlanma",
           "description": "Kojiki'nin dilini ve Japon mitolojik geleneğini ayrıntılı biçimde yorumlar.",
           "verification": "draft",
-          "priority": "Önerilen",
+          "priority": "Derinleşme",
           "concepts": [
             "Kokugaku",
             "mitoloji",
@@ -1984,7 +2020,7 @@
           "date": "1818",
           "description": "Yerel yöneticilerin adalet, dürüstlük ve halkın refahına ilişkin görevlerini açıklar.",
           "verification": "draft",
-          "priority": "Önerilen",
+          "priority": "Mutlaka oku",
           "concepts": [
             "kamu yönetimi",
             "etik",
@@ -2239,7 +2275,7 @@
           "date": "1907",
           "description": "Kadınların bağımlılığını ekonomik ve siyasal hiyerarşilerle ilişkilendirir.",
           "verification": "draft",
-          "priority": "Önerilen",
+          "priority": "Mutlaka oku",
           "concepts": [
             "anarşizm",
             "toplumsal cinsiyet",
@@ -2273,7 +2309,7 @@
           "date": "1872–1876",
           "description": "Bireysel bağımsızlık ve modern toplum için eğitimin önemini savunur.",
           "verification": "draft",
-          "priority": "Önerilen",
+          "priority": "Mutlaka oku",
           "concepts": [
             "eğitim",
             "bağımsızlık",
@@ -2290,7 +2326,7 @@
           "date": "1911",
           "description": "Saf deneyim kavramından hareketle bilgi, benlik ve ahlakı araştırır.",
           "verification": "draft",
-          "priority": "Önerilen",
+          "priority": "Mutlaka oku",
           "concepts": [
             "saf deneyim",
             "benlik",
@@ -2443,7 +2479,7 @@
           "date": "1880 basımı",
           "description": "Donghak öğretisinin göksel ilke ve insanın manevi yaşamına ilişkin temel metinlerini içerir.",
           "verification": "draft",
-          "priority": "Önerilen",
+          "priority": "Mutlaka oku",
           "concepts": [
             "Donghak",
             "gök",
@@ -2528,7 +2564,7 @@
           "date": "19. yy sonu",
           "description": "Budist bilgi ve meditasyon gelenekleri arasındaki ilişkileri inceleyerek kesin kavrayışı tartışır.",
           "verification": "draft",
-          "priority": "Önerilen",
+          "priority": "Derinleşme",
           "concepts": [
             "bilgi",
             "Madhyamaka",
@@ -2596,11 +2632,14 @@
           "date": "1961",
           "description": "Nihilizm sorununu Budist boşluk anlayışı ve din felsefesiyle tartışır.",
           "verification": "draft",
-          "priority": "Önerilen",
+          "priority": "Mutlaka oku",
           "concepts": [
             "hiçlik",
             "boşluk",
             "nihilizm"
+          ],
+          "prerequisites": [
+            "fe-add-9-133"
           ]
         },
         {
@@ -2681,7 +2720,7 @@
           "date": "1951",
           "description": "Fenomenolojik deneyim çözümlemesini materyalist tarih anlayışıyla ilişkilendirir.",
           "verification": "draft",
-          "priority": "Önerilen",
+          "priority": "Mutlaka oku",
           "concepts": [
             "fenomenoloji",
             "materyalizm"
@@ -2697,7 +2736,7 @@
           "date": "1975",
           "description": "Gündelik eylemlerde bilinçli dikkati geliştirmeye yönelik Budist pratikleri anlatır.",
           "verification": "draft",
-          "priority": "Önerilen",
+          "priority": "Mutlaka oku",
           "concepts": [
             "farkındalık",
             "meditasyon"
@@ -6505,7 +6544,127 @@
           "label": "Kyoto Okulu devamlılığı"
         }
       ],
-      "periodizationNote": "Dönem sınırları ağırlıklı olarak Çin kronolojisini izleyen editoryal bir çerçevedir; diğer bölgelerin kendi tarihsel dönemleri farklıdır."
+      "periodizationNote": "Dönem sınırları ağırlıklı olarak Çin kronolojisini izleyen editoryal bir çerçevedir; diğer bölgelerin kendi tarihsel dönemleri farklıdır.",
+      "routes": [
+        {
+          "id": "etik",
+          "label": "Konfüçyüsçü Ahlak",
+          "records": [
+            "fe-cn-lunyu",
+            "fe-cn-mengzi",
+            "fe-cn-xunzi",
+            "fe-add-3-41",
+            "fe-add-3-42",
+            "fe-add-6-67",
+            "fe-add-7-87",
+            "fe-add-7-89",
+            "fe-add-8-115"
+          ]
+        },
+        {
+          "id": "dao",
+          "label": "Taoizm ve Doğa",
+          "records": [
+            "fe-cn-daodejing",
+            "fe-cn-zhuangzi",
+            "fe-add-3-36",
+            "fe-add-4-45",
+            "fe-add-4-46",
+            "fe-add-4-47"
+          ]
+        },
+        {
+          "id": "budizm",
+          "label": "Budizm ve Zihin",
+          "records": [
+            "fe-add-4-49",
+            "fe-add-4-50",
+            "fe-add-4-51",
+            "fe-add-5-52",
+            "fe-add-5-54",
+            "fe-add-6-79",
+            "fe-add-6-72",
+            "fe-add-6-83",
+            "fe-add-7-99",
+            "fe-add-10-151",
+            "fe-add-10-157"
+          ]
+        },
+        {
+          "id": "iktidar",
+          "label": "Devlet ve İktidar",
+          "records": [
+            "fe-cn-lunyu",
+            "fe-cn-mozi",
+            "fe-cn-shangjun",
+            "fe-cn-hanfeizi",
+            "fe-add-3-37",
+            "fe-add-8-102",
+            "fe-add-8-115",
+            "fe-add-9-124",
+            "fe-add-10-154"
+          ]
+        },
+        {
+          "id": "estetik",
+          "label": "Sanat ve Estetik",
+          "records": [
+            "fe-cn-zhuangzi",
+            "fe-add-7-96",
+            "fe-add-9-135",
+            "fe-add-9-136",
+            "fe-add-9-137",
+            "fe-add-10-150",
+            "fe-add-10-149"
+          ]
+        },
+        {
+          "id": "modern",
+          "label": "Modernleşme ve Kimlik",
+          "records": [
+            "fe-add-9-132",
+            "fe-add-9-138",
+            "fe-add-9-123",
+            "fe-add-9-130",
+            "fe-add-9-142",
+            "fe-add-9-143",
+            "fe-add-9-133",
+            "fe-add-9-128",
+            "fe-add-9-126",
+            "fe-add-10-156",
+            "fe-add-10-153"
+          ]
+        },
+        {
+          "id": "tibet",
+          "label": "Tibet Budizmi",
+          "records": [
+            "fe-add-6-83",
+            "fe-add-6-84",
+            "fe-add-6-85",
+            "fe-add-6-86",
+            "fe-add-7-99",
+            "fe-add-7-100",
+            "fe-add-9-147",
+            "fe-add-10-159"
+          ]
+        },
+        {
+          "id": "vietnam",
+          "label": "Vietnam Düşüncesi",
+          "records": [
+            "fe-add-6-80",
+            "fe-add-6-81",
+            "fe-add-6-82",
+            "fe-add-8-119",
+            "fe-add-8-121",
+            "fe-add-9-146",
+            "fe-add-9-145",
+            "fe-add-10-156",
+            "fe-add-10-157"
+          ]
+        }
+      ]
     },
     {
       "id": "india",
