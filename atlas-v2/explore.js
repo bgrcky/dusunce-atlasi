@@ -22,12 +22,6 @@ function options(parent, label, choices, change) {
   select.addEventListener('change', () => change(select.value));
 }
 
-function panel(parent, label) {
-  const details = add(parent, 'details');
-  add(details, 'summary', label);
-  return add(details, 'div');
-}
-
 function mapCard(record) {
   const title = record.category === 'Edebiyat' && record.title === 'Şiirler'
     ? record.title + ' — ' + record.author : record.title;
@@ -59,7 +53,7 @@ function recordCard(container, record, heading = 'h4') {
   add(article, 'p', [record.region, record.author, record.date].filter(Boolean).join(' · '));
   add(article, 'p', record.description);
   const card = mapCard(record);
-  if (card) button(article, 'Haritada göster', () => focusCard(card));
+  if (card) button(article, 'Haritada göster', () => { container.closest('.v5-overlay')?.remove(); focusCard(card); });
   if (typeof record.source === 'string' && /^https?:\/\//i.test(record.source)) {
     const source = add(article, 'a', 'Kaynağı aç ↗');
     source.href = record.source;
@@ -69,62 +63,8 @@ function recordCard(container, record, heading = 'h4') {
   return article;
 }
 
-function createExplorer(mount, map) {
-  const { periods, records, links } = map;
-  const byId = new Map(records.map(record => [record.id, record]));
+function createVisualAtlas(visual, { periods, records }) {
   const periodChoices = periods.map(period => [period.id, period.title]);
-  const relations = panel(mount, 'Fikir bağlantıları');
-  const relationsList = add(relations, 'ul');
-  const relationOptions = [['', 'Tümü'], ...[...new Set(links.map(link => link.label))]
-    .map(label => [label, label])];
-
-  function showRelations(type) {
-    relationsList.replaceChildren();
-    for (const link of links.filter(link => !type || link.label === type)) {
-      const item = add(relationsList, 'li');
-      for (const [index, id] of [link.from, link.to].entries()) {
-        if (index) add(item, 'span', ' → ');
-        const record = byId.get(id);
-        const card = record && mapCard(record);
-        if (card) button(item, record.title, () => focusCard(card));
-        else add(item, 'span', record?.title ?? id);
-      }
-      add(item, 'p', link.label);
-    }
-  }
-
-  const relationFilter = document.createElement('div');
-  relations.prepend(relationFilter);
-  options(relationFilter, 'Bağlantı türü', relationOptions, showRelations);
-  showRelations('');
-
-  const timeline = panel(mount, 'Zaman çizelgesi');
-  add(timeline, 'p', map.periodizationNote);
-  const timelineFilters = add(timeline, 'div');
-  const timelineContent = add(timeline, 'div');
-  let currentPeriod = periods[0];
-  function showPeriod(id) {
-    currentPeriod = periods.find(period => period.id === id);
-    timelineContent.replaceChildren();
-    add(timelineContent, 'h3', currentPeriod.title + ' · ' + currentPeriod.date);
-    add(timelineContent, 'p', currentPeriod.question);
-    add(timelineContent, 'p', currentPeriod.story);
-    add(timelineContent, 'p', currentPeriod.schools.join(' · '));
-    button(timelineContent, 'Haritada döneme git', () => {
-      document.querySelectorAll('#navEras button')[periods.indexOf(currentPeriod)]?.click();
-      document.querySelector('.scroll')?.scrollIntoView();
-    });
-    const milestones = add(timelineContent, 'div');
-    milestones.className = 'fe-grid';
-    for (const record of records.filter(record => record.period === id && record.category === 'Tarih')) {
-      recordCard(milestones, record);
-    }
-  }
-  options(timelineFilters, 'Dönem', periodChoices.map(([id, title], index) =>
-    [id, periods[index].date + ' · ' + title]), showPeriod);
-  showPeriod(currentPeriod.id);
-
-  const visual = panel(mount, 'Görsel Atlas');
   const visualFilters = add(visual, 'div');
   const visualContent = add(visual, 'div');
   visualContent.className = 'fe-grid';
@@ -148,10 +88,24 @@ function createExplorer(mount, map) {
   showVisual();
 }
 
-const mount = document.getElementById('fe-explore');
-try {
-  createExplorer(mount, JSON.parse(document.getElementById('fe-data').textContent));
-} catch (error) {
-  mount.textContent = 'Keşif bölümü yüklenemedi. Sayfayı yenileyerek tekrar dene.';
-  console.error(error);
-}
+window.openFarEastVisualAtlas = () => {
+  document.querySelector('.v5-overlay')?.remove();
+  const overlay = add(document.body, 'div');
+  overlay.className = 'v5-overlay';
+  const modal = add(overlay, 'section');
+  modal.className = 'v5-modal';
+  modal.setAttribute('role', 'dialog');
+  modal.setAttribute('aria-label', 'Görsel Atlas');
+  modal.setAttribute('aria-modal', 'true');
+  const close = button(modal, '×', () => overlay.remove());
+  close.className = 'v5-close';
+  close.setAttribute('aria-label', 'Kapat');
+  overlay.addEventListener('click', event => {
+    if (event.target === overlay) overlay.remove();
+  });
+  add(modal, 'h2', 'Görsel Atlas');
+  const mount = add(modal, 'div');
+  mount.id = 'fe-explore';
+  createVisualAtlas(mount, JSON.parse(document.getElementById('fe-data').textContent).map);
+  close.focus();
+};
