@@ -1,5 +1,28 @@
 const visualCategories = ['Görsel sanatlar', 'Mimari', 'Müzik'];
 
+// Institutional media references, keyed by the Atlas record ID.
+const seokguram = ['UNESCO Dünya Mirası', 'https://whc.unesco.org/en/list/736'];
+const media = {
+  'fe-add-3-359': ['UNESCO Dünya Mirası', 'https://whc.unesco.org/en/list/441'],
+  'fe-add-4-363': ['British Museum · Google Arts & Culture', 'https://artsandculture.google.com/asset/admonitions-scroll/nwE-8S72ewLhIA?hl=en'],
+  'fe-add-5-367': ['The Metropolitan Museum of Art', 'https://www.metmuseum.org/art/collection/search/39901',
+    'https://collectionapi.metmuseum.org/api/collection/v1/iiif/39901/148136/main-image'],
+  'fe-add-5-368': ['Museum of Fine Arts, Boston', 'https://www.mfa.org/exhibitions/court-ladies-or-pin-up-girls'],
+  'fe-add-5-370': seokguram,
+  'fe-add-8-386': ['The Metropolitan Museum of Art', 'https://www.metmuseum.org/art/collection/search/36491',
+    'https://collectionapi.metmuseum.org/api/collection/v1/iiif/36491/140211/main-image'],
+  'fe-add-5-273': ['UNESCO Dünya Mirası', 'https://whc.unesco.org/en/list/660/'],
+  'fe-add-5-275': seokguram,
+  'fe-add-5-276': seokguram,
+  'fe-add-5-277': ['UNESCO Dünya Mirası', 'https://whc.unesco.org/en/list/949'],
+  'fe-add-5-241': ['UNESCO Somut Olmayan Kültürel Miras', 'https://ich.unesco.org/en/RL/gagaku-00265'],
+  'fe-add-7-247': ['UNESCO Somut Olmayan Kültürel Miras', 'https://ich.unesco.org/en/video/41393'],
+  'fe-add-7-248': ['UNESCO / NHK', 'https://whc.unesco.org/en/list/0738/video'],
+  'fe-add-7-249': ['UNESCO · YouTube', 'https://www.youtube.com/watch?v=G5X7KUtbEkk'],
+  'fe-add-8-252': ['UNESCO Somut Olmayan Kültürel Miras', 'https://ich.unesco.org/en/video/41628'],
+  'fe-add-8-253': ['UNESCO · YouTube', 'https://www.youtube.com/watch?v=vtV3iAuYN48']
+};
+
 function add(parent, tag, text) {
   const element = document.createElement(tag);
   if (text) element.textContent = text;
@@ -47,18 +70,44 @@ function focusCard(card) {
   card.scrollIntoView({ block: 'center', inline: 'center' });
 }
 
+function externalLink(parent, name, url) {
+  const link = add(parent, 'a', name);
+  link.href = url;
+  link.target = '_blank';
+  link.rel = 'noopener noreferrer';
+  return link;
+}
+
+function addMedia(article, record, item) {
+  const [credit, url, imageUrl] = item;
+  if (imageUrl) {
+    const figure = add(article, 'figure');
+    figure.className = 'fe-artwork';
+    const image = add(figure, 'img');
+    image.src = imageUrl;
+    image.alt = record.title;
+    image.loading = 'lazy';
+    image.decoding = 'async';
+    image.addEventListener('error', () => figure.remove(), { once: true });
+    add(figure, 'figcaption', credit + ' · Kamu malı');
+  }
+  const label = record.category === 'Müzik' ? 'İcrayı izle ve dinle ↗'
+    : record.category === 'Mimari' ? 'Yapıyı incele ↗' : 'Eseri arşivde gör ↗';
+  const link = externalLink(article, label, url);
+  link.title = credit;
+}
+
 function recordCard(container, record, heading = 'h4') {
   const article = add(container, 'article');
   add(article, heading, record.title);
   add(article, 'p', [record.region, record.author, record.date].filter(Boolean).join(' · '));
   add(article, 'p', record.description);
+  const item = media[record.id];
+  if (item) addMedia(article, record, item);
   const card = mapCard(record);
   if (card) button(article, 'Haritada göster', () => { container.closest('.v5-overlay')?.remove(); focusCard(card); });
-  if (typeof record.source === 'string' && /^https?:\/\//i.test(record.source)) {
-    const source = add(article, 'a', 'Kaynağı aç ↗');
-    source.href = record.source;
-    source.target = '_blank';
-    source.rel = 'noopener noreferrer';
+  if (typeof record.source === 'string' && /^https?:\/\//i.test(record.source) && item?.[1] !== record.source) {
+    externalLink(article, 'Kaynağı aç ↗', record.source);
   }
   return article;
 }

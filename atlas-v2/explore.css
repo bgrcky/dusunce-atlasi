@@ -62,3 +62,23 @@
 @media (max-width: 640px) {
   .far-east-map #map .period-heading-wrap { padding-bottom: 18px; }
 }
+
+#fe-explore .fe-artwork {
+  margin: 8px 0;
+}
+#fe-explore .fe-artwork img {
+  display: block;
+  width: 100%;
+  height: 120px;
+  object-fit: contain;
+  background: var(--bg);
+}
+#fe-explore .fe-artwork figcaption {
+  color: var(--text-sec);
+  font-size: 10px;
+  margin-top: 4px;
+}
+#fe-explore article > a {
+  display: inline-block;
+  margin: 6px 8px 6px 0;
+}
