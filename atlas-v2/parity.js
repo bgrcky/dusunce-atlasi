@@ -19,7 +19,37 @@
     'fe-add-10-231': ['Vejetaryen', 'April Yayıncılık', 'S. Göksel Türközü', '9786055162788', 'https://nobelkitap.com/kitap/vejetaryen'],
     'fe-add-10-232': ['Çocuk Geliyor', 'April Yayıncılık', 'S. Göksel Türközü', '9786058108837', 'https://nobelkitap.com/kitap/cocuk-geliyor']
   };
-  const links = map.links.map(({ from, to, label }) => [key(byId.get(from)), key(byId.get(to)), label]);
+  const types = {
+    'Düşünsel devamlılık': 'gelenek_devami',
+    'İnsan doğası tartışması': 'karsilastirma',
+    'Tematik yakınlık': 'kavramsal_gecis',
+    'Legalist düşünce': 'gelenek_devami',
+    'Yönetim anlayışlarının karşılaştırılması': 'karsilastirma',
+    'Yorum': 'yorum',
+    'Klasik yorum': 'yorum',
+    'Derleme ve devamlılık': 'gelenek_devami',
+    'İlke ve zihin tartışması': 'elestiri_cevap',
+    "Kore'de alımlanma": 'gelenek_devami',
+    'Eleştiri ve yanıt': 'elestiri_cevap',
+    'Saf Ülke devamlılığı': 'gelenek_devami',
+    'Metinsel temel': 'dogrudan_etki',
+    'Kavram yorumu': 'yorum',
+    'Ortak düşünürün mirası': 'kavramsal_gecis',
+    'Aşamalı yol geleneği': 'gelenek_devami',
+    'Kyoto Okulu devamlılığı': 'gelenek_devami'
+  };
+  const wang = 'https://plato.stanford.edu/entries/wang-yangming/';
+  const nichiren = 'https://www.jstage.jst.go.jp/article/ibk/70/1/70_241/_article/-char/en';
+  const newLinks = [
+    ['fe-add-6-67', 'fe-add-6-68', 'İlke ve zihnin rolü üzerine görüş ayrılığı', 'karsilastirma', wang],
+    ['fe-add-6-68', 'fe-add-7-87', 'Lu’nun Zhu Xi eleştirisinin geliştirilmesi', 'gelenek_devami', wang],
+    ['fe-add-6-77', 'fe-add-6-75', 'Nichiren’in Hōnen’in nembutsu öğretisine eleştirisi', 'elestiri_cevap', nichiren],
+    ['fe-add-6-76', 'fe-add-6-74', 'Shinran’ın öğretisinin öğrencisinin aktarımında izlenmesi', 'gelenek_devami', 'https://www.usp.ac.jp/user/usp/kenkyu/gyouseki/center/center_kiyou_09_2004.pdf#page=7']
+  ];
+  const links = [
+    ...map.links.map(({from, to, label}) => [from, to, label, types[label]]),
+    ...newLinks
+  ].map(([from, to, label, type, source]) => [key(byId.get(from)), key(byId.get(to)), label, type, null, source]);
   const ideas = map.routes.map(route => ({
     label: route.label,
     eserler: route.records.map(id => key(byId.get(id)))
@@ -39,11 +69,13 @@
   const companion = Object.fromEntries(map.records.filter(record =>
     ['Felsefe', 'Edebiyat', 'Görsel sanatlar'].includes(record.category)
   ).map(record => [key(record), {
+    title: title(record),
     anaFikir: record.description,
     nedenOnemli: [record.author, record.date, record.region].filter(Boolean).join(' · '),
     fikirler: record.concepts || [],
     once: (record.prerequisites || []).map(id => title(byId.get(id))),
     sonra: map.records.filter(next => next.prerequisites?.includes(record.id)).map(title),
+    priorKeys: (record.prerequisites || []).map(id => key(byId.get(id))),
     edition: editions[record.id]
   }]));
   const comparisons = [
