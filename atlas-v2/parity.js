@@ -76,6 +76,7 @@
     once: (record.prerequisites || []).map(id => title(byId.get(id))),
     sonra: map.records.filter(next => next.prerequisites?.includes(record.id)).map(title),
     priorKeys: (record.prerequisites || []).map(id => key(byId.get(id))),
+    academic: record.academic,
     edition: editions[record.id]
   }]));
   const comparisons = [

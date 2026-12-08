@@ -9,15 +9,95 @@ const suggestedReading = {
   'fe-add-7-93': ['fe-add-7-91'],
   'fe-add-8-109': ['fe-add-5-166']
 };
+const academicAudit = {
+  'fe-cn-yijing': {academic: ["Dao · Yijing üzerine akademik inceleme", "https://www2.kenyon.edu/Depts/Religion/Fac/Adler/Writings/Minford%20-%20Yijing.pdf#page=1"]},
+  'fe-add-3-39': {academic: ["Routledge Encyclopedia of Philosophy · Wang Chong", "https://www.rep.routledge.com/articles/biographical/wang-chong-ad-27-c-90/v-1/bibliography/wang-chong-ad-27-c-90-bib"]},
+  'fe-add-3-41': {academic: ["Stanford Encyclopedia of Philosophy · Dört Kitap", "https://plato.stanford.edu/entries/zhu-xi/"]},
+  'fe-add-3-42': {academic: ["Stanford Encyclopedia of Philosophy · Dört Kitap", "https://plato.stanford.edu/entries/zhu-xi/"]},
+  'fe-add-4-49': {academic: ["BDK English Tripiṭaka · The Lotus Sutra", "https://www.bdk.or.jp/document/dgtl-dl/dBET_T0262_LotusSutra_2007.pdf"]},
+  'fe-add-4-50': {academic: ["84000 · The Teaching of Vimalakīrti", "https://www.84000.co/post/a-new-illustrated-edition-of-the-teaching-of-vimalakirti"]},
+  'fe-add-6-72': {academic: ["BDK English Tripiṭaka · Shōbōgenzō", "https://www.bdk.or.jp/document/dgtl-dl/dBET_T2582_Shobogenzo2_2008.pdf"]},
+  'fe-add-6-79': {academic: ["Robert E. Buswell Jr. · Secrets on Cultivating the Mind", "https://www.themathesontrust.org/library/secrets-on-cultivating-the-mind"]},
+  'fe-add-6-83': {academic: ["Lotsawa House · The Lamp for the Path to Enlightenment", "https://www.lotsawahouse.org/indian-masters/atisha/lamp-path-enlightenment"]},
+  'fe-add-7-89': {academic: ["Columbia University Press · The Ten Diagrams on Sage Learning", "https://cup.columbia.edu/book/to-become-a-sage/9780231064101/"]},
+  'fe-add-8-102': {academic: ["Columbia Scholarship Online · Waiting for the Dawn", "https://academic.oup.com/columbia-scholarship-online/book/13988/chapter-abstract/167758429"]},
+  'fe-add-9-130': {academic: ["Columbia University Press · The Birth of Chinese Feminism", "https://cup.columbia.edu/book/the-birth-of-chinese-feminism/9780231162906/"]},
+  'fe-add-9-142': {academic: ["Donghak arşivi · 1880’lerdeki baskıların incelemesi", "https://www.e-donghak.or.kr/archive/filedown.php?menu=133&no=23234#page=39"]},
+  'fe-add-10-151': {academic: ["Stanford Encyclopedia of Philosophy · Kyoto Okulu", "https://plato.stanford.edu/entries/kyoto-school/"]},
+  'fe-add-10-156': {academic: ["Springer · Phenomenology and Dialectical Materialism", "https://link.springer.com/book/10.1007/978-94-009-5191-4"]},
+  'fe-add-10-157': {academic: ["Plum Village · The Miracle of Mindfulness", "https://plumvillage.org/books/1975-phep-la-cua-su-tinh-thuc-the-miracle-of-mindfulness"]},
+  'fe-cn-lunyu': {
+    date: 'MÖ 5–3. yy; oluşum süreci tartışmalı',
+    academic: ['Stanford Encyclopedia of Philosophy · Confucius', 'https://plato.stanford.edu/entries/confucius/',
+      'Konfüçyüs’e atfedilen sözler, takipçilerinin aktardığı farklı metin katmanlarında korunur. Derlemenin kesin biçimini ne zaman aldığı tartışmalıdır.']
+  },
+  'fe-cn-daodejing': {
+    academic: ['Stanford Encyclopedia of Philosophy · Laozi', 'https://plato.stanford.edu/entries/laozi/',
+      'Laozi’ye geleneksel atıf yapılır. Metnin birden fazla katman içermesi ve tarihlendirilmesi üzerine farklı görüşler vardır.']
+  },
+  'fe-cn-mengzi': {
+    author: 'Mengzi ve takipçileri',
+    academic: ['Stanford Encyclopedia of Philosophy · Mencius', 'https://plato.stanford.edu/entries/mencius/',
+      'Diyalog ve sözler koleksiyonu büyük olasılıkla Mengzi’nin öğrencileri veya sonraki takipçileri tarafından derlendi.']
+  },
+  'fe-cn-xunzi': {
+    academic: ['Stanford Encyclopedia of Philosophy · Xunzi', 'https://plato.stanford.edu/archives/spr2024/entries/xunzi/',
+      'Bugünkü metin, Liu Xiang’ın daha sonra düzenlediği derleme üzerinden aktarılır.']
+  },
+  'fe-cn-mozi': {
+    academic: ['Stanford Encyclopedia of Philosophy · Mohist metinler ve yazarlık', 'https://plato.stanford.edu/archives/spr2026/entries/mohism/texts.html',
+      'Kitap, Mohist geleneğin farklı bölümlerine ait metinlerin bir araya gelmesiyle oluştu.']
+  },
+  'fe-cn-zhuangzi': {
+    academic: ['Stanford Encyclopedia of Philosophy · Zhuangzi', 'https://plato.stanford.edu/entries/zhuangzi/',
+      'Günümüze ulaşan 33 bölümlük düzen Guo Xiang’ın edisyonuna dayanır. Bölümlerin yazarlığı konusunda farklı görüşler vardır.']
+  },
+  'fe-cn-hanfeizi': {
+    author: 'Han Fei’ye atfedilir',
+    academic: ['Stanford Encyclopedia of Philosophy · Legalism in Chinese Philosophy', 'https://plato.stanford.edu/entries/chinese-legalism/']
+  },
+  'fe-add-3-36': {
+    author: 'Liu An himayesinde derleme',
+    date: 'MÖ 2. yy; geleneksel sunum tarihi MÖ 139',
+    academic: ['Oxford Research Archive · Metnin oluşumu ve aktarımı', 'https://ora.ox.ac.uk/objects/uuid%3A5f328e6a-34c4-41fe-af9d-a5c9011c21b3/files/dsj139207t#page=73',
+      'Eserin üretimi Liu An’ın sarayıyla ilişkilidir. İmparatora sunumun MÖ 139’da gerçekleştiğine dair kanıtlar tartışmalıdır.']
+  },
+  'fe-add-5-52': {
+    author: 'Huineng’e atfedilen öğretiler',
+    academic: ['Columbia University Press · The Platform Sūtra', 'https://doi.org/10.7312/columbia/9780231153973.003.0010',
+      'Metin, Chan geleneğinin altıncı patriği Huineng’in yaşamını ve ona atfedilen sözleri aktarır.']
+  },
+  'fe-add-6-67': {
+    academic: ['Stanford Encyclopedia of Philosophy · Zhu Xi', 'https://plato.stanford.edu/archives/spr2024/entries/zhu-xi/']
+  },
+  'fe-add-6-80': {
+    academic: ['Tạp chí Triết học · Trần Thái Tông’un Thiền düşüncesi', 'https://iopjournal.vn/index.php/tcth/vi/article/view/vjol-article-131887']
+  },
+  'fe-add-7-87': {
+    academic: ['Stanford Encyclopedia of Philosophy · Wang Yangming', 'https://plato.stanford.edu/entries/wang-yangming/']
+  },
+  'fe-add-7-99': {
+    academic: ['Stanford Encyclopedia of Philosophy · Tsongkhapa', 'https://plato.stanford.edu/archives/sum2016/entries/tsongkhapa/']
+  },
+  'fe-add-8-115': {
+    academic: ['Kore Ulusal Müzesi · Mongminsimseo', 'https://www.museum.go.kr/JPN/contents/E0403000000.do?relicId=4479&schM=view&searchId=represent']
+  },
+  'fe-add-9-132': {
+    academic: ['Columbia University Press · An Encouragement of Learning', 'https://academic.oup.com/columbia-scholarship-online/book/14695']
+  },
+  'fe-add-9-133': {
+    academic: ['Stanford Encyclopedia of Philosophy · Nishida Kitarō', 'https://plato.stanford.edu/entries/nishida-kitaro/']
+  }
+};
 const records=m.records.map(record => {
   const suggested = suggestedReading[record.id];
-  return suggested ? {...record, prerequisites: suggested} : record;
+  return {...record, ...academicAudit[record.id], ...(suggested ? {prerequisites: suggested} : {})};
 });
 m.records=records;
 const by=(p,c)=>records.filter(r=>r.period===p.id&&r.category===c), sub=r=>[r.author,r.date].filter(Boolean).join(' · ');const raw={western:m.periods.map((p,i)=>({donem:['I','II','III','IV','V','VI','VII','VIII','IX','X'][i]+'. '+p.title,altbaslik:p.date,eserler:[...by(p,'Felsefe'),...by(p,'Görsel sanatlar')].map(r=>({eser:r.title,yazar:sub(r),oncelik:({'Mutlaka oku':'Mutlaka Oku','Önerilen':'Önerilir'})[r.priority]||r.priority||'Önerilir',onkosul:(r.prerequisites||[]).map(id=>records.find(x=>x.id===id).title).join(',')||'-',kategori:r.category==='Görsel sanatlar'?'sanat':'felsefe'}))})),akim:m.periods.map(p=>(p.schools||[]).join(' · ')),olaylar:m.periods.map(p=>by(p,'Tarih').map(r=>r.title+' ('+r.date+')').join(' · ')),doguAkim:[],dogu:[],eraMusic:m.periods.map(p=>by(p,'Müzik').map(r=>({eser:r.title,sanatci:sub(r)}))),eraArch:m.periods.map(p=>by(p,'Mimari').map(r=>({eser:r.title,konum:r.region,uslup:sub(r),wikiUrl:''}))),romanLayer:m.periods.map(p=>by(p,'Edebiyat').map(r=>({eser:r.title==='Şiirler'?r.title+' — '+r.author:r.title,yazar:sub(r)}))),doguMusic:{},doguArch:{},doguRoman:{},ozetLinks:{},nedenKavram:Object.fromEntries(records.map(r=>[r.category==='Edebiyat'&&r.title==='Şiirler'?r.title+' — '+r.author:r.title,{neden:r.description||'Eser açıklaması henüz hazırlanmadı.',kw:r.concepts||[r.region]}]))};let h=core.replace('<body>','<body class="far-east-map">');const start=h.indexOf('async function loadRawData(){'),end=h.indexOf('function toPositional',start);if(start<0||end<0)throw Error('core schema');h=h.slice(0,start)+'async function loadRawData(){return '+JSON.stringify(raw).replace(/</g,'\\u003c')+';}\n'+h.slice(end);h=h.replace(/'(atlas-sync-code|okuma-durumu|notlar|hedef|okuma-tarihleri)'/g,"'atlas-v2-fe:$1'");const a=h.indexOf('async function cloudFetch('),b=h.indexOf('let syncCode =',a);if(a<0||b<0)throw Error('state schema');h=h.slice(0,a)+'async function cloudFetch(){return null;} async function cloudSave(){}\n'+h.slice(b);h=h.replace('const doguMaxCount = Math.max(...Object.values(doguColCounts));','const doguMaxCount = 0;').replace(/addSectionTitle\('Doğu Düşüncesi — paralel okumalar', cursorY\);[\s\S]*?cursorY = doguTop \+ doguMaxCount\*\(NODEH_R\+GAP_Y_R\) \+ 20;/,'').replace("  ['Doğu', navDoguY],","").replace("  ['Batı', 0],","").replace("'Batı: '+readW+'/'+totalW+' okundu · Doğu: '+readE+'/'+totalE+' okundu'","'Uzak Doğu: '+readW+'/'+totalW+' okundu'").replace(/const ROTALAR = \[[\s\S]*?\n\];/,'const ROTALAR = '+JSON.stringify([{id:'temel',label:'Temel Rota',eserler:records.filter(r=>r.category==='Felsefe'&&r.priority==='Mutlaka oku').map(r=>r.title)},...(m.routes||[]).map(r=>({id:r.id,label:r.label,eserler:r.records.map(id=>records.find(x=>x.id===id)?.title).filter(Boolean)}))])+';').replace('Düşünce Atlası — okuma haritası','Düşünce Atlası — Uzak Doğu').replace(/<div class="epigraph">[\s\S]*?<\/div>/,'<div class="epigraph">10 dönem · '+records.length+' kayıt · felsefe, tarih, edebiyat, sanat, müzik ve mimari bir arada · <a href="#donemler" class="intro-link">dönemler üzerine →</a></div>').replace('</head>','<style>#syncCode,#syncCopy,#syncRestore,#syncStatus,.sync-row{display:none!important}</style></head>');h=h.replace('<div class="search-wrap">',"<nav class=\"civilizations\" aria-label=\"Medeniyetler\"><a href=\"/harita.html\">Batı</a><a href=\"/atlas-v2/\" aria-current=\"page\">Uzak Doğu</a><span>Hindistan</span><span>Orta Doğu</span></nav>"+'<div class="search-wrap">').replace('</head>',"<style>.civilizations{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0 14px}.civilizations a,.civilizations span{color:var(--gold);border:1px solid var(--border);padding:6px 12px;border-radius:4px;text-decoration:none}.civilizations [aria-current]{background:var(--amber-bg);border-color:var(--gold)}.civilizations span{opacity:.55}</style>"+'</head>').replace('<div class="nav-row-label">Senkron kodu</div>','<div class="nav-row-label" hidden>Senkron kodu</div>').replace('<div class="nav-row-label">Bölüm</div>',"<nav class=\"civilizations\" aria-label=\"Medeniyetler\"><a href=\"/harita.html\">Batı</a><a href=\"/atlas-v2/\" aria-current=\"page\">Uzak Doğu</a><span>Hindistan</span><span>Orta Doğu</span></nav>"+'<div class="nav-row-label">Bölüm</div>');
 const styles = ["mobile.css", "mobile-v2.css", "desktop-nav-fix.css", "safe-visual.css", "visual-v4-safe.css", "legend-unify.css", "nav-collapse.css", "map-visual-v5.css", "period-illustrations.css", "atlas-next.css", "editorial-media.css", "atlas-editorial-next.css", "idea-connections-periods.css"];
 const scripts = ["features.js", "companion-fallback.js", "card-selection-fix.js", "route-readability.js", "v7.js", "route-cleanup.js", "mobile-v2.js", "visual-v4-safe.js", "legend-static.js", "map-visual-v5.js", "atlas-next.js", "editorial-media.js", "map-editorial-next.js", "onboarding-progress.js", "deep-links.js", "idea-connections-periods.js"];
-const version = 'far-east-reading-1';
+const version = 'far-east-academic-1';
 const asset = path => '/' + path + '?v=' + version;
 h = h.replace('</head>', () => styles.map(path => '<link rel="stylesheet" href="' + asset(path) + '">').join('') +
   '<link rel="stylesheet" href="./explore.css?v=' + version + '"><style>.nav-row-label[hidden]{display:none!important}</style></head>');
