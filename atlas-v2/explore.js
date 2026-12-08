@@ -2,7 +2,45 @@ const visualCategories = ['Görsel sanatlar', 'Mimari', 'Müzik'];
 
 // Institutional media references, keyed by the Atlas record ID.
 const seokguram = ['UNESCO Dünya Mirası', 'https://whc.unesco.org/en/list/736'];
+const heritage = id => ['UNESCO Dünya Mirası', 'https://whc.unesco.org/en/list/' + id];
+const kyoto = heritage('688/maps');
+const koguryo = heritage('1091');
+const songLandscapes = ['National Palace Museum', 'https://www.npm.gov.tw/Exhibition-Content.aspx?l=2&sno=04011674'];
 const media = {
+  'fe-cn-yinxu': heritage('1114'),
+  'fe-cn-qufu': heritage('704'),
+  'fe-add-3-266': heritage('441'),
+  'fe-add-3-267': heritage('1442/maps'),
+  'fe-add-4-269': heritage('440'),
+  'fe-add-4-270': heritage('1039'),
+  'fe-add-4-271': heritage('1003'),
+  'fe-add-4-272': koguryo,
+  'fe-add-5-274': heritage('870/maps'),
+  'fe-add-6-278': kyoto,
+  'fe-add-6-281': heritage('737'),
+  'fe-add-7-282': heritage('439'),
+  'fe-add-7-283': heritage('881'),
+  'fe-add-7-284': heritage('813/maps/'),
+  'fe-add-7-285': kyoto,
+  'fe-add-7-286': heritage('661'),
+  'fe-add-7-287': kyoto,
+  'fe-add-7-288': heritage('816'),
+  'fe-add-8-289': heritage('707'),
+  'fe-add-8-291': heritage('817'),
+  'fe-add-8-292': heritage('678'),
+  'fe-add-10-302': ['Zaha Hadid Architects', 'https://www.zaha-hadid.com/2019/03/21/dongdaemun-design-plaza-celebrates-its-5th-anniversary/'],
+  'fe-add-4-365': koguryo,
+  'fe-add-6-371': songLandscapes,
+  'fe-add-6-372': songLandscapes,
+  'fe-add-8-387': ['The Metropolitan Museum of Art', 'https://www.metmuseum.org/art/collection/search/55736',
+    'https://collectionapi.metmuseum.org/api/collection/v1/iiif/55736/140201/main-image'],
+  'fe-add-8-390': ['UNESCO Somut Olmayan Kültürel Miras', 'https://ich.unesco.org/en/USL/craft-of-making-ong-h-folk-woodblock-printings-01737'],
+  'fe-add-9-391': ['The Metropolitan Museum of Art', 'https://www.metmuseum.org/art/collection/search/37386',
+    'https://collectionapi.metmuseum.org/api/collection/v1/iiif/37386/131706/main-image'],
+  'fe-add-10-397': ['Tate · Sanatçı söyleşisi', 'https://www.youtube.com/watch?v=PueYywpkJW8', null, 'Sanatçı söyleşisini izle ↗'],
+  'fe-add-6-245': ['UNESCO Somut Olmayan Kültürel Miras', 'https://ich.unesco.org/en/video/1189'],
+  'fe-add-10-259': ['Apple Music', 'https://music.apple.com/us/album/thousand-knives-ep/330744443', null, 'Kaydı dinle ↗'],
+  'fe-add-10-260': ['Apple Music', 'https://music.apple.com/us/album/async/1507014129', null, 'Albümü dinle ↗'],
   'fe-add-3-359': ['UNESCO Dünya Mirası', 'https://whc.unesco.org/en/list/441'],
   'fe-add-4-363': ['British Museum · Google Arts & Culture', 'https://artsandculture.google.com/asset/admonitions-scroll/nwE-8S72ewLhIA?hl=en'],
   'fe-add-5-367': ['The Metropolitan Museum of Art', 'https://www.metmuseum.org/art/collection/search/39901',
@@ -79,7 +117,7 @@ function externalLink(parent, name, url) {
 }
 
 function addMedia(article, record, item) {
-  const [credit, url, imageUrl] = item;
+  const [credit, url, imageUrl, linkLabel] = item;
   if (imageUrl) {
     const figure = add(article, 'figure');
     figure.className = 'fe-artwork';
@@ -93,7 +131,7 @@ function addMedia(article, record, item) {
   }
   const label = record.category === 'Müzik' ? 'İcrayı izle ve dinle ↗'
     : record.category === 'Mimari' ? 'Yapıyı incele ↗' : 'Eseri arşivde gör ↗';
-  const link = externalLink(article, label, url);
+  const link = externalLink(article, linkLabel || label, url);
   link.title = credit;
 }
 
