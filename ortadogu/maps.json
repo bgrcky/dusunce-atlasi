@@ -1,0 +1,1589 @@
+{
+  "id": "middle-east",
+  "title": "Orta Doğu",
+  "periods": [
+    {
+      "id": "me-kent",
+      "year": -2300,
+      "date": "MÖ 2300–1600",
+      "title": "Yazı, Şehir ve Yasa",
+      "schools": [
+        "Sümer yazıcılığı",
+        "Babil yasa geleneği"
+      ],
+      "question": "Adalet kimin adına konuşur?",
+      "story": "Mezopotamya kentlerinde tabletler hesap tutmanın yanı sıra hükümdarın görevlerini, tanrıların düzenini ve insanın ölümlülüğünü tartışmanın aracı oldu."
+    },
+    {
+      "id": "me-vahiy",
+      "year": -1600,
+      "date": "MÖ 1600–330",
+      "title": "İmparatorluk, Hikmet ve Vahiy",
+      "schools": [
+        "İsrail peygamberliği",
+        "İran dinî şiiri",
+        "Mezopotamya hikmeti"
+      ],
+      "question": "İnsanın çektiği acı adaletle bağdaşır mı?",
+      "story": "Mezopotamya ve Anadolu’nun yazı arşivleri, İsrail’in peygamberlik ve hikmet metinleri ve İran’ın eski dinî şiiri düzen ve sorumluluğu farklı anlatılarla ele aldı."
+    },
+    {
+      "id": "me-yorum",
+      "year": -330,
+      "date": "MÖ 330 – MS 650",
+      "title": "Yorum Toplulukları",
+      "schools": [
+        "Helenistik Yahudilik",
+        "Rabbânî yorum",
+        "Süryanice Hristiyanlık",
+        "Sasani geleneği"
+      ],
+      "question": "Miras kalan bir metin yeni bir dünyada nasıl okunur?",
+      "story": "İskenderiye, Suriye, Anadolu ve Babil çevrelerinde yorum, farklı dillerdeki metinleri yeni öğretim ve cemaat kurumlarına taşıdı."
+    },
+    {
+      "id": "me-tercume",
+      "year": 650,
+      "date": "650–950",
+      "title": "Vahiy, Dil ve Çeviri",
+      "schools": [
+        "Kelâm",
+        "Fıkıh",
+        "Abbâsî çevirileri",
+        "Erken falsafa"
+      ],
+      "question": "Vahiy ile akıl yürütme hangi sorularda buluşur?",
+      "story": "Kur’an etrafında dil ve hukuk gelenekleri oluşurken Abbâsî döneminde Yunanca eserler doğrudan veya Süryanice üzerinden Arapçaya aktarıldı."
+    },
+    {
+      "id": "me-akil",
+      "year": 950,
+      "date": "950–1200",
+      "title": "Akıl, Varlık ve Yorum",
+      "schools": [
+        "Meşşâîlik",
+        "Kelâm",
+        "Yahudi felsefesi"
+      ],
+      "question": "Akıl neyi kendi başına bilebilir?",
+      "story": "Bağdat’tan Buhara’ya ve Kahire’den Endülüs’e uzanan kitap ağları, mantığı, vahyin yorumunu ve felsefi bilginin sınırlarını ortak tartışma zemini yaptı."
+    },
+    {
+      "id": "me-tasavvuf",
+      "year": 1200,
+      "date": "1200–1450",
+      "title": "Tecrübe, Toplum ve Hafıza",
+      "schools": [
+        "İşrâkîlik",
+        "Tasavvuf",
+        "Tarih felsefesi"
+      ],
+      "question": "Bilgiyi deneyim ve toplumsal hayat nasıl biçimlendirir?",
+      "story": "Şam, Konya ve Tebriz gibi merkezlerde fikirler şiir, yorum, gözlem ve tarih yazımı arasında dolaştı. Şehirlerin siyasi düzeni bu birikimin aktarımını etkiledi."
+    },
+    {
+      "id": "me-imparatorluk",
+      "year": 1450,
+      "date": "1450–1750",
+      "title": "İmparatorluklar ve Bilgi Kurumları",
+      "schools": [
+        "Osmanlı medrese geleneği",
+        "İsfahan felsefesi",
+        "Siyâsetnâme"
+      ],
+      "question": "Devlet, âlim ve toplum birbirine nasıl bağlanır?",
+      "story": "Osmanlı ve Safevî şehirlerinde saray, medrese, tekke ve atölyeler farklı öğrenme ve himaye biçimleri kurdu. Bu ortamda bilgi kadar bilgiye erişimin düzeni de tartışıldı."
+    },
+    {
+      "id": "me-reform",
+      "year": 1750,
+      "date": "1750–1908",
+      "title": "Islahat, Basın ve Anayasa",
+      "schools": [
+        "Nahda",
+        "Tanzimat",
+        "İran anayasa hareketi"
+      ],
+      "question": "Yenilenme kimin adına ve hangi kurumlarla yapılır?",
+      "story": "Çeviriler, gazeteler ve okullar yeni okur çevreleri oluşturdu. Kahire, Beyrut, İstanbul ve Tahran’da eğitim, temsil ve otorite eşzamanlı biçimde yeniden tartışıldı."
+    },
+    {
+      "id": "me-ulus",
+      "year": 1908,
+      "date": "1908–1967",
+      "title": "Yurttaşlık, Laiklik ve Bağımsızlık",
+      "schools": [
+        "Anayasacılık",
+        "Seküler eğitim",
+        "Arap milliyetçiliği"
+      ],
+      "question": "Yeni devlet hangi yurttaşları ve hangi geçmişi kurar?",
+      "story": "İmparatorlukların çözülüşüyle eğitim, dil ve ulusal tarih programları yeni devletlerin gündemine girdi. Manda yönetimleri, göç ve zorunlu yerinden edilmeler ortak hafızaları kırdı."
+    },
+    {
+      "id": "me-elestiri",
+      "year": 1967,
+      "date": "1967–günümüz",
+      "title": "Sürgün, Temsil ve Eleştiri",
+      "schools": [
+        "Sömürgecilik eleştirisi",
+        "Toplumsal cinsiyet",
+        "Çağdaş yorum"
+      ],
+      "question": "Kim konuşur, kim temsil edilir?",
+      "story": "Savaşlar, sürgünler ve toplumsal hareketler düşünceyi kitap, şiir, sinema ve kamusal tartışma arasında dolaştırdı. Bölge üzerine hangi bilginin hangi kurumlarda üretildiği de tartışmanın parçası oldu."
+    }
+  ],
+  "records": [
+    {
+      "id": "me-ptah",
+      "period": "me-kent",
+      "category": "Felsefe",
+      "region": "Mısır",
+      "title": "Ptahhotep’in Öğütleri",
+      "author": "Ptahhotep’e atfedilir",
+      "date": "MÖ 2. binyıl nüshaları",
+      "description": "Ölçülü söz ve dinleme, idari makamın nasıl taşınacağını belirleyen erdemler olarak sunulur.",
+      "concepts": [
+        "söz",
+        "erdem"
+      ]
+    },
+    {
+      "id": "me-ur",
+      "period": "me-kent",
+      "category": "Felsefe",
+      "region": "Mezopotamya",
+      "title": "Ur-Nammu Yasaları",
+      "author": "Ur III geleneği",
+      "date": "MÖ 21. yy civarı",
+      "description": "Kralın adalet iddiası ve belirli ihlallere öngörülen karşılıklar aynı metinde yer alır.",
+      "concepts": [
+        "yasa",
+        "krallık"
+      ]
+    },
+    {
+      "id": "me-hammurabi",
+      "period": "me-kent",
+      "category": "Felsefe",
+      "region": "Mezopotamya",
+      "title": "Hammurabi Yasaları",
+      "author": "Babil sarayı",
+      "date": "MÖ 18. yy",
+      "description": "Stel, kralın adalet iddiasını somut vakalar ve farklı toplumsal statülere göre düzenlenen yaptırımlarla birlikte sergiler.",
+      "concepts": [
+        "adalet",
+        "yasa"
+      ],
+      "priority": "Mutlaka oku"
+    },
+    {
+      "id": "me-adapa",
+      "period": "me-kent",
+      "category": "Edebiyat",
+      "region": "Mezopotamya",
+      "title": "Adapa",
+      "author": "Anonim",
+      "date": "MÖ 2. binyıl tanıkları",
+      "description": "Bilge Adapa’nın göksel sınavı, bilgi ile ölümsüzlük arasındaki mesafeyi gösterir."
+    },
+    {
+      "id": "me-ur3",
+      "period": "me-kent",
+      "category": "Tarih",
+      "region": "Mezopotamya",
+      "title": "Ur III Hanedanı",
+      "author": "Ur",
+      "date": "MÖ 2112–2004 civarı",
+      "description": "Merkezî yönetim çok sayıda ekonomik ve idari tablet bıraktı."
+    },
+    {
+      "id": "me-lyre",
+      "period": "me-kent",
+      "category": "Müzik",
+      "region": "Mezopotamya",
+      "title": "Ur Kraliyet Mezarlarının Lirleri",
+      "author": "Sümer zanaatkârları",
+      "date": "MÖ 3. binyıl",
+      "description": "Çalgıların mezar bağlamı müzik, tören ve iktidarın ilişkisini görünür kılar.",
+      "media": [
+        "British Museum · Google Arts & Culture",
+        "https://artsandculture.google.com/asset/queen-s-lyre/hQGYmBMqQ6fKOw?hl=en",
+        null,
+        "Kurumun sayfasını incele ↗"
+      ]
+    },
+    {
+      "id": "me-zig",
+      "period": "me-kent",
+      "category": "Mimari",
+      "region": "Irak · Nasıriye yakınları",
+      "title": "Ur Zigguratı",
+      "author": "Ur III dönemi",
+      "date": "MÖ 21. yy civarı",
+      "description": "Katmanlı kutsal platform, kent mekânıyla tapınak otoritesini birleştirir."
+    },
+    {
+      "id": "me-stel",
+      "period": "me-kent",
+      "category": "Görsel sanatlar",
+      "region": "Mezopotamya",
+      "title": "Naram-Sin Zafer Steli",
+      "author": "Akkad dönemi",
+      "date": "MÖ 23. yy civarı",
+      "description": "Kralın yükselen kompozisyondaki konumu askerî zaferi kozmik bir sahneye taşır."
+    },
+    {
+      "id": "me-gatha",
+      "period": "me-vahiy",
+      "category": "Felsefe",
+      "region": "İran dünyası",
+      "title": "Gathalar",
+      "author": "Zerdüşt’e atfedilir",
+      "date": "Tarihlendirmesi tartışmalı",
+      "description": "Eski Avestaca ilahiler doğru düzen, seçim ve sorumluluğu ritüel sözle birleştirir.",
+      "concepts": [
+        "doğru düzen",
+        "seçim"
+      ],
+      "priority": "Mutlaka oku"
+    },
+    {
+      "id": "me-job",
+      "period": "me-vahiy",
+      "category": "Felsefe",
+      "region": "Levant",
+      "title": "Eyüp Kitabı",
+      "author": "Anonim",
+      "date": "Oluşum tarihi tartışmalı",
+      "description": "Eyüp’ün kayıpları acının kişisel suça bağlanabileceği fikrini sınar.",
+      "concepts": [
+        "acı",
+        "adalet"
+      ],
+      "priority": "Mutlaka oku"
+    },
+    {
+      "id": "me-amos",
+      "period": "me-vahiy",
+      "category": "Felsefe",
+      "region": "Levant",
+      "title": "Amos Kitabı",
+      "author": "Amos geleneği",
+      "date": "MÖ 8. yy ve sonrası",
+      "description": "Peygamberlik söylemi ibadetle toplumsal adalet arasındaki bağı sorgular.",
+      "concepts": [
+        "adalet",
+        "peygamberlik"
+      ]
+    },
+    {
+      "id": "me-gilgamesh",
+      "period": "me-vahiy",
+      "category": "Edebiyat",
+      "region": "Mezopotamya",
+      "title": "Gılgamış Destanı",
+      "author": "Çok katmanlı anonim gelenek",
+      "date": "MÖ 2.–1. binyıl",
+      "description": "Enkidu’nun ölümü Gılgamış’ı ölümsüzlük arayışına sürükler."
+    },
+    {
+      "id": "me-cyrus",
+      "period": "me-vahiy",
+      "category": "Tarih",
+      "region": "İran · Mezopotamya",
+      "title": "Kyros’un Babil’i Alması",
+      "author": "Ahamenişler",
+      "date": "MÖ 539",
+      "description": "Babil, İran merkezli geniş bir imparatorluk içinde yeni bir idari konum kazandı."
+    },
+    {
+      "id": "me-hurrian",
+      "period": "me-vahiy",
+      "category": "Müzik",
+      "region": "Suriye · Ugarit",
+      "title": "Hurri İlahisi h.6",
+      "author": "Ugarit arşivi",
+      "date": "MÖ 14. yy civarı",
+      "description": "Çivi yazılı nota talimatlarının icraya nasıl çevrileceği tartışmalıdır."
+    },
+    {
+      "id": "me-persepolis",
+      "period": "me-vahiy",
+      "category": "Mimari",
+      "region": "İran · Fars",
+      "title": "Persepolis",
+      "author": "Ahameniş sarayı",
+      "date": "MÖ 6.–4. yy",
+      "description": "Tören terasları, saray ideolojisini taş kabartmalar ve mekânsal düzenle ifade eder.",
+      "media": [
+        "UNESCO",
+        "https://whc.unesco.org/en/list/114/",
+        null,
+        "Kurumun sayfasını incele ↗"
+      ]
+    },
+    {
+      "id": "me-lion",
+      "period": "me-vahiy",
+      "category": "Görsel sanatlar",
+      "region": "Mezopotamya",
+      "title": "Asurbanipal’in Aslan Avı Kabartmaları",
+      "author": "Yeni Asur sarayı",
+      "date": "MÖ 7. yy",
+      "description": "Av sahneleri krallık gücünü hayvan bedeninin dikkatle işlenen hareketiyle karşı karşıya getirir."
+    },
+    {
+      "id": "me-philo",
+      "period": "me-yorum",
+      "category": "Felsefe",
+      "region": "Mısır · İskenderiye",
+      "title": "Dünyanın Yaratılışı Üzerine",
+      "author": "İskenderiyeli Philon",
+      "date": "MS 1. yy",
+      "description": "Tekvin’in yaratılış anlatısı Platoncu bir kavram dağarcığıyla okunur.",
+      "concepts": [
+        "yorum",
+        "yaratılış"
+      ],
+      "priority": "Mutlaka oku"
+    },
+    {
+      "id": "me-mishnah",
+      "period": "me-yorum",
+      "category": "Felsefe",
+      "region": "Levant",
+      "title": "Mişna",
+      "author": "Yehuda ha-Nasi ile ilişkilendirilen redaksiyon",
+      "date": "MS 200 civarı",
+      "description": "Rabbânî sözlü hukuk, öğretime elverişli konu düzeni içinde derlenir.",
+      "concepts": [
+        "hukuk",
+        "yorum"
+      ]
+    },
+    {
+      "id": "me-talmud",
+      "period": "me-yorum",
+      "category": "Felsefe",
+      "region": "Mezopotamya",
+      "title": "Babil Talmudu",
+      "author": "Rabbânî akademiler",
+      "date": "Geç Antik Çağ",
+      "description": "Mişna etrafındaki tartışmalar, birbirinden ayrılan hukuki görüşleri aynı metinde taşır.",
+      "concepts": [
+        "yorum",
+        "hukuk"
+      ],
+      "priority": "Mutlaka oku",
+      "prerequisites": [
+        "me-mishnah"
+      ]
+    },
+    {
+      "id": "me-ephrem",
+      "period": "me-yorum",
+      "category": "Müzik",
+      "region": "Süryani dünyası",
+      "title": "Cennet İlahileri",
+      "author": "Süryani Efrem",
+      "date": "4. yy",
+      "description": "Şiir biçimi, sembolik anlatım ve cemaat öğretimini bir araya getirir."
+    },
+    {
+      "id": "me-acts",
+      "period": "me-yorum",
+      "category": "Edebiyat",
+      "region": "Süryani dünyası",
+      "title": "Thomas’ın İşleri",
+      "author": "Anonim",
+      "date": "3. yy civarı",
+      "description": "Elçinin yolculuğu, erken Süryanice Hristiyanlığın anlatı dünyasını tanıtır."
+    },
+    {
+      "id": "me-nicaea",
+      "period": "me-yorum",
+      "category": "Tarih",
+      "region": "Anadolu · İznik",
+      "title": "İznik Konsili",
+      "author": "Roma İmparatorluğu",
+      "date": "325",
+      "description": "İnanç formülü ve kilise otoritesi imparatorluk ölçeğinde görüşüldü."
+    },
+    {
+      "id": "me-hagia",
+      "period": "me-yorum",
+      "category": "Mimari",
+      "region": "Türkiye · İstanbul",
+      "title": "Ayasofya",
+      "author": "Anthemios ve İsidoros",
+      "date": "537",
+      "description": "Merkezî kubbe ve ışık, imparatorluk kilisesinin mekânsal deneyimini biçimlendirir."
+    },
+    {
+      "id": "me-synagogue",
+      "period": "me-yorum",
+      "category": "Görsel sanatlar",
+      "region": "Suriye · Dura-Europos",
+      "title": "Dura-Europos Sinagog Duvar Resimleri",
+      "author": "Yerel cemaat",
+      "date": "3. yy",
+      "description": "Kutsal anlatıların figürlü temsili eski bir ibadet mekânında korunmuştur."
+    },
+    {
+      "id": "me-quran",
+      "period": "me-tercume",
+      "category": "Felsefe",
+      "region": "Arabistan",
+      "title": "Kur’an",
+      "author": "İslam geleneğinin kutsal metni",
+      "date": "7. yy",
+      "description": "Vahiy, insanın eylemleri, toplumsal sorumluluk ve ahiret üzerine bir düşünce dağarcığı kurar.",
+      "concepts": [
+        "vahiy",
+        "sorumluluk"
+      ],
+      "priority": "Mutlaka oku"
+    },
+    {
+      "id": "me-risala",
+      "period": "me-tercume",
+      "category": "Felsefe",
+      "region": "Mısır · Hicaz",
+      "title": "er-Risâle",
+      "author": "Şâfiî",
+      "date": "9. yy başı",
+      "description": "Hukuki çıkarımın hangi delillere dayanabileceğini ve metinlerin nasıl ilişkilendirileceğini ele alır.",
+      "concepts": [
+        "hukuk",
+        "yöntem"
+      ],
+      "prerequisites": [
+        "me-quran"
+      ]
+    },
+    {
+      "id": "me-kindi",
+      "period": "me-tercume",
+      "category": "Felsefe",
+      "region": "Irak",
+      "title": "İlk Felsefe Üzerine",
+      "author": "Kindî",
+      "date": "9. yy",
+      "description": "İlk neden ve birlik sorunları, Arapça felsefe yazımının ilk örneklerinden biri içinde tartışılır.",
+      "concepts": [
+        "ilk neden",
+        "metafizik"
+      ],
+      "priority": "Mutlaka oku"
+    },
+    {
+      "id": "me-saadia",
+      "period": "me-tercume",
+      "category": "Felsefe",
+      "region": "Mısır · Irak",
+      "title": "İnançlar ve Görüşler Kitabı",
+      "author": "Saadia Gaon",
+      "date": "933 civarı",
+      "description": "Yahudi inancı, Arapça kelâmın tartışma araçlarıyla sistematik olarak ele alınır.",
+      "concepts": [
+        "akıl",
+        "inanç"
+      ],
+      "source": "https://plato.stanford.edu/entries/saadya/"
+    },
+    {
+      "id": "me-kalila",
+      "period": "me-tercume",
+      "category": "Edebiyat",
+      "region": "İran · Irak",
+      "title": "Kelîle ve Dimne",
+      "author": "İbnü’l-Mukaffaʿ’ın Arapça uyarlaması",
+      "date": "8. yy",
+      "description": "Hayvan hikâyeleri siyasal ihtiyatı ve kararların sonuçlarını fabllarla anlatır."
+    },
+    {
+      "id": "me-baghdad",
+      "period": "me-tercume",
+      "category": "Tarih",
+      "region": "Irak",
+      "title": "Bağdat’ın Kuruluşu",
+      "author": "Abbâsî Halifeliği",
+      "date": "762",
+      "description": "Yeni başkent yönetim, kitap dolaşımı ve himaye ağlarının merkezi oldu."
+    },
+    {
+      "id": "me-oud",
+      "period": "me-tercume",
+      "category": "Müzik",
+      "region": "Irak",
+      "title": "Kindî’nin Müzik Risaleleri",
+      "author": "Kindî",
+      "date": "9. yy",
+      "description": "Ud, ses aralıklarının sayısal ilişkilerini tartışmak için bir araç olarak kullanılır."
+    },
+    {
+      "id": "me-dome",
+      "period": "me-tercume",
+      "category": "Mimari",
+      "region": "Kudüs",
+      "title": "Kubbetü’s-Sahre",
+      "author": "Emevî dönemi",
+      "date": "691–692",
+      "description": "Plan, mozaikler ve anıtsal yazı kuşağı erken İslam kamusal mimarisine birlikte bakmayı sağlar.",
+      "media": [
+        "The Metropolitan Museum of Art",
+        "https://www.metmuseum.org/exhibitions/listings/2012/byzantium-and-islam/blog/where-in-the-world/posts/dome-of-the-rock",
+        null,
+        "Kurumun sayfasını incele ↗"
+      ]
+    },
+    {
+      "id": "me-bowl",
+      "period": "me-tercume",
+      "category": "Görsel sanatlar",
+      "region": "İran · Irak dünyası",
+      "title": "Abbâsî Lüster Seramikleri",
+      "author": "Seramik atölyeleri",
+      "date": "9.–10. yy",
+      "description": "Metalik parıltı veren sır uygulaması, kap yüzeyindeki ışıkla oynar."
+    },
+    {
+      "id": "me-farabi",
+      "period": "me-akil",
+      "category": "Felsefe",
+      "region": "Irak · Suriye",
+      "title": "Erdemli Şehir",
+      "author": "Fârâbî",
+      "date": "10. yy",
+      "description": "Siyasal düzen, yurttaşların mutluluğa ulaşmasını sağlayan bir iş birliği biçimi olarak düşünülür.",
+      "concepts": [
+        "mutluluk",
+        "siyaset"
+      ],
+      "priority": "Mutlaka oku",
+      "source": "https://plato.stanford.edu/archives/spr2024/entries/al-farabi-soc-rel/"
+    },
+    {
+      "id": "me-sina",
+      "period": "me-akil",
+      "category": "Felsefe",
+      "region": "İran · Orta Asya",
+      "title": "eş-Şifâ · Metafizik",
+      "author": "İbn Sînâ",
+      "date": "11. yy başı",
+      "description": "Varlık ve mahiyet ayrımı, mümkün var olanlarla zorunlu varlık arasındaki ilişkiyi açıklamaya yarar.",
+      "concepts": [
+        "varlık",
+        "metafizik"
+      ],
+      "priority": "Mutlaka oku",
+      "source": "https://plato.stanford.edu/entries/ibn-sina/"
+    },
+    {
+      "id": "me-ghazali",
+      "period": "me-akil",
+      "category": "Felsefe",
+      "region": "İran · Irak",
+      "title": "Filozofların Tutarsızlığı",
+      "author": "Gazzâlî",
+      "date": "1095 civarı",
+      "description": "Bazı metafizik iddiaların filozofların öne sürdüğü kesinlik derecesine ulaşmadığını savunur.",
+      "concepts": [
+        "nedensellik",
+        "kanıt"
+      ],
+      "priority": "Mutlaka oku",
+      "prerequisites": [
+        "me-sina"
+      ]
+    },
+    {
+      "id": "me-rushd",
+      "period": "me-akil",
+      "category": "Felsefe",
+      "region": "Endülüs · Mağrip",
+      "title": "Tutarsızlığın Tutarsızlığı",
+      "author": "İbn Rüşd",
+      "date": "12. yy",
+      "description": "Gazzâlî’nin itirazlarına felsefi gösterimin yöntemlerini kullanarak yanıt verir.",
+      "concepts": [
+        "nedensellik",
+        "kanıt"
+      ],
+      "priority": "Mutlaka oku",
+      "prerequisites": [
+        "me-ghazali"
+      ]
+    },
+    {
+      "id": "me-maimo",
+      "period": "me-akil",
+      "category": "Felsefe",
+      "region": "Mısır · Endülüs",
+      "title": "Dalâletü’l-Hâirîn",
+      "author": "Musa bin Meymûn",
+      "date": "12. yy sonu",
+      "description": "Felsefi eğitimle kutsal metin yorumunun yarattığı güçlükleri ele alır.",
+      "concepts": [
+        "yorum",
+        "akıl"
+      ],
+      "priority": "Mutlaka oku",
+      "source": "https://plato.stanford.edu/entries/maimonides-islamic/index.html"
+    },
+    {
+      "id": "me-shah",
+      "period": "me-akil",
+      "category": "Edebiyat",
+      "region": "İran",
+      "title": "Şehnâme",
+      "author": "Firdevsî",
+      "date": "1010 civarı",
+      "description": "Kahramanlık anlatıları hükümdarlık, sadakat ve kırılgan iktidar üzerine uzun bir geçmiş kurar."
+    },
+    {
+      "id": "me-fatimid",
+      "period": "me-akil",
+      "category": "Tarih",
+      "region": "Mısır",
+      "title": "Fâtımîlerin Kahire’yi Kurması",
+      "author": "Fâtımî Halifeliği",
+      "date": "969",
+      "description": "Yeni saray kenti, yönetim ve öğrenim kurumlarını bir araya getirdi."
+    },
+    {
+      "id": "me-musiki",
+      "period": "me-akil",
+      "category": "Müzik",
+      "region": "Irak · Suriye",
+      "title": "Kitâbü’l-Mûsîka’l-Kebîr",
+      "author": "Fârâbî",
+      "date": "10. yy",
+      "description": "Ses aralıkları, çalgılar ve icra kuram sistematiği içinde incelenir."
+    },
+    {
+      "id": "me-isfahan",
+      "period": "me-akil",
+      "category": "Mimari",
+      "region": "İran · İsfahan",
+      "title": "İsfahan Cuma Camii",
+      "author": "Çok dönemli yapı",
+      "date": "Özellikle 11.–12. yy",
+      "description": "Selçuklu evresinin kubbeleri ve avlu düzeni yapının uzun dönüşümünün parçasıdır.",
+      "media": [
+        "UNESCO",
+        "https://whc.unesco.org/en/list/1397/",
+        null,
+        "Kurumun sayfasını incele ↗"
+      ]
+    },
+    {
+      "id": "me-fatbowl",
+      "period": "me-akil",
+      "category": "Görsel sanatlar",
+      "region": "Mısır",
+      "title": "Fâtımî Lüsterli Kapları",
+      "author": "Kahire ve Fustat atölyeleri",
+      "date": "10.–12. yy",
+      "description": "Figürlü süslemeler gündelik nesnelerin resimsel olanaklarını genişletir.",
+      "media": [
+        "The Metropolitan Museum of Art",
+        "https://www.metmuseum.org/art/collection/search/452209",
+        null,
+        "Kurumun sayfasını incele ↗"
+      ]
+    },
+    {
+      "id": "me-suh",
+      "period": "me-tasavvuf",
+      "category": "Felsefe",
+      "region": "İran · Suriye",
+      "title": "Hikmetü’l-İşrâk",
+      "author": "Sühreverdî",
+      "date": "12. yy sonu · öncül",
+      "description": "Işık dereceleri metafizik ve bilmenin doğasını birlikte düşünmenin aracıdır.",
+      "concepts": [
+        "ışık",
+        "bilgi"
+      ],
+      "source": "https://plato.stanford.edu/entries/suhrawardi/"
+    },
+    {
+      "id": "me-arabi",
+      "period": "me-tasavvuf",
+      "category": "Felsefe",
+      "region": "Anadolu · Suriye",
+      "title": "Fusûsü’l-Hikem",
+      "author": "İbnü’l-Arabî",
+      "date": "1229 civarı",
+      "description": "Peygamberlik örnekleri üzerinden ilahi hikmetin farklı görünüşleri yorumlanır.",
+      "concepts": [
+        "tecelli",
+        "yorum"
+      ],
+      "priority": "Mutlaka oku",
+      "source": "https://plato.stanford.edu/entries/ibn-arabi/"
+    },
+    {
+      "id": "me-rumi",
+      "period": "me-tasavvuf",
+      "category": "Felsefe",
+      "region": "Anadolu · Konya",
+      "title": "Mesnevî",
+      "author": "Mevlânâ Celâleddîn Rûmî",
+      "date": "13. yy",
+      "description": "Hikâyeler ve yorumlar, insanın kendi algı alışkanlıklarını sorgulamasını sağlar.",
+      "concepts": [
+        "tecrübe",
+        "benlik"
+      ],
+      "priority": "Mutlaka oku"
+    },
+    {
+      "id": "me-khaldun",
+      "period": "me-tasavvuf",
+      "category": "Felsefe",
+      "region": "Mağrip · Mısır",
+      "title": "Mukaddime",
+      "author": "İbn Haldûn",
+      "date": "1377 ilk taslak",
+      "description": "Dayanışma, geçim biçimleri ve iktidar arasındaki ilişkiler tarihsel haberleri sınamak için kullanılır.",
+      "concepts": [
+        "asabiyet",
+        "tarih"
+      ],
+      "priority": "Mutlaka oku"
+    },
+    {
+      "id": "me-saadi",
+      "period": "me-tasavvuf",
+      "category": "Edebiyat",
+      "region": "İran",
+      "title": "Gülistan",
+      "author": "Sa‘dî",
+      "date": "1258",
+      "description": "Nesir ve şiiri bir araya getiren anlatılar, yönetim ve gündelik davranış üzerine örnekler sunar."
+    },
+    {
+      "id": "me-bag1258",
+      "period": "me-tasavvuf",
+      "category": "Tarih",
+      "region": "Irak",
+      "title": "Bağdat’ın Moğollar Tarafından Alınması",
+      "author": "İlhanlılar",
+      "date": "1258",
+      "description": "Abbâsî Bağdat’ının siyasi düzeni sona erdi ve bilimsel himaye ağları yeni merkezlere yayıldı."
+    },
+    {
+      "id": "me-urmevi",
+      "period": "me-tasavvuf",
+      "category": "Müzik",
+      "region": "Irak · İran",
+      "title": "Kitâbü’l-Edvâr",
+      "author": "Safiyyüddin Urmevî",
+      "date": "13. yy",
+      "description": "Ses dizileri ve ritim çevrimleri daha sonraki müzik kuramcılarının tartışacağı bir çerçeveye yerleştirilir."
+    },
+    {
+      "id": "me-divrigi",
+      "period": "me-tasavvuf",
+      "category": "Mimari",
+      "region": "Türkiye · Sivas",
+      "title": "Divriği Ulu Camii ve Darüşşifası",
+      "author": "Mengücekli himayesi",
+      "date": "1228–1229",
+      "description": "Yoğun taş işçiliği, ibadet ve sağlık yapılarının girişlerini farklılaştırır."
+    },
+    {
+      "id": "me-demotte",
+      "period": "me-tasavvuf",
+      "category": "Görsel sanatlar",
+      "region": "İran",
+      "title": "Büyük Moğol Şehnâmesi",
+      "author": "İlhanlı atölyesi",
+      "date": "14. yy",
+      "description": "Firdevsî’nin destanı saray atölyesinin resim diliyle yeniden yorumlanır.",
+      "media": [
+        "Society for Near Eastern Studies in Japan",
+        "https://www.jstage.jst.go.jp/article/orient/52/0/52_5/_article",
+        null,
+        "Kurumun sayfasını incele ↗"
+      ]
+    },
+    {
+      "id": "me-kinal",
+      "period": "me-imparatorluk",
+      "category": "Felsefe",
+      "region": "Anadolu · Osmanlı",
+      "title": "Ahlâk-ı Alâî",
+      "author": "Kınalızâde Ali Çelebi",
+      "date": "1560’lar",
+      "description": "Bireysel erdem, ev idaresi ve şehir yönetimi birbirini tamamlayan ölçekler olarak ele alınır.",
+      "concepts": [
+        "erdem",
+        "siyaset"
+      ]
+    },
+    {
+      "id": "me-sadra",
+      "period": "me-imparatorluk",
+      "category": "Felsefe",
+      "region": "İran",
+      "title": "el-Esfârü’l-Erbaa",
+      "author": "Molla Sadrâ",
+      "date": "17. yy",
+      "description": "Varlığın önceliği ve tözsel hareket, felsefi ispat ile manevi yolculuk dili içinde işlenir.",
+      "concepts": [
+        "varlık",
+        "hareket"
+      ],
+      "priority": "Mutlaka oku",
+      "source": "https://plato.stanford.edu/entries/mulla-sadra/",
+      "prerequisites": [
+        "me-sina",
+        "me-suh"
+      ]
+    },
+    {
+      "id": "me-katip",
+      "period": "me-imparatorluk",
+      "category": "Felsefe",
+      "region": "Anadolu · Osmanlı",
+      "title": "Mîzânü’l-Hakk",
+      "author": "Kâtib Çelebi",
+      "date": "1656",
+      "description": "Kamusal ve dinî ihtilafları tarih, alışkanlık ve tartışma adabı üzerinden inceler.",
+      "concepts": [
+        "hoşgörü",
+        "usul"
+      ],
+      "priority": "Mutlaka oku"
+    },
+    {
+      "id": "me-evliya",
+      "period": "me-imparatorluk",
+      "category": "Edebiyat",
+      "region": "Osmanlı dünyası",
+      "title": "Seyahatnâme",
+      "author": "Evliya Çelebi",
+      "date": "17. yy",
+      "description": "Şehirler, diller ve adetler bir yolcunun gözlemleriyle ve anlatı oyunlarıyla kaydedilir."
+    },
+    {
+      "id": "me-safavid",
+      "period": "me-imparatorluk",
+      "category": "Tarih",
+      "region": "İran",
+      "title": "Safevî Devleti’nin Kuruluşu",
+      "author": "Şah İsmail",
+      "date": "1501",
+      "description": "Yeni hanedan İran’da siyaseti ve dinî kurumları dönüştürdü."
+    },
+    {
+      "id": "me-cantemir",
+      "period": "me-imparatorluk",
+      "category": "Müzik",
+      "region": "Osmanlı · İstanbul",
+      "title": "Kantemiroğlu Edvârı",
+      "author": "Dimitrie Cantemir",
+      "date": "1700 civarı",
+      "description": "Makam bilgisi ile notaya kaydedilmiş saz eserleri aynı kaynakta yer alır."
+    },
+    {
+      "id": "me-selimiye",
+      "period": "me-imparatorluk",
+      "category": "Mimari",
+      "region": "Türkiye · Edirne",
+      "title": "Selimiye Camii",
+      "author": "Mimar Sinan",
+      "date": "1569–1575",
+      "description": "Sekiz destekli kubbe düzeni mekânı merkezî bir bütün olarak kurar."
+    },
+    {
+      "id": "me-tahmasp",
+      "period": "me-imparatorluk",
+      "category": "Görsel sanatlar",
+      "region": "İran",
+      "title": "Şah Tahmasb Şehnâmesi",
+      "author": "Safevî saray atölyesi",
+      "date": "16. yy",
+      "description": "Resimler birden fazla ressamın üslubunu tek bir hükümdarlık kitabında bir araya getirir.",
+      "media": [
+        "The Metropolitan Museum of Art",
+        "https://www.metmuseum.org/es/learn/educators/curriculum-resources/art-of-the-islamic-world/unit-five/chapter-three/the-shahnama-of-shah-tahmasp",
+        null,
+        "Kurumun sayfasını incele ↗"
+      ]
+    },
+    {
+      "id": "me-tahtawi",
+      "period": "me-reform",
+      "category": "Felsefe",
+      "region": "Mısır",
+      "title": "Paris Gözlemleri",
+      "author": "Rifâa et-Tahtâvî",
+      "date": "1834",
+      "description": "Fransa gözlemleri eğitim, kent hayatı ve kurumlar üzerine Arapça bir karşılaştırma dili kurar.",
+      "concepts": [
+        "çeviri",
+        "eğitim"
+      ],
+      "priority": "Mutlaka oku"
+    },
+    {
+      "id": "me-afghani",
+      "period": "me-reform",
+      "category": "Felsefe",
+      "region": "İran · Osmanlı · Mısır",
+      "title": "Tabiatçılığa Reddiye",
+      "author": "Cemâleddîn Afgânî",
+      "date": "1881",
+      "description": "Yazar, inanç ile toplumsal dayanışmanın ilişkisini dönemin tabiatçılık tartışmaları içinde savunur.",
+      "concepts": [
+        "din",
+        "dayanışma"
+      ]
+    },
+    {
+      "id": "me-abduh",
+      "period": "me-reform",
+      "category": "Felsefe",
+      "region": "Mısır",
+      "title": "Tevhid Risalesi",
+      "author": "Muhammed Abduh",
+      "date": "1897",
+      "description": "İnanç konuları, aklın kullanımı ve dinî öğretimin yenilenmesi üzerinden sistemleştirilir.",
+      "concepts": [
+        "akıl",
+        "ıslahat"
+      ],
+      "priority": "Mutlaka oku"
+    },
+    {
+      "id": "me-amin",
+      "period": "me-reform",
+      "category": "Felsefe",
+      "region": "Mısır",
+      "title": "Kadının Özgürleşmesi",
+      "author": "Kāsım Emîn",
+      "date": "1899",
+      "description": "Kadın eğitimi ve aile içi hukuk reformunu kamusal tartışmaya taşır.",
+      "concepts": [
+        "eğitim",
+        "toplumsal cinsiyet"
+      ],
+      "priority": "Mutlaka oku"
+    },
+    {
+      "id": "me-kemal",
+      "period": "me-reform",
+      "category": "Edebiyat",
+      "region": "Osmanlı",
+      "title": "İntibah",
+      "author": "Namık Kemal",
+      "date": "1876",
+      "description": "Bir aile ve aşk hikâyesi üzerinden erdem, çevre ve bireysel seçimin sonuçları tartışılır."
+    },
+    {
+      "id": "me-tanz",
+      "period": "me-reform",
+      "category": "Tarih",
+      "region": "Osmanlı",
+      "title": "Tanzimat Fermanı",
+      "author": "Osmanlı yönetimi",
+      "date": "1839",
+      "description": "Can ve mal güvenliği ile vergi ve askerlik, yeniden düzenlenecek alanlar olarak ilan edildi."
+    },
+    {
+      "id": "me-iran1906",
+      "period": "me-reform",
+      "category": "Tarih",
+      "region": "İran",
+      "title": "İran Meşrutiyet Devrimi",
+      "author": "Meşrutiyet hareketi",
+      "date": "1905–1911",
+      "description": "Meclis ve anayasa, iktidarın sınırları üzerine çatışmanın merkezine yerleşti.",
+      "source": "https://www.iranicaonline.org/articles/constitutional-revolution-vi/"
+    },
+    {
+      "id": "me-dede",
+      "period": "me-reform",
+      "category": "Müzik",
+      "region": "Osmanlı · İstanbul",
+      "title": "Hicaz Mevlevî Âyini",
+      "author": "Hammâmîzâde İsmâil Dede Efendi",
+      "date": "19. yy",
+      "description": "Makam ve usul düzeni, Mevlevî töreninin sözlü ve sazlı bölümlerine biçim verir."
+    },
+    {
+      "id": "me-dolma",
+      "period": "me-reform",
+      "category": "Mimari",
+      "region": "Türkiye · İstanbul",
+      "title": "Dolmabahçe Sarayı",
+      "author": "Balyan ailesi ve saray atölyeleri",
+      "date": "1856",
+      "description": "Saray planı ile Avrupa kaynaklı bezeme repertuvarı birlikte kullanılır."
+    },
+    {
+      "id": "me-tortoise",
+      "period": "me-reform",
+      "category": "Görsel sanatlar",
+      "region": "Osmanlı · İstanbul",
+      "title": "Kaplumbağa Terbiyecisi",
+      "author": "Osman Hamdi Bey",
+      "date": "1906",
+      "description": "Figür, tarihî bir iç mekânın mimarisi ve gündelik nesneleriyle birlikte kurgulanır."
+    },
+    {
+      "id": "me-teha",
+      "period": "me-ulus",
+      "category": "Felsefe",
+      "region": "Mısır",
+      "title": "Mısır’da Kültürün Geleceği",
+      "author": "Tâhâ Hüseyin",
+      "date": "1938",
+      "description": "Eğitimin yaygınlaşmasını yurttaşlık ve kültür politikasıyla ilişkilendirir.",
+      "concepts": [
+        "eğitim",
+        "yurttaşlık"
+      ],
+      "priority": "Mutlaka oku"
+    },
+    {
+      "id": "me-ali",
+      "period": "me-ulus",
+      "category": "Felsefe",
+      "region": "İran",
+      "title": "Batı Zehirlenmesi",
+      "author": "Celâl Âl-i Ahmed",
+      "date": "1962",
+      "description": "Teknolojik bağımlılık ve kültürel özerklik, modernleşme eleştirisinin merkezine alınır.",
+      "concepts": [
+        "modernleşme",
+        "bağımlılık"
+      ]
+    },
+    {
+      "id": "me-antun",
+      "period": "me-ulus",
+      "category": "Felsefe",
+      "region": "Levant · Mısır",
+      "title": "İbn Rüşd ve Felsefesi",
+      "author": "Ferâh Antûn",
+      "date": "1903 · öncül",
+      "description": "İbn Rüşd üzerinden düşünce özgürlüğü ve dinî otorite üzerine modern bir tartışma açar.",
+      "concepts": [
+        "düşünce özgürlüğü",
+        "otorite"
+      ],
+      "prerequisites": [
+        "me-rushd"
+      ]
+    },
+    {
+      "id": "me-mahfouz",
+      "period": "me-ulus",
+      "category": "Edebiyat",
+      "region": "Mısır",
+      "title": "Kahire Üçlemesi",
+      "author": "Necib Mahfuz",
+      "date": "1956–1957",
+      "description": "Bir ailenin kuşaklarıyla birlikte Kahire’nin siyasal ve gündelik hayatı değişir."
+    },
+    {
+      "id": "me-republic",
+      "period": "me-ulus",
+      "category": "Tarih",
+      "region": "Türkiye",
+      "title": "Türkiye Cumhuriyeti’nin Kuruluşu",
+      "author": "Türkiye Büyük Millet Meclisi",
+      "date": "1923",
+      "description": "Yeni devlet kurumsal yapısını ve yurttaşlık rejimini yeniden düzenledi."
+    },
+    {
+      "id": "me-nakba",
+      "period": "me-ulus",
+      "category": "Tarih",
+      "region": "Filistin · İsrail",
+      "title": "1948 Savaşı ve Nakba",
+      "author": "Bölgesel savaş ve zorunlu göç",
+      "date": "1948",
+      "description": "İsrail Devleti kuruldu. Yüz binlerce Filistinli yurdundan edildi veya kaçmak zorunda kaldı."
+    },
+    {
+      "id": "me-umm",
+      "period": "me-ulus",
+      "category": "Müzik",
+      "region": "Mısır",
+      "title": "Enta Omri",
+      "author": "Ümmü Gülsüm · Muhammed Abdülvehhab",
+      "date": "1964",
+      "description": "Uzun biçimli şarkı, besteci ile icracının ilk büyük ortak çalışmasıdır."
+    },
+    {
+      "id": "me-ankara",
+      "period": "me-ulus",
+      "category": "Mimari",
+      "region": "Türkiye · Ankara",
+      "title": "Anıtkabir",
+      "author": "Emin Onat ve Orhan Arda",
+      "date": "1944–1953",
+      "description": "Tören güzergâhı ve anıt mimarisi kamusal hafızayı bir ziyaret düzenine dönüştürür."
+    },
+    {
+      "id": "me-jawad",
+      "period": "me-ulus",
+      "category": "Görsel sanatlar",
+      "region": "Irak · Bağdat",
+      "title": "Özgürlük Anıtı",
+      "author": "Cevad Selim",
+      "date": "1961",
+      "description": "Kabartma dizisi yakın siyasi geçmişi Mezopotamya’dan esinlenen bir biçim diliyle anlatır."
+    },
+    {
+      "id": "me-said",
+      "period": "me-elestiri",
+      "category": "Felsefe",
+      "region": "Filistin · Sürgün",
+      "title": "Şarkiyatçılık",
+      "author": "Edward Said",
+      "date": "1978",
+      "description": "Edebî, akademik ve siyasal temsil biçimlerinin iktidarla nasıl ilişkili olduğunu inceler.",
+      "concepts": [
+        "temsil",
+        "iktidar"
+      ],
+      "priority": "Mutlaka oku"
+    },
+    {
+      "id": "me-saadawi",
+      "period": "me-elestiri",
+      "category": "Felsefe",
+      "region": "Mısır",
+      "title": "Kadın ve Cinsellik",
+      "author": "Nevâl es-Sa‘dâvî",
+      "date": "1972",
+      "description": "Beden ve cinsellik üzerindeki denetimi aile, eğitim ve kurumlarla ilişkilendirir.",
+      "concepts": [
+        "beden",
+        "toplumsal cinsiyet"
+      ],
+      "priority": "Mutlaka oku"
+    },
+    {
+      "id": "me-arkoun",
+      "period": "me-elestiri",
+      "category": "Felsefe",
+      "region": "Cezayir · Fransa",
+      "title": "Pour une critique de la raison islamique",
+      "author": "Muhammed Arkoun",
+      "date": "1984",
+      "description": "İslami düşünce tarihinin kaynaklarını modern tarih ve dilbilim sorularına açar.",
+      "concepts": [
+        "yorum",
+        "eleştiri"
+      ]
+    },
+    {
+      "id": "me-soroush",
+      "period": "me-elestiri",
+      "category": "Felsefe",
+      "region": "İran",
+      "title": "Dinî Bilginin Daralması ve Genişlemesi",
+      "author": "Abdülkerim Süruş",
+      "date": "1980’lerin sonu–1990’ların başı",
+      "description": "Dinî bilginin tarihsel koşullara ve başka bilgi alanlarındaki değişimlere açık olduğunu savunur.",
+      "concepts": [
+        "yorum",
+        "bilgi"
+      ]
+    },
+    {
+      "id": "me-darwish",
+      "period": "me-elestiri",
+      "category": "Edebiyat",
+      "region": "Filistin · Sürgün",
+      "title": "Unutmak İçin Bellek",
+      "author": "Mahmud Derviş",
+      "date": "1987",
+      "description": "Beyrut kuşatmasının gündelik ayrıntıları bellek ve sürgün üzerine bir anlatıda birleşir."
+    },
+    {
+      "id": "me-iran79",
+      "period": "me-elestiri",
+      "category": "Tarih",
+      "region": "İran",
+      "title": "İran Devrimi",
+      "author": "Çok aktörlü devrim",
+      "date": "1979",
+      "description": "Monarşinin sona ermesiyle devlet ve dinî otorite arasındaki ilişki yeniden kuruldu."
+    },
+    {
+      "id": "me-marcel",
+      "period": "me-elestiri",
+      "category": "Müzik",
+      "region": "Lübnan",
+      "title": "Rita ve Tüfek",
+      "author": "Marcel Halife · Mahmud Derviş",
+      "date": "20. yy son çeyreği",
+      "description": "Şiirin bestelenmesi, savaşın iki kişi arasındaki ilişkiye girişini duyulur kılar."
+    },
+    {
+      "id": "me-doha",
+      "period": "me-elestiri",
+      "category": "Mimari",
+      "region": "Katar · Doha",
+      "title": "İslam Sanatları Müzesi",
+      "author": "I. M. Pei",
+      "date": "2008",
+      "description": "Müze, eser dolaşımını ve tarihsel biçimlere yapılan mimari göndermeleri aynı yapıda toplar.",
+      "media": [
+        "Museum of Islamic Art",
+        "https://mia.org.qa/en/about-us/",
+        null,
+        "Kurumun sayfasını incele ↗"
+      ]
+    },
+    {
+      "id": "me-neshat",
+      "period": "me-elestiri",
+      "category": "Görsel sanatlar",
+      "region": "İran · Sürgün",
+      "title": "Women of Allah",
+      "author": "Shirin Neshat",
+      "date": "1993–1997",
+      "description": "Fotoğraf, Farsça yazı ve beden aracılığıyla devrim, bakış ve temsil arasındaki gerilimi kurar.",
+      "media": [
+        "MoMA",
+        "https://www.moma.org/artists/8349-shirin-neshat",
+        null,
+        "Kurumun sayfasını incele ↗"
+      ]
+    }
+  ],
+  "routes": [
+    {
+      "id": "me-adalet",
+      "label": "Adalet ve İktidar",
+      "question": "Adalet, yasa ve hükümdarın erdemi nasıl ilişkilendirilir?",
+      "records": [
+        "me-ur",
+        "me-hammurabi",
+        "me-amos",
+        "me-farabi",
+        "me-khaldun",
+        "me-kinal"
+      ]
+    },
+    {
+      "id": "me-yorum",
+      "label": "Vahiy ve Yorum",
+      "question": "Kutsal metinlerin anlamı hangi yorum yöntemleriyle araştırılır?",
+      "records": [
+        "me-philo",
+        "me-mishnah",
+        "me-talmud",
+        "me-quran",
+        "me-risala",
+        "me-saadia",
+        "me-maimo",
+        "me-soroush"
+      ]
+    },
+    {
+      "id": "me-kanit",
+      "label": "Akıl ve Kanıt",
+      "question": "Bir metafizik iddia hangi koşullarda kanıt sayılır?",
+      "records": [
+        "me-kindi",
+        "me-sina",
+        "me-ghazali",
+        "me-rushd",
+        "me-suh",
+        "me-sadra"
+      ]
+    },
+    {
+      "id": "me-mistik",
+      "label": "Manevi Tecrübe",
+      "question": "İnsanın deneyimi bilgiye nasıl dönüşür?",
+      "records": [
+        "me-gatha",
+        "me-arabi",
+        "me-rumi",
+        "me-sadra"
+      ]
+    },
+    {
+      "id": "me-devlet",
+      "label": "Şehir ve Devlet",
+      "question": "İyi yönetim ile toplumsal dayanışmanın ilişkisi nedir?",
+      "records": [
+        "me-farabi",
+        "me-khaldun",
+        "me-kinal",
+        "me-katip",
+        "me-tahtawi"
+      ]
+    },
+    {
+      "id": "me-reform",
+      "label": "Eğitim ve Islahat",
+      "question": "Eğitim reformu bireyi ve kamusal hayatı nasıl değiştirir?",
+      "records": [
+        "me-tahtawi",
+        "me-afghani",
+        "me-abduh",
+        "me-amin",
+        "me-teha",
+        "me-ali"
+      ]
+    },
+    {
+      "id": "me-beden",
+      "label": "Beden ve Toplumsal Eşitlik",
+      "question": "Eğitim, aile ve beden üzerindeki yetki nasıl sorgulanır?",
+      "records": [
+        "me-amin",
+        "me-saadawi"
+      ]
+    },
+    {
+      "id": "me-bakis",
+      "label": "Modernleşme ve Temsil",
+      "question": "Bölgeyi tanımlama yetkisi kimdedir?",
+      "records": [
+        "me-antun",
+        "me-ali",
+        "me-said",
+        "me-arkoun",
+        "me-soroush"
+      ]
+    }
+  ],
+  "links": [
+    {
+      "fromId": "me-ur",
+      "toId": "me-hammurabi",
+      "type": "gelenek_devami",
+      "label": "Mezopotamya yasa derlemelerinde kralın adalet iddiası",
+      "source": ""
+    },
+    {
+      "fromId": "me-hammurabi",
+      "toId": "me-amos",
+      "type": "karsilastirma",
+      "label": "Tematik karşılaştırma: Adalet hangi otorite adına talep edilir?",
+      "source": ""
+    },
+    {
+      "fromId": "me-ptah",
+      "toId": "me-kinal",
+      "type": "karsilastirma",
+      "label": "Tematik karşılaştırma: Kamusal makamın gerektirdiği erdemler",
+      "source": ""
+    },
+    {
+      "fromId": "me-amos",
+      "toId": "me-job",
+      "type": "karsilastirma",
+      "label": "Toplumsal ve bireysel deneyimde adaletin sorgulanması",
+      "source": ""
+    },
+    {
+      "fromId": "me-mishnah",
+      "toId": "me-talmud",
+      "type": "yorum",
+      "label": "Mişna’nın hükümleri Babil Talmudu’nda tartışılır",
+      "source": ""
+    },
+    {
+      "fromId": "me-talmud",
+      "toId": "me-saadia",
+      "type": "gelenek_devami",
+      "label": "Rabbânî öğrenimden Yahudi kelâmına",
+      "source": "https://plato.stanford.edu/entries/saadya/"
+    },
+    {
+      "fromId": "me-quran",
+      "toId": "me-risala",
+      "type": "yorum",
+      "label": "Vahiy metninden hukuki çıkarımın yöntemine",
+      "source": ""
+    },
+    {
+      "fromId": "me-philo",
+      "toId": "me-maimo",
+      "type": "karsilastirma",
+      "label": "Tematik karşılaştırma: Felsefi dil ile Tevrat yorumunun karşılaşması",
+      "source": ""
+    },
+    {
+      "fromId": "me-saadia",
+      "toId": "me-maimo",
+      "type": "gelenek_devami",
+      "label": "Arapça Yahudi düşüncesinde akıl ve vahiy",
+      "source": "https://plato.stanford.edu/entries/maimonides-islamic/index.html"
+    },
+    {
+      "fromId": "me-kindi",
+      "toId": "me-farabi",
+      "type": "gelenek_devami",
+      "label": "Arapça felsefe yazımının metafizik ve siyaset soruları",
+      "source": "https://plato.stanford.edu/archives/spr2024/entries/al-farabi-soc-rel/"
+    },
+    {
+      "fromId": "me-farabi",
+      "toId": "me-sina",
+      "type": "gelenek_devami",
+      "label": "Arapça felsefede mantık ve metafizik sistemleri",
+      "source": "https://plato.stanford.edu/entries/ibn-sina/"
+    },
+    {
+      "fromId": "me-sina",
+      "toId": "me-ghazali",
+      "type": "elestiri_cevap",
+      "label": "Gazzâlî, Meşşâî metafiziğin kesinlik iddialarını sınar",
+      "source": ""
+    },
+    {
+      "fromId": "me-ghazali",
+      "toId": "me-rushd",
+      "type": "elestiri_cevap",
+      "label": "İbn Rüşd, Tutarsızlık’taki itirazlara yanıt verir",
+      "source": ""
+    },
+    {
+      "fromId": "me-sina",
+      "toId": "me-maimo",
+      "type": "dogrudan_etki",
+      "label": "İbn Sînâ’nın metafiziğinin Musa bin Meymûn’daki izleri",
+      "source": "https://plato.stanford.edu/entries/maimonides-islamic/index.html"
+    },
+    {
+      "fromId": "me-sina",
+      "toId": "me-suh",
+      "type": "elestiri_cevap",
+      "label": "İşrâkî felsefenin Meşşâî kavramları yeniden ele alışı",
+      "source": "https://plato.stanford.edu/entries/suhrawardi/"
+    },
+    {
+      "fromId": "me-suh",
+      "toId": "me-sadra",
+      "type": "dogrudan_etki",
+      "label": "İşrâkî metafiziğin İsfahan geleneğindeki etkisi",
+      "source": "https://plato.stanford.edu/entries/mulla-sadra/"
+    },
+    {
+      "fromId": "me-arabi",
+      "toId": "me-sadra",
+      "type": "dogrudan_etki",
+      "label": "İbnü’l-Arabî’nin metafizik mirası ile Sadrâ’nın sentezi",
+      "source": "https://plato.stanford.edu/entries/mulla-sadra/"
+    },
+    {
+      "fromId": "me-arabi",
+      "toId": "me-rumi",
+      "type": "karsilastirma",
+      "label": "Tematik karşılaştırma: Manevi bilginin anlatım biçimleri",
+      "source": ""
+    },
+    {
+      "fromId": "me-farabi",
+      "toId": "me-khaldun",
+      "type": "karsilastirma",
+      "label": "Tematik karşılaştırma: Şehir ve toplumsal iş birliği",
+      "source": ""
+    },
+    {
+      "fromId": "me-khaldun",
+      "toId": "me-katip",
+      "type": "karsilastirma",
+      "label": "Tematik karşılaştırma: Tarihsel bağlamın açıklayıcı rolü",
+      "source": ""
+    },
+    {
+      "fromId": "me-afghani",
+      "toId": "me-abduh",
+      "type": "dogrudan_etki",
+      "label": "Islahat düşüncesi ve entelektüel ortaklık",
+      "source": ""
+    },
+    {
+      "fromId": "me-rushd",
+      "toId": "me-antun",
+      "type": "yorum",
+      "label": "Antûn, İbn Rüşd’ü modern din ve siyaset tartışmalarına taşır",
+      "source": ""
+    },
+    {
+      "fromId": "me-tahtawi",
+      "toId": "me-teha",
+      "type": "karsilastirma",
+      "label": "Mısır’da modern eğitim ve kültür kurumları",
+      "source": ""
+    },
+    {
+      "fromId": "me-amin",
+      "toId": "me-saadawi",
+      "type": "karsilastirma",
+      "label": "Tematik karşılaştırma: Aile, eğitim ve toplumsal cinsiyet",
+      "source": ""
+    },
+    {
+      "fromId": "me-ali",
+      "toId": "me-said",
+      "type": "karsilastirma",
+      "label": "Tematik karşılaştırma: Modernlik, bağımlılık ve temsil",
+      "source": ""
+    },
+    {
+      "fromId": "me-arkoun",
+      "toId": "me-soroush",
+      "type": "karsilastirma",
+      "label": "Tematik karşılaştırma: Dinî bilginin tarihsel koşulları",
+      "source": ""
+    }
+  ],
+  "world": [
+    {
+      "label": "MÖ 6.–4. yüzyıllar",
+      "bati": "Yunan dünyasında polis, yasa ve erdem tartışmaları gelişir.",
+      "dogu": "Ahamenişler farklı kentleri, dilleri ve idari gelenekleri bir imparatorluk yönetiminde bir araya getirir.",
+      "olay": "Siyasal düzen farklı ölçekteki kurumlar üzerinden düşünülür."
+    },
+    {
+      "label": "12.–13. yüzyıllar",
+      "bati": "Latince çeviriler ve üniversiteler Avrupa’da felsefe öğretiminin kapsamını değiştirir.",
+      "dogu": "Arapça ve Yahudi-Arapça yazan düşünürler mantık, metafizik ve kutsal metin yorumunu tartışır.",
+      "olay": "Çeviri, farklı öğretim dilleri arasında düşünce dolaşımına aracılık eder."
+    },
+    {
+      "label": "19. yüzyıl",
+      "bati": "Avrupa’da sanayileşme ve temsil sistemleri etrafında kurumlar değişir.",
+      "dogu": "Kahire, Beyrut, İstanbul ve Tahran’da eğitim, basın ve hukuk reformları tartışılır.",
+      "olay": "Siyasal ve toplumsal yenilenme, yeni okur çevreleriyle birlikte ilerler."
+    }
+  ],
+  "comparisons": [
+    {
+      "soru": "İyi bir şehrin amacı nedir?",
+      "bati": "Platon · Devlet",
+      "batiCevap": "Adalet, şehirdeki görevler ile insan ruhundaki düzen arasında kurulan ilişkiden hareketle düşünülür.",
+      "dogu": "Fârâbî · Erdemli Şehir",
+      "doguCevap": "Şehir, insanların gerçek mutluluğa erişmek için iş birliği yaptığı bir birlikteliktir.",
+      "not": "Erdem ve yönetim soruları iki eserde farklı felsefi ve dinî bağlamlarda işlenir."
+    },
+    {
+      "soru": "Siyasal düzeni hangi bağlar ayakta tutar?",
+      "bati": "Thomas Hobbes · Leviathan",
+      "batiCevap": "Güvenlik arayışı bireyleri egemen bir otoriteyi yetkilendirmeye yöneltir.",
+      "dogu": "İbn Haldûn · Mukaddime",
+      "doguCevap": "Grup dayanışması, hanedanların kuruluşunu ve iktidarın dönüşümünü açıklamak için kullanılır.",
+      "not": "Bu eşleştirme, siyasal düzenin oluşumuna iki ayrı açıklama getirir."
+    }
+  ]
+}
