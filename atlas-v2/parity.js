@@ -46,6 +46,43 @@
     sonra: map.records.filter(next => next.prerequisites?.includes(record.id)).map(title),
     edition: editions[record.id]
   }]));
+  const comparisons = [
+    {
+      soru: 'Erdem nasıl kazanılır?',
+      bati: 'Aristoteles · Nikomakhos’a Etik',
+      batiCevap: 'Karakter erdemleri tekrarlanan eylemlerle gelişir. Pratik bilgelik, somut durumda nasıl davranacağımıza karar vermemizi sağlar.',
+      dogu: 'Konfüçyüs · Konuşmalar',
+      doguCevap: 'Ritüel, aile ve topluluk içindeki davranışlara biçim verir. Ritüelin ahlaki değeri, içtenlik ve saygıyla icra edilmesine bağlıdır.',
+      not: 'Her iki yaklaşımda da erdem pratikle gelişir. Ritüelin karakter eğitimindeki merkezi yeri Konfüçyüsçü yaklaşımın ayırt edici özelliğidir.',
+      sources: [['Çin etiği', 'https://plato.stanford.edu/entries/ethics-chinese/'], ['Aristoteles’in etiği', 'https://plato.stanford.edu/entries/aristotle-ethics/']]
+    },
+    {
+      soru: 'Yönetici ne zaman müdahale etmeli?',
+      bati: 'Machiavelli · Prens',
+      batiCevap: 'Yönetici, iktidarı korumak için değişen koşullara uyum sağlamalı ve gerektiğinde alışılmış ahlaki beklentilerden sapabilmelidir.',
+      dogu: 'Laozi’ye atfedilir · Tao Te Ching',
+      doguCevap: 'Wu wei yaklaşımı zorlayıcı müdahaleyi sınırlar. Ağır vergiler ve sert cezalar, yöneticinin zenginlik ve iktidar arzusunun sonuçları olarak eleştirilir.',
+      not: 'Bu eşleştirme zor kullanmanın ve geri durmanın yönetimdeki yerini karşılaştırır.',
+      sources: [['Machiavelli', 'https://plato.stanford.edu/entries/machiavelli/'], ['Laozi', 'https://plato.stanford.edu/entries/laozi/']]
+    },
+    {
+      soru: 'İyi davranış için eğilimler nasıl eğitilir?',
+      bati: 'Aristoteles · Nikomakhos’a Etik',
+      batiCevap: 'Alışkanlıklar arzuları ve duyguları şekillendirir. Erdemli insan, doğru eylemi giderek daha isabetli ve tutarlı biçimde seçer.',
+      dogu: 'Xunzi · Xunzi',
+      doguCevap: 'İnsanların kendiliğinden eğilimleri toplumsal çatışmaya yol açabilir. Öğrenme, örnek alma ve ritüel bu eğilimleri dönüştürür.',
+      not: 'İki metin ahlaki eğitimi ortak bir soru olarak ele alır. Xunzi, ritüelin toplumsal düzen kurmadaki rolünü özellikle vurgular.',
+      sources: [['Aristoteles’in etiği', 'https://plato.stanford.edu/entries/aristotle-ethics/'], ['Xunzi', 'https://plato.stanford.edu/entries/xunzi/']]
+    }
+  ];
+  const world = [
+    {label:'MÖ 5.–4. yüzyıllar', bati:'Atina’da Sokrates, Platon ve Aristoteles erdem, iyi yaşam ve polis üzerine tartışır.', dogu:'Konfüçyüs’ün mirası ve Savaşan Devletler çağındaki düşünce okulları Çin’de ahlak ve yönetimi tartışır.', olay:'İki bölgede ahlaki eğitimin siyasi düzenle ilişkisini yan yana izle.', sources:[['Çin etiği', 'https://plato.stanford.edu/entries/ethics-chinese/'], ['Aristoteles’in etiği', 'https://plato.stanford.edu/entries/aristotle-ethics/']]},
+    {label:'11.–13. yüzyıllar', bati:'Avrupa’da skolastik düşünce, Hristiyan teolojisiyle klasik felsefenin ilişkisini yeniden kurar.', dogu:'Song Çin’inde Neo-Konfüçyüsçü düşünce gelişir. Japonya’da Heian saray kültürünü Kamakura yönetimi izler.', olay:'Felsefe ve din, farklı kurumlar ve metin gelenekleri içinde yeniden yorumlanır.', sources:[['Çin kronolojisi', 'https://82nd-and-fifth.metmuseum.org/toah/ht/07/eac.html'], ['Japonya kronolojisi', 'https://artistproject.metmuseum.org/toah/ht/07/eaj.html']]},
+    {label:'15.–16. yüzyıllar', bati:'Rönesans hümanizmi ve Machiavelli’nin siyaset düşüncesi, insan ve iktidar üzerine tartışmaları dönüştürür.', dogu:'Ming Çin’inde Wang Yangming ahlaki bilgi ile eylemin birliğini savunur.', olay:'Yönetim pratikleri ve ahlaki öz yetiştirme, iki ayrı düşünce gündemi olarak öne çıkar.', sources:[['Machiavelli', 'https://plato.stanford.edu/entries/machiavelli/'], ['Ming kronolojisi', 'https://artistproject.metmuseum.org/toah/ht/08/eac.html']]},
+    {label:'17.–18. yüzyıllar', bati:'Hobbes, Locke ve Rousseau siyasi otoriteyi ve toplumsal sözleşmeyi tartışır.', dogu:'Qing Çin’inde metin araştırmaları, Tokugawa Japonya’sında ise Kokugaku ve Rangaku gibi öğrenme gelenekleri gelişir.', olay:'Siyasi düzenin temelleri ve klasik metinleri okuma biçimleri farklı coğrafyalarda yeniden ele alınır.'},
+    {label:'19. yüzyıl', bati:'Sanayileşme, emek ve sınıf tartışmalarına yeni bir zemin açar.', dogu:'Afyon Savaşları Qing Çin’ini sarsar. 1868 Meiji Restorasyonu Japonya’daki kurumsal dönüşümü hızlandırır.', olay:'Sanayileşme ve imparatorluk rekabeti, Doğu Asya’daki reform gündemlerinin de parçası hâline gelir.'},
+    {label:'1945–1970’ler', bati:'Savaş sonrası Avrupa’da varoluşçuluk, özgürlük ve sorumluluk tartışmalarını besler.', dogu:'Çin Halk Cumhuriyeti kurulur. Kore Savaşı ve Vietnam Savaşı bölgenin siyasi ve kültürel hafızasını şekillendirir.', olay:'Savaş sonrası sorumluluk, tanıklık ve hafıza farklı tarihsel deneyimlerle gündeme gelir.'}
+  ];
   const questions = map.routes.map((route, index) => ({
     soru: route.label,
     eserler: ideas[index].eserler
@@ -68,6 +105,6 @@
     editorialTitle: 'Bir fikrin Uzak Doğu’daki yolculuğu',
     years: ['MÖ 1600','MÖ 770','MÖ 221','220','589','960','1368','1644','1840','1945'],
     timespan: '3.600 yıl',
-    features: [ideas, companion, [], questions, { edges: links }, [], periods.map(period => period.context)]
+    features: [ideas, companion, world, questions, { edges: links }, comparisons, periods.map(period => period.context)]
   };
 })();
