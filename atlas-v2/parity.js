@@ -4,6 +4,21 @@
   const title = record => record.title === 'Şiirler' && record.category === 'Edebiyat'
     ? record.title + ' — ' + record.author : record.title;
   const key = record => record.category === 'Edebiyat' ? 'roman:' + title(record) : title(record);
+  // Use record IDs so a display-title change cannot break a bibliographic match.
+  const editions = {
+    'fe-cn-lunyu': ['Konuşmalar', 'Türkiye İş Bankası Kültür Yayınları', 'Giray Fidan', '9786254053191', 'https://www.iskultur.com.tr/konusmalar.aspx'],
+    'fe-cn-daodejing': ['Tao Te Ching', 'Türkiye İş Bankası Kültür Yayınları', 'Sonya Özbey', '9786053327073', 'https://www.iskultur.com.tr/tao-te-ching.aspx'],
+    'fe-cn-sunzi': ['Savaş Sanatı', 'Türkiye İş Bankası Kültür Yayınları', 'Giray Fidan, Pulat Otkan', '9786053322696', 'https://www.iskultur.com.tr/savas-sanati.aspx'],
+    'fe-add-6-175': ['Genji’nin Hikâyesi I–II (takım)', 'VakıfBank Kültür Yayınları', 'Oğuz Baykara', '9786256647671', 'https://vbky.com.tr/m/vbky-genji-nin-hikayesi-ni-yayimladi'],
+    'fe-add-9-212': ['Ben Bir Kediyim', 'Ötüken Neşriyat', 'Samet Atik', '9786051557120', 'https://www.otuken.com.tr/ben-bir-kediyim'],
+    'fe-add-9-215': ['Raşomon', 'İthaki Yayınları', 'Melek Çelik', '9786052650295', 'https://www.ithakiyayingrubu.com/rasomon'],
+    'fe-add-10-220': ['Yaşamak', 'Jaguar Kitap', 'Bahar Kılıç', '9786056587887', 'https://jaguarkitap.com/kitaplar/yasamak/'],
+    'fe-add-10-223': ['Üç Cisim Problemi', 'İthaki Yayınları', 'Zeynep Özmeral', '9786053754992', 'https://www.ithakiyayingrubu.com/uc-cisim-problemi'],
+    'fe-add-10-224': ['İnsanlığımı Yitirirken', 'İthaki Yayınları', 'Peren Ercan', '9786258401479', 'https://www.ithakiyayingrubu.com/insanligimi-yitirirken'],
+    'fe-add-10-229': ['Sahilde Kafka', 'Doğan Kitap', 'Hüseyin Can Erkin', '9786051113869', 'https://www.dogankitap.com.tr/kitap/sahilde-kafka'],
+    'fe-add-10-231': ['Vejetaryen', 'April Yayıncılık', 'S. Göksel Türközü', '9786055162788', 'https://nobelkitap.com/kitap/vejetaryen'],
+    'fe-add-10-232': ['Çocuk Geliyor', 'April Yayıncılık', 'S. Göksel Türközü', '9786058108837', 'https://nobelkitap.com/kitap/cocuk-geliyor']
+  };
   const links = map.links.map(({ from, to, label }) => [key(byId.get(from)), key(byId.get(to)), label]);
   const ideas = map.routes.map(route => ({
     label: route.label,
@@ -28,7 +43,8 @@
     nedenOnemli: [record.author, record.date, record.region].filter(Boolean).join(' · '),
     fikirler: record.concepts || [],
     once: (record.prerequisites || []).map(id => title(byId.get(id))),
-    sonra: []
+    sonra: map.records.filter(next => next.prerequisites?.includes(record.id)).map(title),
+    edition: editions[record.id]
   }]));
   const questions = map.routes.map((route, index) => ({
     soru: route.label,
