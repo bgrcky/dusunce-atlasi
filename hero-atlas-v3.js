@@ -8,7 +8,7 @@
  <div class="photo-frame photo-socrates"><img src="https://static.zpe.gov.pl/portal/f/res-minimized/R13KCmbifjoYi/1657581090/WT2wmUgo4frhK5iMfLdcIys9ShBF4ZK4.jpg" alt="Sokrates büstü"><span>SOKRATES</span></div>
  <div class="photo-frame photo-confucius"><img src="https://upload.wikimedia.org/wikipedia/commons/4/4f/Konfuzius-1770.jpg" alt="Konfüçyüs portresi"><span>QUFU · KONFÜÇYÜS</span></div>
  <div class="photo-frame photo-avicenna"><img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/Avicenna-Logo.png" alt="İbn Sina tasviri"><span>İBN SİNA</span></div>
- <div class="photo-frame photo-florence"><img src="https://www.mkg-hamburg.de/sites/default/files/externals/4/5/453313424f7e709bb48f67a067594d53.jpg" alt="19. yüzyıl Floransa Duomo fotoğrafı"><span>FLORANSA · RÖNESANS</span></div>
+ <div class="photo-frame photo-florence"><img src="https://upload.wikimedia.org/wikipedia/commons/e/e2/Portrait_of_Niccol%C3%B2_Machiavelli_by_Santi_di_Tito.jpg" alt="Santi di Tito’nun Machiavelli portresi"><span>FLORANSA · MACHIAVELLI</span></div>
  <svg class="photo-routes" viewBox="0 0 760 430" aria-hidden="true"><path d="M110 292 C210 235 285 265 355 210 S505 170 650 118"/><path d="M126 92 C235 125 280 175 392 246 S548 300 684 276"/><circle cx="110" cy="292" r="3"/><circle cx="355" cy="210" r="3"/><circle cx="650" cy="118" r="3"/></svg>
  <div class="collage-word word-west">POLIS</div><div class="collage-word word-east">REN</div>
  <div class="hero-collage-caption"><strong>Düşünce tarihinden</strong><span>Atina · Qufu · Buhara · Floransa</span></div>`;
