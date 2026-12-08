@@ -185,6 +185,7 @@ function focusCard(card) {
   }
   document.querySelector('.route-active')?.click();
   document.querySelector('.fe-target')?.classList.remove('fe-target');
+  if (document.body.classList.contains('m2-active')) document.body.classList.add('m2-desktop-mode');
   card.classList.add('fe-target');
   card.tabIndex = -1;
   card.focus({ preventScroll: true });
@@ -258,7 +259,34 @@ function createVisualAtlas(visual, { periods, records }) {
   showVisual();
 }
 
-window.openFarEastVisualAtlas = () => {
+async function loadWesternVisualData() {
+  const names = ['western', 'eraArch', 'eraMusic', 'nedenKavram', 'donemGorsellerWestern'];
+  const [western, architecture, music, descriptions, images] = await Promise.all(names.map(async name => {
+    const response = await fetch('/data/' + name + '.json');
+    if (!response.ok) throw new Error(name);
+    return response.json();
+  }));
+  const periods = western.map((period, index) => ({id: String(index), title: period.donem}));
+  const records = periods.flatMap(({id}, index) => [
+    ...western[index].eserler.filter(work => work.kategori === 'sanat').map(work => ({
+      title: work.eser, author: work.yazar, description: descriptions[work.eser]?.neden, category: 'Görsel sanatlar'
+    })),
+    ...architecture[index].map(work => ({
+      title: work.eser, author: work.uslup, region: work.konum, source: work.wikiUrl, category: 'Mimari'
+    })),
+    ...music[index].map(work => ({
+      title: work.eser, author: work.sanatci, category: 'Müzik'
+    })),
+    ...(images[index]?.hero ? [{
+      title: images[index].heroCaption,
+      category: 'Görsel sanatlar',
+      media: ['Wikimedia Commons', images[index].hero, images[index].hero, 'Görseli aç ↗']
+    }] : [])
+  ].map(record => ({...record, period: id})));
+  return {periods, records};
+}
+
+window.openFarEastVisualAtlas = async () => {
   document.querySelector('.v5-overlay')?.remove();
   const overlay = add(document.body, 'div');
   overlay.className = 'v5-overlay';
@@ -276,6 +304,15 @@ window.openFarEastVisualAtlas = () => {
   add(modal, 'h2', 'Görsel Atlas');
   const mount = add(modal, 'div');
   mount.id = 'fe-explore';
-  createVisualAtlas(mount, JSON.parse(document.getElementById('fe-data').textContent).map);
   close.focus();
+  const payload = document.getElementById('fe-data');
+  try {
+    if (!payload) add(mount, 'p', 'Görsel Atlas yükleniyor…');
+    const data = payload ? JSON.parse(payload.textContent).map : await loadWesternVisualData();
+    mount.replaceChildren();
+    createVisualAtlas(mount, data);
+  } catch (error) {
+    mount.replaceChildren();
+    add(mount, 'p', 'Görsel Atlas yüklenemedi. Pencereyi kapatıp yeniden açabilirsin.');
+  }
 };
