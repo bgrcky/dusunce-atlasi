@@ -223,7 +223,7 @@ function recordCard(container, record, heading = 'h4') {
   add(article, heading, record.title);
   add(article, 'p', [record.region, record.author, record.date].filter(Boolean).join(' · '));
   add(article, 'p', record.description);
-  const item = media[record.id];
+  const item = record.media || media[record.id];
   if (item) addMedia(article, record, item);
   const card = mapCard(record);
   if (card) button(article, 'Haritada göster', () => { container.closest('.v5-overlay')?.remove(); focusCard(card); });
