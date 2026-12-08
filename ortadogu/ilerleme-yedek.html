@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>İlerleme Yedeği — Orta Doğu Atlası</title><style>body{font:16px/1.6 system-ui;background:#f1e8d5;color:#241f16;margin:0;padding:32px 18px}main{max-width:650px;margin:auto}section{background:#f8f2e4;border:1px solid #d8caa9;border-radius:12px;padding:24px;margin:18px 0}button,a.action{background:#33473e;color:white;border:0;border-radius:7px;padding:12px 16px;cursor:pointer;font:inherit;display:inline-block;text-decoration:none}input{max-width:100%}small{color:#665a46}#status{white-space:pre-wrap}h1{font-family:Georgia,serif}</style></head><body><main><a href="./">← Haritaya dön</a><h1>Orta Doğu Okuma İlerlemesi</h1><p>Okuma ilerlemeni, notlarını ve hedeflerini kendi cihazına JSON dosyası olarak kaydet. Dosyayı güvenli bir yerde sakla; kişisel notların da içinde bulunur.</p><section><h2>Yedek oluştur</h2><p>Bu tarayıcıda kayıtlı bilgiler indirilir.</p><button id="download">Yedeği indir</button></section><section><h2>Yedeği geri yükle</h2><p>Bu işlem mevcut yerel ilerlemeni değiştirir. Önce bu cihazdaki verilerini yedekle.</p><input id="file" type="file" accept=".json,application/json"><p><button id="restore">Dosyayı kontrol et ve geri yükle</button></p></section><p id="status" role="status" aria-live="polite"></p></main><script>
+(()=>{'use strict';const keys=['okuma-durumu','notlar','hedef','okuma-tarihleri'];const status=document.getElementById('status');function msg(s){status.textContent=s}function isRecord(x){return x!==null&&typeof x==='object'&&!Array.isArray(x)}function valid(data){return isRecord(data)&&keys.every(k=>isRecord(data[k]))}
+const storageKey = key => 'atlas-middle-east:' + key;
+document.getElementById('download').onclick=()=>{try{const data={};keys.forEach(k=>{const raw=localStorage.getItem(storageKey(k));data[k]=raw===null?{}:JSON.parse(raw)});if(!valid(data))throw Error('Yerel verilerin biçimi beklenenden farklı');const payload={format:'dusunce-atlasi-middle-east-progress',version:1,exportedAt:new Date().toISOString(),data};const blob=new Blob([JSON.stringify(payload,null,2)],{type:'application/json'});const url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download='orta-dogu-atlasi-ilerleme-'+new Date().toISOString().slice(0,10)+'.json';document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),1000);msg('Yedek indirme işlemi başlatıldı. Dosyayı güvenli bir yerde sakla.')}catch(e){msg('Yedek oluşturulamadı: '+e.message)}};
+document.getElementById('restore').onclick=async()=>{const f=document.getElementById('file').files[0];if(!f){msg('Önce bir yedek dosyası seç.');return}if(f.size>10*1024*1024){msg('Dosya çok büyük (en fazla 10 MB).');return}let data;try{const p=JSON.parse(await f.text());if(p.format!=='dusunce-atlasi-middle-east-progress'||p.version!==1||!valid(p.data))throw Error('Geçersiz veya desteklenmeyen yedek');data=p.data}catch(e){msg('Dosya okunamadı: '+e.message);return}if (!confirm('Bu tarayıcıdaki Orta Doğu okuma kayıtları seçtiğin yedekle değiştirilecek. Devam edilsin mi?')) return;
+  try {
+    const previous = new Map(keys.map(key => [key, localStorage.getItem(storageKey(key))]));
+    try {
+      for (const key of keys) localStorage.setItem(storageKey(key), JSON.stringify(data[key]));
+    } catch (error) {
+      for (const [key, value] of previous) {
+        if (value === null) localStorage.removeItem(storageKey(key));
+        else localStorage.setItem(storageKey(key), value);
+      }
+      throw error;
+    }
+    msg('Orta Doğu okuma ilerlemesi geri yüklendi.');
+  } catch (error) {
+    msg('Geri yükleme başarısız: ' + error.message);
+  }
+};
+})();
+</script></body></html>
