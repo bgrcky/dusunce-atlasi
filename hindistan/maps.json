@@ -1,0 +1,1633 @@
+{
+  "id": "india",
+  "title": "Hindistan",
+  "periods": [
+    {
+      "id": "in-1",
+      "year": "MÖ 1500",
+      "date": "MÖ 1500–600 civarı",
+      "title": "Kozmos, ritüel ve benlik",
+      "schools": [
+        "Vedik şiir",
+        "Brahmana metinleri",
+        "Upanişadlar"
+      ],
+      "question": "Düzen kurbanla mı, bilgiyle mi anlaşılır?",
+      "story": "Vedik ilahiler kozmik düzeni şiir ve ritüelle kurar. Erken Upanişadlar bu dili benlik, ölüm ve bilginin sınırları üzerine diyaloglara taşır."
+    },
+    {
+      "id": "in-2",
+      "year": "MÖ 600",
+      "date": "MÖ 600–300 civarı",
+      "title": "Gezgin öğretiler ve kurtuluş",
+      "schools": [
+        "Erken Budizm",
+        "Caynacılık",
+        "Śramaṇa gelenekleri"
+      ],
+      "question": "Acıdan ve yeniden doğuştan nasıl özgürleşilir?",
+      "story": "Kentleşen Ganj havzasında manastır ve gezgin toplulukları yeni pratikler geliştirir. Budist ve Caynacı metinler etik, eylem ve özgürleşme hakkında farklı yollar önerir."
+    },
+    {
+      "id": "in-3",
+      "year": "MÖ 300",
+      "date": "MÖ 300–MS 300 civarı",
+      "title": "İmparatorluk, eylem ve boşluk",
+      "schools": [
+        "Maurya",
+        "Dharma",
+        "Madhyamaka"
+      ],
+      "question": "Sorumluluk, eylem ve özgürleşme nasıl bir araya gelir?",
+      "story": "Aśoka kamusal ahlakı yazıtlarla ifade eder. Destanların uzun oluşum süreci içinde Gītā eylem ve görev sorununu işler. Nāgārjuna’nın tartışması, varlıkların bağımsız öz taşıdığı varsayımını sorgular."
+    },
+    {
+      "id": "in-4",
+      "year": "300",
+      "date": "300–650",
+      "title": "Akıl yürütme ve estetik",
+      "schools": [
+        "Nyāya",
+        "Sāṃkhya",
+        "Yoga",
+        "Yogācāra"
+      ],
+      "question": "Geçerli bilgiyle görünüşü nasıl ayırırız?",
+      "story": "Sistematik düşünce okulları çıkarım, zihin ve algı hakkında rekabet eden açıklamalar kurar. Sanskrit şiiri ve sahne kuramı, estetik deneyimin hangi koşullarda doğduğunu tartışır."
+    },
+    {
+      "id": "in-5",
+      "year": "650",
+      "date": "650–1100",
+      "title": "Yorum, deneyim ve bilinç",
+      "schools": [
+        "Advaita Vedānta",
+        "Budist mantık",
+        "Keşmir Śaivizmi"
+      ],
+      "question": "Deneyimin çokluğu, bilincin birliğiyle nasıl bağdaşır?",
+      "story": "Vedānta yorumcuları Upanişadların otoritesine dönerken Budist mantıkçılar bilginin ölçütlerini yeniden kurar. Keşmirli düşünürler estetik haz ve bilinç üzerine ilişkili açıklamalar geliştirir."
+    },
+    {
+      "id": "in-6",
+      "year": "1100",
+      "date": "1100–1500",
+      "title": "Dil, adanmışlık ve çoğulluk",
+      "schools": [
+        "Nitelikli düalizm dışı Vedānta",
+        "Dvaita",
+        "Navya-Nyāya",
+        "Bhakti",
+        "Çiştîlik"
+      ],
+      "question": "Kurtuluşta akıl, bağlılık ve dilin yeri nedir?",
+      "story": "Vedānta içinde farklı ontolojiler belirginleşir. Yeni mantık okulu kavramları hassaslaştırırken yerel dillerde şiir, ilahi ve tasavvuf yeni hitap çevreleri kurar."
+    },
+    {
+      "id": "in-7",
+      "year": "1500",
+      "date": "1500–1750",
+      "title": "Söz, çeviri ve karşılaşma",
+      "schools": [
+        "Sih düşüncesi",
+        "Bhakti",
+        "Babür sarayı",
+        "Tasavvuf"
+      ],
+      "question": "Farklı gelenekler aynı kavramları nasıl tercüme eder?",
+      "story": "Sih öğretileri ilahi, topluluk ve hizmet etrafında şekillenir. Babür döneminde Farsça ile Sanskrit arasındaki çeviriler yeni karşılaşmalar yaratır."
+    },
+    {
+      "id": "in-8",
+      "year": "1750",
+      "date": "1750–1900",
+      "title": "Sömürgecilik ve toplumsal reform",
+      "schools": [
+        "Brahmo Samaj",
+        "Kast eleştirisi",
+        "Kadın eğitimi",
+        "Neo-Vedānta"
+      ],
+      "question": "Kim eğitim görebilir ve geleneği kim yorumlayabilir?",
+      "story": "Şirket yönetimi ve ardından Britanya sömürge idaresi yeni kurumlar kurar. Kadınlar ve kast karşıtı düşünürler eğitimin, kamusal sözün ve toplumsal eşitliğin sınırlarına itiraz eder."
+    },
+    {
+      "id": "in-9",
+      "year": "1900",
+      "date": "1900–1947",
+      "title": "Özyönetim, eşitlik ve ulus",
+      "schools": [
+        "Swaraj",
+        "Antisömürgecilik",
+        "Dalit düşüncesi",
+        "Eleştirel evrenselcilik"
+      ],
+      "question": "Siyasal bağımsızlık toplumsal özgürlüğü nasıl etkiler?",
+      "story": "Bağımsızlık tartışması tek bir programa indirgenemez. Gandhi özyönetimi, Tagore ulusçuluğun sınırlarını, Ambedkar kast düzenini ve temsil sorununu farklı önceliklerle ele alır."
+    },
+    {
+      "id": "in-10",
+      "year": "1947",
+      "date": "1947–Günümüz",
+      "title": "Anayasa, adalet ve kamusal hayat",
+      "schools": [
+        "Anayasal demokrasi",
+        "Navayāna",
+        "Kalkınma etiği",
+        "Ekoloji"
+      ],
+      "question": "Eşit yurttaşlık gündelik hayatta nasıl gerçekleşir?",
+      "story": "Bağımsızlık ve Bölünme sonrasında anayasa yurttaşlığın zeminini kurar. Kast, toplumsal cinsiyet, kalkınma ve çevre üzerine tartışmalar eşitliğin hangi kurumlarla gerçekleşebileceğini sorgular."
+    }
+  ],
+  "records": [
+    {
+      "id": "in-rigveda",
+      "period": "in-1",
+      "category": "Felsefe",
+      "region": "Hint altkıtası",
+      "title": "Ṛgveda",
+      "author": "Vedik şairler",
+      "date": "MÖ 2. binyıl; katmanlı",
+      "description": "Kozmik düzen, tanrılar ve kurban üzerine ilahiler.",
+      "priority": "Mutlaka oku",
+      "concepts": [
+        "ritüel",
+        "kozmoloji"
+      ]
+    },
+    {
+      "id": "in-samaveda",
+      "period": "in-1",
+      "category": "Felsefe",
+      "region": "Hint altkıtası",
+      "title": "Sāmaveda",
+      "author": "Vedik aktarım",
+      "date": "MÖ 2.–1. binyıl",
+      "description": "Ritüelde ezgiyle okunan dizelerin toplandığı Vedik külliyat.",
+      "concepts": [
+        "ritüel",
+        "ses"
+      ]
+    },
+    {
+      "id": "in-shatapatha",
+      "period": "in-1",
+      "category": "Felsefe",
+      "region": "Hint altkıtası",
+      "title": "Śatapatha Brāhmaṇa",
+      "author": "Çok katmanlı derleme",
+      "date": "MÖ 1. binyılın ilk yarısı",
+      "description": "Kurban edimlerini mit ve simgesel açıklamalarla yorumlar.",
+      "concepts": [
+        "kurban",
+        "yorum"
+      ],
+      "prerequisites": [
+        "in-rigveda"
+      ]
+    },
+    {
+      "id": "in-brihad",
+      "period": "in-1",
+      "category": "Felsefe",
+      "region": "Hint altkıtası",
+      "title": "Bṛhadāraṇyaka Upanişad",
+      "author": "Çok katmanlı derleme",
+      "date": "MÖ 1. binyılın ortaları",
+      "description": "Yājñavalkya ve Gārgī’nin de yer aldığı diyaloglarla benliği ve bilginin sınırlarını araştırır.",
+      "priority": "Mutlaka oku",
+      "concepts": [
+        "ātman",
+        "bilgi"
+      ],
+      "prerequisites": [
+        "in-rigveda"
+      ]
+    },
+    {
+      "id": "in-chandogya",
+      "period": "in-1",
+      "category": "Felsefe",
+      "region": "Hint altkıtası",
+      "title": "Chāndogya Upanişad",
+      "author": "Çok katmanlı derleme",
+      "date": "MÖ 1. binyılın ortaları",
+      "description": "Ritüel yorumları, benlik ve varoluş üzerine öğretim sahneleriyle birleşir.",
+      "priority": "Mutlaka oku",
+      "concepts": [
+        "ātman",
+        "brahman"
+      ],
+      "prerequisites": [
+        "in-rigveda"
+      ]
+    },
+    {
+      "id": "in-hymn",
+      "period": "in-1",
+      "category": "Edebiyat",
+      "region": "Hint altkıtası",
+      "title": "Yaratılış İlahisi",
+      "author": "Ṛgveda 10.129",
+      "date": "Vedik dönem",
+      "description": "Varlığın başlangıcını soru biçiminde ele alan şiir."
+    },
+    {
+      "id": "in-chant",
+      "period": "in-1",
+      "category": "Müzik",
+      "region": "Hint altkıtası",
+      "title": "Vedik ilahi okuma",
+      "author": "Sözlü aktarım",
+      "date": "Antik köken; yaşayan gelenek",
+      "description": "Vurgu ve ton örüntülerini ezber yoluyla koruyan ritüel ses geleneği.",
+      "source": "https://ich.unesco.org/en/RL/tradition-of-vedic-chanting-00062",
+      "media": [
+        "UNESCO Somut Olmayan Kültürel Miras",
+        "https://ich.unesco.org/en/RL/tradition-of-vedic-chanting-00062",
+        null,
+        "Vedik okuma örneğini izle ↗"
+      ]
+    },
+    {
+      "id": "in-latevedic",
+      "period": "in-1",
+      "category": "Tarih",
+      "region": "Hint altkıtası",
+      "title": "Geç Vedik yerleşimler",
+      "author": "Ganj-Yamuna havzası",
+      "date": "MÖ 1. binyılın ilk yarısı",
+      "description": "Vedik geleneklerin doğuya yayılmasının toplumsal bağlamı."
+    },
+    {
+      "id": "in-dhamma",
+      "period": "in-2",
+      "category": "Felsefe",
+      "region": "Hint altkıtası",
+      "title": "Dhammapada",
+      "author": "Pāli derleme",
+      "date": "Antik; kesin tarih tartışmalı",
+      "description": "Dikkat, zihin ve etik davranış üzerine kısa Budist dizeler.",
+      "priority": "Mutlaka oku",
+      "concepts": [
+        "dikkat",
+        "etik"
+      ]
+    },
+    {
+      "id": "in-anatta",
+      "period": "in-2",
+      "category": "Felsefe",
+      "region": "Hint altkıtası",
+      "title": "Anattalakkhaṇa Sutta",
+      "author": "Pāli kanonu",
+      "date": "Erken Budist aktarım",
+      "description": "Beden ve zihinsel süreçlerin kalıcı bir benlik sayılamayacağını tartışır.",
+      "concepts": [
+        "benlik",
+        "beş küme"
+      ],
+      "prerequisites": [
+        "in-dhammacakka"
+      ],
+      "academic": [
+        "Stanford Encyclopedia of Philosophy · Mind in Indian Buddhist Philosophy",
+        "https://plato.stanford.edu/entries/mind-indian-buddhism/"
+      ]
+    },
+    {
+      "id": "in-dhammacakka",
+      "period": "in-2",
+      "category": "Felsefe",
+      "region": "Hint altkıtası",
+      "title": "Dhammacakkappavattana Sutta",
+      "author": "Pāli kanonu",
+      "date": "Erken Budist aktarım",
+      "description": "Dört soylu hakikati ve orta yolu açıklayan temel söylem.",
+      "priority": "Mutlaka oku",
+      "concepts": [
+        "acı",
+        "orta yol"
+      ]
+    },
+    {
+      "id": "in-acaranga",
+      "period": "in-2",
+      "category": "Felsefe",
+      "region": "Hint altkıtası",
+      "title": "Ācārāṅga Sūtra",
+      "author": "Śvetāmbara Caynacı kanonu",
+      "date": "Erken katmanlar; tarihleme tartışmalı",
+      "description": "Münzevi yaşamı ve canlılara zarar vermeme yükümlülüğünü ele alır.",
+      "priority": "Mutlaka oku",
+      "concepts": [
+        "ahiṃsā",
+        "çilecilik"
+      ],
+      "academic": [
+        "Stanford Encyclopedia of Philosophy · Jaina Philosophy",
+        "https://plato.stanford.edu/entries/jaina-philosophy/"
+      ]
+    },
+    {
+      "id": "in-therigatha",
+      "period": "in-2",
+      "category": "Edebiyat",
+      "region": "Hint altkıtası",
+      "title": "Therīgāthā",
+      "author": "Erken Budist rahibeler",
+      "date": "Antik; katmanlı",
+      "description": "Özgürleşme ve toplumsal deneyim üzerine rahibe şiirleri."
+    },
+    {
+      "id": "in-bodh",
+      "period": "in-2",
+      "category": "Mimari",
+      "region": "Hint altkıtası",
+      "title": "Bodh Gaya kutsal alanı",
+      "author": "Budist gelenek",
+      "date": "Antik köken; mevcut yapı daha geç",
+      "description": "Buda’nın uyanışıyla ilişkilendirilen mekânın mimari katmanları.",
+      "source": "https://whc.unesco.org/en/list/1056/"
+    },
+    {
+      "id": "in-mahajanapada",
+      "period": "in-2",
+      "category": "Tarih",
+      "region": "Hint altkıtası",
+      "title": "Mahājanapadalar",
+      "author": "Ganj havzası ve çevresi",
+      "date": "MÖ 6.–4. yy",
+      "description": "Erken kentler ve bölgesel siyasal oluşumlar."
+    },
+    {
+      "id": "in-ashoka",
+      "period": "in-3",
+      "category": "Felsefe",
+      "region": "Hint altkıtası",
+      "title": "Aśoka Fermanları",
+      "author": "Aśoka",
+      "date": "MÖ 3. yy",
+      "description": "Kamusal ahlakı, yöneticinin sorumluluğunu ve topluluklar arası saygıyı yazıtlarla ifade eder.",
+      "priority": "Mutlaka oku",
+      "concepts": [
+        "dhamma",
+        "yönetim"
+      ]
+    },
+    {
+      "id": "in-gita",
+      "period": "in-3",
+      "category": "Felsefe",
+      "region": "Hint altkıtası",
+      "title": "Bhagavadgītā",
+      "author": "Mahābhārata içinde",
+      "date": "MÖ son–MS ilk yüzyıllar; tartışmalı",
+      "description": "Arjuna ve Kṛṣṇa’nın diyaloğu eylem, görev, bilgi ve adanmışlık yollarını tartışır.",
+      "priority": "Mutlaka oku",
+      "concepts": [
+        "dharma",
+        "karma",
+        "bhakti"
+      ],
+      "prerequisites": [
+        "in-brihad"
+      ]
+    },
+    {
+      "id": "in-mmk",
+      "period": "in-3",
+      "category": "Felsefe",
+      "region": "Hint altkıtası",
+      "title": "Orta Yolun Temel Dizeleri",
+      "author": "Nāgārjuna",
+      "date": "MS 2.–3. yy civarı",
+      "description": "Bağımlı ortaya çıkış ile boşluk ilişkisini neden, zaman ve benlik çözümlemeleriyle sınar.",
+      "priority": "Mutlaka oku",
+      "concepts": [
+        "boşluk",
+        "bağımlı ortaya çıkış"
+      ],
+      "prerequisites": [
+        "in-dhammacakka",
+        "in-anatta"
+      ],
+      "academic": [
+        "Stanford Encyclopedia of Philosophy · Nāgārjuna",
+        "https://plato.stanford.edu/entries/nagarjuna/"
+      ]
+    },
+    {
+      "id": "in-artha",
+      "period": "in-3",
+      "category": "Felsefe",
+      "region": "Hint altkıtası",
+      "title": "Arthaśāstra",
+      "author": "Kauṭilya’ya atfedilir",
+      "date": "Katmanlı; tarihleme tartışmalı",
+      "description": "Devlet idaresi, ekonomi ve diplomasi üzerine kapsamlı bir derleme.",
+      "concepts": [
+        "devlet",
+        "ekonomi"
+      ]
+    },
+    {
+      "id": "in-tattva",
+      "period": "in-3",
+      "category": "Felsefe",
+      "region": "Hint altkıtası",
+      "title": "Tattvārthasūtra",
+      "author": "Umāsvāti / Umāsvāmin",
+      "date": "MS ilk yüzyıllar; tartışmalı",
+      "description": "Caynacı etik, gerçeklik ve kurtuluş öğretisini sistemleştirir.",
+      "concepts": [
+        "karma",
+        "çoğul bakış"
+      ],
+      "prerequisites": [
+        "in-acaranga"
+      ],
+      "academic": [
+        "Stanford Encyclopedia of Philosophy · Jaina Philosophy",
+        "https://plato.stanford.edu/entries/jaina-philosophy/"
+      ]
+    },
+    {
+      "id": "in-mahabharata",
+      "period": "in-3",
+      "category": "Edebiyat",
+      "region": "Hint altkıtası",
+      "title": "Mahābhārata",
+      "author": "Çok katmanlı destan",
+      "date": "MÖ son–MS ilk yüzyıllar",
+      "description": "Akrabalık, savaş ve çatışan görevler üzerinden dharmanın sınırlarını araştırır."
+    },
+    {
+      "id": "in-ramayana",
+      "period": "in-3",
+      "category": "Edebiyat",
+      "region": "Hint altkıtası",
+      "title": "Rāmāyaṇa",
+      "author": "Vālmīki’ye atfedilir",
+      "date": "Uzun oluşum süreci",
+      "description": "Sürgün, sadakat ve hükümdarlığı farklı anlatı katmanlarında işler."
+    },
+    {
+      "id": "in-sanchi",
+      "period": "in-3",
+      "category": "Mimari",
+      "region": "Hint altkıtası",
+      "title": "Sanchi Büyük Stupası",
+      "author": "Maurya ve sonraki dönemler",
+      "date": "MÖ 3. yy kökeni",
+      "description": "Budist anıt çevresinde ritüel dolaşım ile anlatılı kabartmalar birleşir.",
+      "source": "https://whc.unesco.org/en/list/524/"
+    },
+    {
+      "id": "in-lion",
+      "period": "in-3",
+      "category": "Görsel sanatlar",
+      "region": "Hint altkıtası",
+      "title": "Sarnath Aslan Başlığı",
+      "author": "Maurya",
+      "date": "MÖ 3. yy",
+      "description": "Aśoka sütununun aslanlı başlığı imparatorluk ve Budist simgeciliğini bir araya getirir."
+    },
+    {
+      "id": "in-maurya",
+      "period": "in-3",
+      "category": "Tarih",
+      "region": "Hint altkıtası",
+      "title": "Maurya İmparatorluğu",
+      "author": "Güney Asya",
+      "date": "MÖ 4.–2. yy",
+      "description": "Aśoka’nın yazıtları, imparatorluk yönetimine ilişkin başlıca birincil kaynaklardandır."
+    },
+    {
+      "id": "in-nyaya",
+      "period": "in-4",
+      "category": "Felsefe",
+      "region": "Hint altkıtası",
+      "title": "Nyāya Sūtra",
+      "author": "Akṣapāda Gautama’ya atfedilir",
+      "date": "MS ilk yüzyıllar; tartışmalı",
+      "description": "Algı, çıkarım, benzetme ve tanıklığı bilgi araçları olarak sınıflandırır.",
+      "priority": "Mutlaka oku",
+      "concepts": [
+        "mantık",
+        "pramāṇa"
+      ],
+      "academic": [
+        "Stanford Encyclopedia of Philosophy · Hint filozoflarının yaklaşık kronolojisi",
+        "https://plato.stanford.edu/archives/spr2024/entries/language-india/chronology.html"
+      ]
+    },
+    {
+      "id": "in-samkhya",
+      "period": "in-4",
+      "category": "Felsefe",
+      "region": "Hint altkıtası",
+      "title": "Sāṃkhya Kārikā",
+      "author": "Īśvarakṛṣṇa",
+      "date": "4.–5. yy civarı",
+      "description": "Bilinç ile doğanın ayrımını, deneyimin bileşenleri üzerinden açıklar.",
+      "concepts": [
+        "puruṣa",
+        "prakṛti"
+      ]
+    },
+    {
+      "id": "in-yoga",
+      "period": "in-4",
+      "category": "Felsefe",
+      "region": "Hint altkıtası",
+      "title": "Yoga Sūtra",
+      "author": "Patañjali’ye atfedilir",
+      "date": "MS ilk yüzyıllar; tartışmalı",
+      "description": "Zihinsel dalgalanmaların yatışması ve uygulamanın aşamaları üzerine özlü metin.",
+      "priority": "Mutlaka oku",
+      "concepts": [
+        "zihin",
+        "pratik"
+      ],
+      "prerequisites": [
+        "in-samkhya"
+      ]
+    },
+    {
+      "id": "in-vast",
+      "period": "in-4",
+      "category": "Felsefe",
+      "region": "Hint altkıtası",
+      "title": "Otuz Dize",
+      "author": "Vasubandhu",
+      "date": "4.–5. yy civarı",
+      "description": "Deneyim ve bilişin oluşumunu Yogācāra çizgisinde açıklar.",
+      "priority": "Mutlaka oku",
+      "concepts": [
+        "bilinç",
+        "algı"
+      ],
+      "prerequisites": [
+        "in-anatta"
+      ],
+      "academic": [
+        "Stanford Encyclopedia of Philosophy · Vasubandhu",
+        "https://plato.stanford.edu/entries/vasubandhu/"
+      ]
+    },
+    {
+      "id": "in-natya",
+      "period": "in-4",
+      "category": "Felsefe",
+      "region": "Hint altkıtası",
+      "title": "Nāṭyaśāstra",
+      "author": "Bharata’ya atfedilir",
+      "date": "Katmanlı; klasik dönem",
+      "description": "Sahne, müzik ve estetik duyguyu rasa etrafında açıklar.",
+      "concepts": [
+        "estetik",
+        "rasa"
+      ]
+    },
+    {
+      "id": "in-shak",
+      "period": "in-4",
+      "category": "Edebiyat",
+      "region": "Hint altkıtası",
+      "title": "Śakuntalā",
+      "author": "Kālidāsa",
+      "date": "4.–5. yy civarı",
+      "description": "Tanıma, unutma ve aşk üzerine Sanskrit tiyatrosu."
+    },
+    {
+      "id": "in-ajanta",
+      "period": "in-4",
+      "category": "Görsel sanatlar",
+      "region": "Hint altkıtası",
+      "title": "Ajanta duvar resimleri",
+      "author": "Budist atölyeler",
+      "date": "Özellikle 5.–6. yy",
+      "description": "Jātaka anlatılarını, saray yaşamını ve dinsel imgeleri bir araya getirir.",
+      "source": "https://whc.unesco.org/en/list/242/"
+    },
+    {
+      "id": "in-nalanda",
+      "period": "in-4",
+      "category": "Mimari",
+      "region": "Hint altkıtası",
+      "title": "Nālandā Mahāvihāra",
+      "author": "Manastır ve öğrenim merkezi",
+      "date": "5. yy ve sonrası",
+      "description": "Öğretim ve manastır yaşamının arkeolojik yerleşimi.",
+      "source": "https://whc.unesco.org/en/list/1502/"
+    },
+    {
+      "id": "in-gupta",
+      "period": "in-4",
+      "category": "Tarih",
+      "region": "Hint altkıtası",
+      "title": "Gupta dönemi",
+      "author": "Kuzey Hindistan",
+      "date": "4.–6. yy",
+      "description": "Sanskrit edebiyatı, yazıtlar ve tapınak sanatının önemli üretim bağlamı."
+    },
+    {
+      "id": "in-dharmakirti",
+      "period": "in-5",
+      "category": "Felsefe",
+      "region": "Hint altkıtası",
+      "title": "Pramāṇavārttika",
+      "author": "Dharmakīrti",
+      "date": "7. yy civarı",
+      "description": "Algı ve çıkarımı Budist bilgi kuramının temel araçları olarak tartışır.",
+      "concepts": [
+        "algı",
+        "çıkarım"
+      ],
+      "prerequisites": [
+        "in-nyaya"
+      ]
+    },
+    {
+      "id": "in-shankara",
+      "period": "in-5",
+      "category": "Felsefe",
+      "region": "Hint altkıtası",
+      "title": "Brahmasūtra Yorumu",
+      "author": "Śaṅkara",
+      "date": "8. yy civarı; tartışmalı",
+      "description": "Upanişadları Advaita Vedānta’nın ikiliksizlik anlayışıyla yorumlar.",
+      "priority": "Mutlaka oku",
+      "concepts": [
+        "brahman",
+        "ikiliksizlik"
+      ],
+      "prerequisites": [
+        "in-brihad",
+        "in-chandogya"
+      ],
+      "academic": [
+        "Stanford Encyclopedia of Philosophy · Śaṅkara",
+        "https://plato.stanford.edu/entries/shankara/"
+      ]
+    },
+    {
+      "id": "in-shanti",
+      "period": "in-5",
+      "category": "Felsefe",
+      "region": "Hint altkıtası",
+      "title": "Bodhisattvanın Yaşam Yolu",
+      "author": "Śāntideva",
+      "date": "8. yy civarı",
+      "description": "Şefkat, sabır ve bilgeliği bodhisattva pratiği düzleminde ele alır.",
+      "priority": "Mutlaka oku",
+      "concepts": [
+        "şefkat",
+        "etik"
+      ],
+      "prerequisites": [
+        "in-mmk"
+      ]
+    },
+    {
+      "id": "in-abhinava",
+      "period": "in-5",
+      "category": "Felsefe",
+      "region": "Hint altkıtası",
+      "title": "Abhinavabhāratī",
+      "author": "Abhinavagupta",
+      "date": "10.–11. yy",
+      "description": "Sahne kuramında rasa deneyiminin nasıl oluştuğunu yeniden yorumlar.",
+      "concepts": [
+        "rasa",
+        "bilinç"
+      ],
+      "prerequisites": [
+        "in-natya"
+      ]
+    },
+    {
+      "id": "in-devaram",
+      "period": "in-5",
+      "category": "Edebiyat",
+      "region": "Hint altkıtası",
+      "title": "Tēvāram",
+      "author": "Tamil Śaiva şairleri",
+      "date": "7.–9. yy civarı",
+      "description": "Śiva’ya adanmış Tamil ilahileri, tapınak ve yerel dindarlığa ses verir."
+    },
+    {
+      "id": "in-tanjavur",
+      "period": "in-5",
+      "category": "Mimari",
+      "region": "Hint altkıtası",
+      "title": "Bṛhadīśvara Tapınağı",
+      "author": "Çola hanedanı",
+      "date": "1010 civarı",
+      "description": "Taş mimari, tapınak ekonomisi ve kamusal ritüelin önemli örneği.",
+      "source": "https://whc.unesco.org/en/list/250/"
+    },
+    {
+      "id": "in-nataraja",
+      "period": "in-5",
+      "category": "Görsel sanatlar",
+      "region": "Hint altkıtası",
+      "title": "Dans Eden Śiva · Naṭarāja",
+      "author": "Çola bronz geleneği",
+      "date": "10.–12. yy",
+      "description": "Dans, kozmik dönüşüm ve tapınak törenini aynı imge içinde buluşturur.",
+      "media": [
+        "The Metropolitan Museum of Art",
+        "https://www.metmuseum.org/art/collection/search/39328?high=on"
+      ]
+    },
+    {
+      "id": "in-chola",
+      "period": "in-5",
+      "category": "Tarih",
+      "region": "Hint altkıtası",
+      "title": "Çola tapınak ağları",
+      "author": "Güney Hindistan",
+      "date": "9.–13. yy",
+      "description": "Tapınak bağışları, törenler ve bölgesel dolaşımın tarihsel bağlamı."
+    },
+    {
+      "id": "in-ramanuja",
+      "period": "in-6",
+      "category": "Felsefe",
+      "region": "Hint altkıtası",
+      "title": "Śrībhāṣya",
+      "author": "Rāmānuja",
+      "date": "11.–12. yy",
+      "description": "Birey ve dünyanın Brahman’la ilişkisini nitelikli ikiliksizlik üzerinden açıklar.",
+      "priority": "Mutlaka oku",
+      "concepts": [
+        "Vedānta",
+        "bhakti"
+      ],
+      "prerequisites": [
+        "in-gita",
+        "in-shankara"
+      ]
+    },
+    {
+      "id": "in-madhva",
+      "period": "in-6",
+      "category": "Felsefe",
+      "region": "Hint altkıtası",
+      "title": "Brahmasūtra Bhāṣya",
+      "author": "Madhva",
+      "date": "13. yy",
+      "description": "Tanrı, benlikler ve dünya arasındaki ayrımı savunan Dvaita yorumu.",
+      "concepts": [
+        "düalizm",
+        "Vedānta"
+      ],
+      "prerequisites": [
+        "in-gita",
+        "in-shankara"
+      ]
+    },
+    {
+      "id": "in-gangesha",
+      "period": "in-6",
+      "category": "Felsefe",
+      "region": "Hint altkıtası",
+      "title": "Tattvacintāmaṇi",
+      "author": "Gaṅgeśa",
+      "date": "13.–14. yy civarı",
+      "description": "Bilgi ve çıkarımın koşullarını yeni bir teknik dille inceler.",
+      "priority": "Mutlaka oku",
+      "concepts": [
+        "Navya-Nyāya",
+        "bilgi"
+      ],
+      "prerequisites": [
+        "in-nyaya"
+      ],
+      "academic": [
+        "Stanford Encyclopedia of Philosophy · Early Modern India",
+        "https://plato.stanford.edu/entries/early-modern-india/"
+      ]
+    },
+    {
+      "id": "in-fawaid",
+      "period": "in-6",
+      "category": "Felsefe",
+      "region": "Hint altkıtası",
+      "title": "Fawāʾid al-Fuʾād",
+      "author": "Amīr Ḥasan Sijzī",
+      "date": "14. yy başı",
+      "description": "Nizāmuddīn Evliyā’nın sohbetlerini kaydeden Çiştî tasavvuf derlemesi.",
+      "priority": "Mutlaka oku",
+      "concepts": [
+        "tasavvuf",
+        "sohbet"
+      ]
+    },
+    {
+      "id": "in-vachana",
+      "period": "in-6",
+      "category": "Edebiyat",
+      "region": "Hint altkıtası",
+      "title": "Vachana şiirleri",
+      "author": "Basava, Akka Mahādevī ve diğerleri",
+      "date": "12. yy",
+      "description": "Kannada şiiri bağlılığı, toplumsal statüyü ve dinsel otoriteyi tartışır."
+    },
+    {
+      "id": "in-sangita",
+      "period": "in-6",
+      "category": "Müzik",
+      "region": "Hint altkıtası",
+      "title": "Saṅgītaratnākara",
+      "author": "Śārṅgadeva",
+      "date": "13. yy",
+      "description": "Ses, rāga, ritim ve icra hakkında klasik müzik kuramı."
+    },
+    {
+      "id": "in-qutb",
+      "period": "in-6",
+      "category": "Mimari",
+      "region": "Hint altkıtası",
+      "title": "Kutub Minar ve çevresi",
+      "author": "Delhi Sultanlığı",
+      "date": "12.–13. yy",
+      "description": "Sultanlık mimarisinin biçim, taş işçiliği ve yazı yoluyla görünür olduğu kompleks.",
+      "source": "https://whc.unesco.org/en/list/233/"
+    },
+    {
+      "id": "in-delhi",
+      "period": "in-6",
+      "category": "Tarih",
+      "region": "Hint altkıtası",
+      "title": "Delhi Sultanlığı",
+      "author": "Kuzey Hindistan",
+      "date": "1206–1526",
+      "description": "Farsça yönetim ve edebiyat kültürünün yaygınlaştığı siyasal bağlam."
+    },
+    {
+      "id": "in-guru",
+      "period": "in-7",
+      "category": "Felsefe",
+      "region": "Hint altkıtası",
+      "title": "Guru Granth Sahib",
+      "author": "Sih guruları ve diğer şairler",
+      "date": "Ādi Granth 1604; sonraki ekler",
+      "description": "İlahi şiirler aracılığıyla birlik, hatırlama, hizmet ve topluluk anlayışı kurar.",
+      "priority": "Mutlaka oku",
+      "concepts": [
+        "Sih düşüncesi",
+        "hizmet"
+      ],
+      "academic": [
+        "Stanford Encyclopedia of Philosophy · Sikh Philosophy",
+        "https://plato.stanford.edu/entries/sikh-philosophy/"
+      ]
+    },
+    {
+      "id": "in-majma",
+      "period": "in-7",
+      "category": "Felsefe",
+      "region": "Hint altkıtası",
+      "title": "Macmaʿu’l-bahreyn",
+      "author": "Dârâ Şikûh",
+      "date": "1655 civarı",
+      "description": "Tasavvuf ve Hint düşüncesinin kavramları arasında karşılıklar arar.",
+      "priority": "Mutlaka oku",
+      "concepts": [
+        "çeviri",
+        "tasavvuf"
+      ]
+    },
+    {
+      "id": "in-sirrakbar",
+      "period": "in-7",
+      "category": "Felsefe",
+      "region": "Hint altkıtası",
+      "title": "Sirr-i Ekber",
+      "author": "Dârâ Şikûh ve çeviri çevresi",
+      "date": "1657 civarı",
+      "description": "Upanişadları Sanskritçeden Farsçaya aktaran çeviri projesi.",
+      "concepts": [
+        "Upanişad",
+        "çeviri"
+      ],
+      "prerequisites": [
+        "in-brihad",
+        "in-majma"
+      ]
+    },
+    {
+      "id": "in-ramcharit",
+      "period": "in-7",
+      "category": "Edebiyat",
+      "region": "Hint altkıtası",
+      "title": "Rāmcaritmānas",
+      "author": "Tulsīdās",
+      "date": "16. yy sonu",
+      "description": "Rāma anlatısını Avadhi dilinde yeniden kurar."
+    },
+    {
+      "id": "in-tuka",
+      "period": "in-7",
+      "category": "Edebiyat",
+      "region": "Hint altkıtası",
+      "title": "Abhaṅg şiirleri",
+      "author": "Tukārām",
+      "date": "17. yy",
+      "description": "Marathi adanmışlık şiirinde gündelik dille varoluş ve bağlılık konuşulur."
+    },
+    {
+      "id": "in-kirtan",
+      "period": "in-7",
+      "category": "Müzik",
+      "region": "Hint altkıtası",
+      "title": "Gurbānī kīrtan",
+      "author": "Sih icra geleneği",
+      "date": "Erken modern köken; yaşayan gelenek",
+      "description": "Guru Granth Sahib ilahilerinin müzikle söylenmesi.",
+      "media": [
+        "University of California · eScholarship",
+        "https://escholarship.org/uc/item/6tq528kz",
+        null,
+        "İcra geleneği üzerine araştırmayı oku ↗"
+      ]
+    },
+    {
+      "id": "in-taj",
+      "period": "in-7",
+      "category": "Mimari",
+      "region": "Hint altkıtası",
+      "title": "Tac Mahal",
+      "author": "Şah Cihan dönemi",
+      "date": "17. yy",
+      "description": "Babür türbe mimarisinde bahçe, simetri ve hat sanatını birleştirir.",
+      "source": "https://whc.unesco.org/en/list/252/"
+    },
+    {
+      "id": "in-mughal",
+      "period": "in-7",
+      "category": "Tarih",
+      "region": "Hint altkıtası",
+      "title": "Babür dönemi çeviri çevreleri",
+      "author": "Babür sarayı",
+      "date": "16.–17. yy",
+      "description": "Sanskritçe, Farsça ve bölgesel edebiyatlar arasında çeviri sürer."
+    },
+    {
+      "id": "in-roy",
+      "period": "in-8",
+      "category": "Felsefe",
+      "region": "Hint altkıtası",
+      "title": "Hindu Tek Tanrıcılığının Savunusu",
+      "author": "Rammohun Roy",
+      "date": "1817",
+      "description": "İbadet, otorite ve Upanişad yorumları üzerinden tek tanrıcılığı savunur.",
+      "concepts": [
+        "dini reform",
+        "yorum"
+      ]
+    },
+    {
+      "id": "in-gulam",
+      "period": "in-8",
+      "category": "Felsefe",
+      "region": "Hint altkıtası",
+      "title": "Gulamgiri",
+      "author": "Jyotirao Phule",
+      "date": "1873",
+      "description": "Kast ayrıcalığını ve toplumsal tahakkümü eleştiren Marathi metin.",
+      "priority": "Mutlaka oku",
+      "concepts": [
+        "kast",
+        "eşitlik"
+      ]
+    },
+    {
+      "id": "in-stri",
+      "period": "in-8",
+      "category": "Felsefe",
+      "region": "Hint altkıtası",
+      "title": "Strī Puruṣ Tulana",
+      "author": "Tarabai Shinde",
+      "date": "1882",
+      "description": "Kadınlara ve erkeklere uygulanan ahlaki çifte standardı eleştirir.",
+      "concepts": [
+        "toplumsal cinsiyet",
+        "eşitlik"
+      ]
+    },
+    {
+      "id": "in-ramabai",
+      "period": "in-8",
+      "category": "Felsefe",
+      "region": "Hint altkıtası",
+      "title": "The High-Caste Hindu Woman",
+      "author": "Pandita Ramabai",
+      "date": "1887",
+      "description": "Yüksek kasttan kadınların eğitim, evlilik ve dulluk koşullarını inceler.",
+      "priority": "Mutlaka oku",
+      "concepts": [
+        "kadın eğitimi",
+        "toplumsal reform"
+      ]
+    },
+    {
+      "id": "in-raja",
+      "period": "in-8",
+      "category": "Felsefe",
+      "region": "Hint altkıtası",
+      "title": "Raja Yoga",
+      "author": "Swami Vivekananda",
+      "date": "1896",
+      "description": "Yoga felsefesini modern ve uluslararası bir okur kitlesine sunar.",
+      "concepts": [
+        "yoga",
+        "Neo-Vedānta"
+      ],
+      "prerequisites": [
+        "in-yoga"
+      ]
+    },
+    {
+      "id": "in-anand",
+      "period": "in-8",
+      "category": "Edebiyat",
+      "region": "Hint altkıtası",
+      "title": "Ānandamaṭh",
+      "author": "Bankim Chandra Chattopadhyay",
+      "date": "1882",
+      "description": "Bengal romanı, isyan ve aidiyet temalarını tartışmalı bir siyasal hayalle işler."
+    },
+    {
+      "id": "in-ravi",
+      "period": "in-8",
+      "category": "Görsel sanatlar",
+      "region": "Hint altkıtası",
+      "title": "Śakuntalā resmi",
+      "author": "Raja Ravi Varma",
+      "date": "19. yy sonu",
+      "description": "Destan kahramanını akademik yağlıboya üslubuyla yorumlar."
+    },
+    {
+      "id": "in-cst",
+      "period": "in-8",
+      "category": "Mimari",
+      "region": "Hint altkıtası",
+      "title": "Chhatrapati Shivaji Terminus",
+      "author": "Frederick William Stevens",
+      "date": "1887–1888",
+      "description": "Sömürge demiryolu mimarisinde gotik ve yerel biçimlerin karışımı.",
+      "source": "https://whc.unesco.org/en/list/945/"
+    },
+    {
+      "id": "in-revolt",
+      "period": "in-8",
+      "category": "Tarih",
+      "region": "Hint altkıtası",
+      "title": "1857 Ayaklanması",
+      "author": "Kuzey ve Orta Hindistan",
+      "date": "1857–1858",
+      "description": "Ayaklanmanın ardından yönetim Doğu Hindistan Şirketi’nden Britanya tacına geçti."
+    },
+    {
+      "id": "in-hind",
+      "period": "in-9",
+      "category": "Felsefe",
+      "region": "Hint altkıtası",
+      "title": "Hind Swaraj",
+      "author": "M. K. Gandhi",
+      "date": "1909",
+      "description": "Özyönetimi, siyasal bağımsızlıkla birlikte gündelik hayatın etik özerkliği olarak ele alır.",
+      "priority": "Mutlaka oku",
+      "concepts": [
+        "swaraj",
+        "şiddetsizlik"
+      ]
+    },
+    {
+      "id": "in-national",
+      "period": "in-9",
+      "category": "Felsefe",
+      "region": "Hint altkıtası",
+      "title": "Nationalism",
+      "author": "Rabindranath Tagore",
+      "date": "1917",
+      "description": "Ulusçuluğun insan ilişkilerini mekanikleştirme riskine dikkat çeker.",
+      "priority": "Mutlaka oku",
+      "concepts": [
+        "ulus",
+        "evrenselcilik"
+      ]
+    },
+    {
+      "id": "in-caste",
+      "period": "in-9",
+      "category": "Felsefe",
+      "region": "Hint altkıtası",
+      "title": "Kastın Yok Edilmesi",
+      "author": "B. R. Ambedkar",
+      "date": "1936",
+      "description": "Kast hiyerarşisini sürdüren dinî ve toplumsal otoriteyi hedef alır.",
+      "priority": "Mutlaka oku",
+      "concepts": [
+        "kast",
+        "demokrasi"
+      ],
+      "prerequisites": [
+        "in-gulam"
+      ],
+      "academic": [
+        "Columbia University · Annihilation of Caste kronolojisi",
+        "https://ccnmtl.columbia.edu/projects/mmt/ambedkar/web/timeline_files/timeline_content06.html"
+      ]
+    },
+    {
+      "id": "in-divine",
+      "period": "in-9",
+      "category": "Felsefe",
+      "region": "Hint altkıtası",
+      "title": "The Life Divine",
+      "author": "Sri Aurobindo",
+      "date": "1914–1919 tefrika; daha sonra kitap",
+      "description": "Bilinç, evrim ve ruhsal dönüşüm arasında felsefi bir bağ kurar.",
+      "concepts": [
+        "bilinç",
+        "evrim"
+      ]
+    },
+    {
+      "id": "in-gitanjali",
+      "period": "in-9",
+      "category": "Edebiyat",
+      "region": "Hint altkıtası",
+      "title": "Gītāñjali",
+      "author": "Rabindranath Tagore",
+      "date": "1910 Bengalce; 1912 İngilizce seçki",
+      "description": "Şiir ve bağlılık dili, insan ilişkileri ve gündelik yaşam etrafında birleşir."
+    },
+    {
+      "id": "in-bharat",
+      "period": "in-9",
+      "category": "Görsel sanatlar",
+      "region": "Hint altkıtası",
+      "title": "Bhārat Mātā",
+      "author": "Abanindranath Tagore",
+      "date": "1905 civarı",
+      "description": "Ülkenin kadın figürü olarak resmedildiği Bengal Okulu eseri.",
+      "media": [
+        "Victoria Memorial Hall · Museums of India",
+        "https://museumsofindia.gov.in/repository/record/vmh_kol-RBS27ANT-16706"
+      ]
+    },
+    {
+      "id": "in-santi",
+      "period": "in-9",
+      "category": "Mimari",
+      "region": "Hint altkıtası",
+      "title": "Santiniketan",
+      "author": "Tagore’un eğitim çevresi",
+      "date": "20. yy başı",
+      "description": "Açık hava eğitimi, sanat ve uluslararası kültür alışverişinin kurumsal mekânı.",
+      "source": "https://whc.unesco.org/en/list/1375/"
+    },
+    {
+      "id": "in-salt",
+      "period": "in-9",
+      "category": "Tarih",
+      "region": "Hint altkıtası",
+      "title": "Tuz Yürüyüşü",
+      "author": "Gandhi ve katılımcılar",
+      "date": "1930",
+      "description": "Sömürge tuz tekeline karşı sivil itaatsizlik yürüyüşü."
+    },
+    {
+      "id": "in-constitution",
+      "period": "in-10",
+      "category": "Felsefe",
+      "region": "Hint altkıtası",
+      "title": "Hindistan Anayasası",
+      "author": "Kurucu Meclis",
+      "date": "1949 kabul; 1950 yürürlük",
+      "description": "Haklar, eşit yurttaşlık ve çoğul bir toplum için anayasal düzen kurar.",
+      "priority": "Mutlaka oku",
+      "concepts": [
+        "haklar",
+        "kurumlar"
+      ],
+      "academic": [
+        "Hindistan Yasama Bakanlığı · Hindistan Anayasası",
+        "https://legislative.gov.in/constitution-of-india/"
+      ]
+    },
+    {
+      "id": "in-buddhadhamma",
+      "period": "in-10",
+      "category": "Felsefe",
+      "region": "Hint altkıtası",
+      "title": "The Buddha and His Dhamma",
+      "author": "B. R. Ambedkar",
+      "date": "1957, ölümünden sonra",
+      "description": "Budist öğretiyi toplumsal adalet ve etik topluluk açısından yeniden kurar.",
+      "priority": "Mutlaka oku",
+      "concepts": [
+        "Navayāna",
+        "adalet"
+      ],
+      "prerequisites": [
+        "in-dhammacakka",
+        "in-caste"
+      ]
+    },
+    {
+      "id": "in-development",
+      "period": "in-10",
+      "category": "Felsefe",
+      "region": "Hint altkıtası",
+      "title": "Development as Freedom",
+      "author": "Amartya Sen",
+      "date": "1999",
+      "description": "Kalkınmayı insanların gerçek seçenek ve özgürlüklerinin genişlemesiyle değerlendirir.",
+      "priority": "Mutlaka oku",
+      "concepts": [
+        "yapabilirlik",
+        "özgürlük"
+      ]
+    },
+    {
+      "id": "in-gender",
+      "period": "in-10",
+      "category": "Felsefe",
+      "region": "Hint altkıtası",
+      "title": "Seeing Like a Feminist",
+      "author": "Nivedita Menon",
+      "date": "2012",
+      "description": "Aile, hukuk ve yurttaşlık alanında doğal görünen cinsiyet düzenlerini sorgular.",
+      "priority": "Mutlaka oku",
+      "concepts": [
+        "cinsiyet",
+        "yurttaşlık"
+      ],
+      "prerequisites": [
+        "in-stri",
+        "in-ramabai"
+      ]
+    },
+    {
+      "id": "in-midnight",
+      "period": "in-10",
+      "category": "Edebiyat",
+      "region": "Hint altkıtası",
+      "title": "Geceyarısı Çocukları",
+      "author": "Salman Rushdie",
+      "date": "1981",
+      "description": "Bağımsızlık ve ulus tarihini kişisel hafıza ve anlatı aracılığıyla yeniden kurar."
+    },
+    {
+      "id": "in-chandigarh",
+      "period": "in-10",
+      "category": "Mimari",
+      "region": "Hint altkıtası",
+      "title": "Chandigarh Capitol Complex",
+      "author": "Le Corbusier ve ekip",
+      "date": "1950’ler–1960’lar",
+      "description": "Bağımsızlık sonrasının kamu kurumlarını modernist mimariyle temsil eder.",
+      "source": "https://whc.unesco.org/en/list/1321/"
+    },
+    {
+      "id": "in-sitar",
+      "period": "in-10",
+      "category": "Müzik",
+      "region": "Hint altkıtası",
+      "title": "Sitar Concerto No. 1",
+      "author": "Ravi Shankar",
+      "date": "1971",
+      "description": "Hindustani rāga pratiği ile orkestra arasında kurulan müzikal ilişki.",
+      "media": [
+        "Apple Music Classical",
+        "https://classical.music.apple.com/us/album/696845751",
+        null,
+        "Konçerto kaydını aç ↗"
+      ]
+    },
+    {
+      "id": "in-partition",
+      "period": "in-10",
+      "category": "Tarih",
+      "region": "Hint altkıtası",
+      "title": "Bağımsızlık ve Bölünme",
+      "author": "Britanya Hindistanı",
+      "date": "1947",
+      "description": "Hindistan ve Pakistan’ın kuruluşuna kitlesel göç ve şiddet eşlik etti."
+    },
+    {
+      "id": "in-tanjavur-music",
+      "period": "in-5",
+      "category": "Müzik",
+      "region": "Hint altkıtası",
+      "title": "Tamil tapınak ilahisi geleneği",
+      "author": "Ōtuvār geleneği",
+      "date": "Ortaçağ kökeni; yaşayan gelenek",
+      "description": "Tēvāram şiirlerinin tapınak ritüelindeki melodik icrası."
+    },
+    {
+      "id": "in-dhrupad",
+      "period": "in-7",
+      "category": "Müzik",
+      "region": "Hint altkıtası",
+      "title": "Dhrupad",
+      "author": "Kuzey Hindistan klasik icra geleneği",
+      "date": "Erken modern dönem; yaşayan gelenek",
+      "description": "Rāganın ağır açılımını ve ölçülü kompozisyonu birleştiren ses geleneği.",
+      "source": "https://folkways.si.edu/genre/india",
+      "media": [
+        "Smithsonian Folkways",
+        "https://folkways.si.edu/genre/india",
+        null,
+        "Arşivdeki icraları aç ↗"
+      ]
+    },
+    {
+      "id": "in-rabindra",
+      "period": "in-9",
+      "category": "Müzik",
+      "region": "Hint altkıtası",
+      "title": "Rabindra Sangeet",
+      "author": "Rabindranath Tagore",
+      "date": "19. yy sonu–20. yy ilk yarısı",
+      "description": "Bengal şiirini klasik, halk ve diğer müzik biçimleriyle buluşturan şarkılar."
+    },
+    {
+      "id": "in-ekta",
+      "period": "in-9",
+      "category": "Görsel sanatlar",
+      "region": "Hint altkıtası",
+      "title": "Three Girls",
+      "author": "Amrita Sher-Gil",
+      "date": "1935",
+      "description": "Üç figürün dingin duruşu ve renk dağılımı, kırsal yaşamın bireysel deneyimine açılır."
+    }
+  ],
+  "routes": [
+    {
+      "id": "benlik",
+      "label": "Benlik ve Bilinç",
+      "question": "Benlik değişen deneyimden ayrı mıdır?",
+      "records": [
+        "in-brihad",
+        "in-chandogya",
+        "in-anatta",
+        "in-vast",
+        "in-shankara"
+      ]
+    },
+    {
+      "id": "kurtulus",
+      "label": "Kurtuluş ve Etik",
+      "question": "Acı, bağlılık ve zarar vermeme nasıl ele alınır?",
+      "records": [
+        "in-dhammacakka",
+        "in-acaranga",
+        "in-tattva",
+        "in-mmk",
+        "in-shanti",
+        "in-buddhadhamma"
+      ]
+    },
+    {
+      "id": "bilgi",
+      "label": "Bilgi ve Akıl Yürütme",
+      "question": "Geçerli bilgiyi nasıl sınarız?",
+      "records": [
+        "in-nyaya",
+        "in-dharmakirti",
+        "in-vast",
+        "in-gangesha"
+      ]
+    },
+    {
+      "id": "adalet",
+      "label": "Kast, Reform ve Adalet",
+      "question": "Siyasal özgürlük toplumsal eşitliğe nasıl dönüşür?",
+      "records": [
+        "in-gulam",
+        "in-stri",
+        "in-ramabai",
+        "in-hind",
+        "in-caste",
+        "in-constitution",
+        "in-buddhadhamma",
+        "in-development",
+        "in-gender"
+      ]
+    },
+    {
+      "id": "vedanta",
+      "label": "Vedānta Yorumları",
+      "question": "Benlik, dünya ve Brahman arasındaki ilişki nedir?",
+      "records": [
+        "in-brihad",
+        "in-chandogya",
+        "in-gita",
+        "in-shankara",
+        "in-ramanuja",
+        "in-madhva"
+      ]
+    },
+    {
+      "id": "baglilik",
+      "label": "Adanmışlık ve Çeviri",
+      "question": "Dinsel deneyim dil değiştirince ne olur?",
+      "records": [
+        "in-gita",
+        "in-ramanuja",
+        "in-fawaid",
+        "in-guru",
+        "in-majma",
+        "in-sirrakbar"
+      ]
+    },
+    {
+      "id": "estetik",
+      "label": "Estetik Deneyim",
+      "question": "Sahne ve şiir bizi nasıl dönüştürür?",
+      "records": [
+        "in-rigveda",
+        "in-natya",
+        "in-abhinava"
+      ]
+    },
+    {
+      "id": "ulus",
+      "label": "Özyönetim ve Ulus",
+      "question": "Bağımsızlığın kurumsal ve ahlaki temeli nedir?",
+      "records": [
+        "in-artha",
+        "in-ashoka",
+        "in-hind",
+        "in-national",
+        "in-caste",
+        "in-constitution"
+      ]
+    }
+  ],
+  "links": [
+    {
+      "fromId": "in-rigveda",
+      "toId": "in-shatapatha",
+      "type": "yorum",
+      "label": "Vedik kurban dilinin açıklanması",
+      "source": ""
+    },
+    {
+      "fromId": "in-rigveda",
+      "toId": "in-brihad",
+      "type": "gelenek_devami",
+      "label": "Ritüel dilinden benlik ve bilgi tartışmasına",
+      "source": ""
+    },
+    {
+      "fromId": "in-brihad",
+      "toId": "in-chandogya",
+      "type": "karsilastirma",
+      "label": "İki erken Upanişad’da benlik öğretisi",
+      "source": ""
+    },
+    {
+      "fromId": "in-dhammacakka",
+      "toId": "in-anatta",
+      "type": "gelenek_devami",
+      "label": "Erken söylemlerde acı ve benlik çözümlemesi",
+      "source": ""
+    },
+    {
+      "fromId": "in-anatta",
+      "toId": "in-vast",
+      "type": "gelenek_devami",
+      "label": "Zihin ve deneyimin Budist çözümlemeleri",
+      "source": "https://plato.stanford.edu/entries/mind-indian-buddhism/"
+    },
+    {
+      "fromId": "in-acaranga",
+      "toId": "in-tattva",
+      "type": "gelenek_devami",
+      "label": "Caynacı etik geleneğinden sistematik öğretiye",
+      "source": "https://plato.stanford.edu/entries/jaina-philosophy/"
+    },
+    {
+      "fromId": "in-dhammacakka",
+      "toId": "in-mmk",
+      "type": "gelenek_devami",
+      "label": "Orta yolun Madhyamaka’da yeniden ele alınması",
+      "source": "https://plato.stanford.edu/entries/nagarjuna/"
+    },
+    {
+      "fromId": "in-mmk",
+      "toId": "in-vast",
+      "type": "karsilastirma",
+      "label": "Madhyamaka ile Yogācāra’nın farklı sorunları",
+      "source": ""
+    },
+    {
+      "fromId": "in-nyaya",
+      "toId": "in-dharmakirti",
+      "type": "karsilastirma",
+      "label": "Bilgi araçları ve çıkarım üzerine farklı yaklaşımlar",
+      "source": ""
+    },
+    {
+      "fromId": "in-nyaya",
+      "toId": "in-gangesha",
+      "type": "gelenek_devami",
+      "label": "Klasik Nyāya’dan Navya-Nyāya’ya",
+      "source": "https://plato.stanford.edu/entries/early-modern-india/"
+    },
+    {
+      "fromId": "in-natya",
+      "toId": "in-abhinava",
+      "type": "yorum",
+      "label": "Rasa öğretisinin yorumlanması",
+      "source": ""
+    },
+    {
+      "fromId": "in-brihad",
+      "toId": "in-shankara",
+      "type": "yorum",
+      "label": "Upanişadların Advaita okuması",
+      "source": "https://plato.stanford.edu/entries/shankara/"
+    },
+    {
+      "fromId": "in-shankara",
+      "toId": "in-ramanuja",
+      "type": "karsilastirma",
+      "label": "Vedānta’da farklı Brahman ve dünya anlayışları",
+      "source": ""
+    },
+    {
+      "fromId": "in-ramanuja",
+      "toId": "in-madhva",
+      "type": "karsilastirma",
+      "label": "Vedānta yorumlarında birlik ve ayrım",
+      "source": ""
+    },
+    {
+      "fromId": "in-majma",
+      "toId": "in-sirrakbar",
+      "type": "gelenek_devami",
+      "label": "Dârâ Şikûh’un karşılaştırmadan çeviriye uzanan çalışmaları",
+      "source": ""
+    },
+    {
+      "fromId": "in-brihad",
+      "toId": "in-sirrakbar",
+      "type": "yorum",
+      "label": "Upanişadların Farsçaya aktarılması",
+      "source": ""
+    },
+    {
+      "fromId": "in-yoga",
+      "toId": "in-raja",
+      "type": "yorum",
+      "label": "Yoga’nın modern okura yeniden sunulması",
+      "source": ""
+    },
+    {
+      "fromId": "in-gulam",
+      "toId": "in-caste",
+      "type": "kavramsal_gecis",
+      "label": "Kast düzeninin iki farklı tarihsel bağlamda eleştirisi",
+      "source": ""
+    },
+    {
+      "fromId": "in-hind",
+      "toId": "in-caste",
+      "type": "karsilastirma",
+      "label": "Özyönetim ve toplumsal eşitlik üzerine farklı öncelikler",
+      "source": "https://www.jstor.org/stable/j.ctvqsf1jr"
+    },
+    {
+      "fromId": "in-caste",
+      "toId": "in-buddhadhamma",
+      "type": "gelenek_devami",
+      "label": "Eşitliğin Ambedkar’ın Budist düşüncesinde yeniden ele alınması",
+      "source": ""
+    },
+    {
+      "fromId": "in-stri",
+      "toId": "in-gender",
+      "type": "kavramsal_gecis",
+      "label": "Toplumsal cinsiyet düzeninin farklı dönemlerde sorgulanması",
+      "source": ""
+    },
+    {
+      "fromId": "in-constitution",
+      "toId": "in-development",
+      "type": "kavramsal_gecis",
+      "label": "Hukuki eşitlik ve fiilî özgürlüklerin karşılaştırılması",
+      "source": ""
+    }
+  ]
+}
