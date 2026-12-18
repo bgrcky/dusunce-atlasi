@@ -286,6 +286,7 @@
     <div class="nav-row" id="navLayers"></div>
     <div class="nav-row-label">Rotalar</div>
     <div class="nav-row" id="navRoutes"></div>
+    <a href="/hesap.html" class="nav-btn nav-btn-wide account-sync-link">Bulut eşitlemesi</a>
     <div class="nav-row-label">Senkron kodu</div>
     <div class="sync-row">
       <code id="syncCode" class="sync-code" title="Kopyalamak için tıkla">…</code>
@@ -429,6 +430,7 @@ function getSyncCode(){
   return code;
 }
 async function cloudFetch(code){
+  if (localStorage.getItem('atlas-account-owner:west')) return null;
   const res = await fetch(SUPABASE_URL+'/rest/v1/progress?code=eq.'+encodeURIComponent(code)+'&select=data', {
     headers: { 'apikey': SUPABASE_KEY, 'Authorization': 'Bearer '+SUPABASE_KEY }
   });
@@ -437,6 +439,7 @@ async function cloudFetch(code){
   return rows.length ? rows[0].data : null;
 }
 async function cloudSave(code, data){
+  if (localStorage.getItem('atlas-account-owner:west')) return;
   await fetch(SUPABASE_URL+'/rest/v1/progress', {
     method:'POST',
     headers:{ 'apikey':SUPABASE_KEY, 'Authorization':'Bearer '+SUPABASE_KEY, 'Content-Type':'application/json', 'Prefer':'resolution=merge-duplicates' },
@@ -604,7 +607,7 @@ function renderDashboard(){
   overlay.className = 'modal-overlay';
   overlay.innerHTML = '<div class="modal-box wide">'+
     '<h3>İlerlemem</h3>'+
-    '<div class="modal-sub">Senkron kodu: '+syncCode+'</div>'+
+    (localStorage.getItem('atlas-account-owner:west') ? '' : '<div class="modal-sub">Senkron kodu: '+syncCode+'</div>')+
     '<div class="dash-stat-row">'+
       '<div class="dash-stat"><div class="num">'+pct+'%</div><div class="lbl">Genel</div></div>'+
       '<div class="dash-stat"><div class="num">'+readAll+'</div><div class="lbl">Okunan</div></div>'+
@@ -991,6 +994,18 @@ document.getElementById('dashboardBtn').addEventListener('click', renderDashboar
 (function(){
   const codeEl = document.getElementById('syncCode');
   const statusEl = document.getElementById('syncStatus');
+  const accountLink = document.querySelector('.account-sync-link');
+  const atlasPaths = { '/atlas-v2/': 'far-east', '/hindistan/': 'india', '/ortadogu/': 'middle-east' };
+  const accountAtlas = atlasPaths[location.pathname] || 'west';
+  accountLink.href += '?atlas=' + accountAtlas;
+  if (accountAtlas === 'west' && localStorage.getItem('atlas-account-owner:west')) {
+    const syncRow = codeEl.closest('.sync-row');
+    syncRow.previousElementSibling.hidden = true;
+    syncRow.style.display = 'none';
+    document.getElementById('syncRestore').style.display = 'none';
+    statusEl.hidden = true;
+    return;
+  }
   codeEl.textContent = syncCode;
   document.getElementById('syncCopy').addEventListener('click', ()=>{
     navigator.clipboard.writeText(syncCode).then(()=>{ statusEl.textContent = 'Kopyalandı ✓'; setTimeout(()=>statusEl.textContent='',1800); });
