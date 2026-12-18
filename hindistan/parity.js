@@ -22,7 +22,7 @@
     nedenOnemli: [record.author, record.date].filter(Boolean).join(' · '),
     fikirler: record.concepts || [],
     priorKeys: (record.prerequisites || []).map(id => key(records.get(id))),
-    academic: record.academic
+    academic: record.academic || (/^https:\/\//i.test(record.source || '') ? ['Eser kaynağını aç', record.source] : undefined)
   }]));
   const links = map.links.map(link => [
     key(records.get(link.fromId)), key(records.get(link.toId)), link.label, link.type, null, link.source
