@@ -1,160 +1,144 @@
-import { atlasRegions, createSupabaseProgressTransport, syncAtlasProgress } from './account-progress.mjs';
+import { atlasRegions, syncAtlasProgress } from './account-progress.mjs';
 
-const projectUrl = "https://vtyaktxbcudjopbankdj.supabase.co";
-const publishableKey = "sb_publishable_N8PhQal2eSK742Q5s2ARJQ_YgnS96HO";
-
+const projectUrl = 'https://vtyaktxbcudjopbankdj.supabase.co';
+const publishableKey = 'sb_publishable_N8PhQal2eSK742Q5s2ARJQ_YgnS96HO';
 const byId = id => document.getElementById(id);
 const status = byId('status');
-const atlasPicker = byId('atlas');
-const atlasLink = byId('atlas-link');
-const requestForm = byId('request-code');
-const verifyForm = byId('verify-code');
+const picker = byId('atlas');
+const input = byId('sync-code');
 const controls = byId('sync-controls');
 const resolutionPanel = byId('resolution');
 const sectionNames = { read: 'Okuma durumu', notes: 'Not', goal: 'Hedef', dates: 'Okuma tarihi' };
-let pendingEmail = '';
+const storageKey = 'atlas-unified-sync-code';
+const hex = bytes => Array.from(bytes, n => n.toString(16).padStart(2, '0')).join('');
+let code = localStorage.getItem(storageKey) ?? '';
 let conflict;
 let busy = false;
-let client;
-let makeClient;
 
-for (const [value, region] of Object.entries(atlasRegions)) atlasPicker.add(new Option(region.label, value));
-const requestedAtlas = new URLSearchParams(location.search).get('atlas');
-atlasPicker.value = Object.hasOwn(atlasRegions, requestedAtlas) ? requestedAtlas : 'west';
+for (const [id, region] of Object.entries(atlasRegions)) picker.add(new Option(region.label, id));
+const requested = new URLSearchParams(location.search).get('atlas');
+picker.value = Object.hasOwn(atlasRegions, requested) ? requested : 'west';
+
+function clearConflict() {
+  conflict = undefined;
+  resolutionPanel.hidden = true;
+}
 
 function updateRegion() {
-  const region = atlasRegions[atlasPicker.value];
-  atlasLink.href = region.path;
-  atlasLink.textContent = region.label + ' Atlası’na dön';
-  resolutionPanel.hidden = true;
-  conflict = undefined;
+  const region = atlasRegions[picker.value];
+  byId('atlas-link').href = region.path;
+  byId('atlas-link').textContent = region.label + ' Atlası’na dön';
+  clearConflict();
 }
 updateRegion();
-atlasPicker.addEventListener('change', () => {
-  updateRegion();
-  status.textContent = '';
-});
+picker.onchange = () => { updateRegion(); status.textContent = ''; };
 
-function showAccount(user) {
-  requestForm.hidden = Boolean(user);
-  verifyForm.hidden = true;
-  controls.hidden = !user;
-  byId('account').textContent = user?.email ?? '';
-  resolutionPanel.hidden = true;
-  conflict = undefined;
+function setCode(value) {
+  code = value;
+  input.value = value;
+  controls.hidden = !value;
+  clearConflict();
+}
+setCode(code);
+status.textContent = code ? 'Senkron kodu bu cihazda kayıtlı.' : '';
+
+async function rpc(name, body) {
+  const response = await fetch(projectUrl + '/rest/v1/rpc/' + name, {
+    method: 'POST',
+    headers: { apikey: publishableKey, 'Content-Type': 'application/json' },
+    body: JSON.stringify(body),
+    cache: 'no-store'
+  });
+  if (!response.ok) throw new Error('Bulut bağlantısı kurulamadı.');
+  return (await response.json())[0] ?? null;
 }
 
-async function run(action, errorMessage) {
-  if (busy) return;
+function transportFor(secret) {
+  const save = (atlas, version, data) => rpc('save_atlas_code_progress', {
+    p_code: secret, p_atlas: atlas, p_expected_version: version, p_data: data
+  });
+  return {
+    read: atlas => rpc('read_atlas_code_progress', {p_code: secret, p_atlas: atlas}),
+    create: (atlas, data) => save(atlas, 0, data),
+    update: save
+  };
+}
+
+async function synchronize(choice) {
+  if (busy || !code) return;
   busy = true;
   const interactive = [...document.querySelectorAll('button, input, select')];
-  for (const element of interactive) element.disabled = true;
+  interactive.forEach(element => { element.disabled = true; });
+  const decision = conflict ? { ...conflict, choice } : undefined;
+  resolutionPanel.hidden = true;
+  status.textContent = 'Eşitleniyor…';
   try {
-    await action();
+    const atlas = picker.value;
+    const fingerprint = hex(new Uint8Array(await crypto.subtle.digest('SHA-256', new TextEncoder().encode(code))));
+    const options = { atlas, accountId: fingerprint, storage: localStorage,
+      transport: transportFor(code), resolution: decision };
+    const run = () => syncAtlasProgress(options);
+    const result = navigator.locks ? await navigator.locks.request('atlas-account-sync:' + atlas, run) : await run();
+    if (result.status === 'conflict') {
+      conflict = result;
+      byId('conflicts').replaceChildren(...result.conflicts.map(({section,key}) => {
+        const row = document.createElement('li');
+        row.textContent = sectionNames[section] + (section === 'goal' ? '' : ' · ' + key);
+        return row;
+      }));
+      resolutionPanel.hidden = false;
+      status.textContent = 'Çakışan kayıt sayısı: ' + result.conflicts.length;
+      return;
+    }
+    clearConflict();
+    status.textContent = {
+      synced: atlasRegions[atlas].label + ' Atlası eşitlendi.',
+      'different-account': 'Bu atlasın kayıtları başka bir senkron koduna bağlı. Önceki kodu gir.',
+      'local-changed': 'Bu cihazdaki kayıtlar değişti. Yeniden eşitle.',
+      'cloud-changed': 'Bulut kaydı değişti. Yeniden eşitle.'
+    }[result.status];
   } catch {
-    status.textContent = errorMessage;
+    status.textContent = 'Eşitleme tamamlanamadı. Bağlantıyı kontrol edip tekrar dene.';
   } finally {
-    for (const element of interactive) element.disabled = false;
+    interactive.forEach(element => { element.disabled = false; });
     busy = false;
   }
 }
 
-async function synchronize(choice) {
-  const atlas = atlasPicker.value;
-  const decision = conflict ? { ...conflict, choice } : undefined;
-  resolutionPanel.hidden = true;
-  status.textContent = 'Eşitleniyor…';
-  const { data: sessionData, error: sessionError } = await client.auth.getSession();
-  if (sessionError) throw sessionError;
-  const token = sessionData.session?.access_token;
-  if (!token) {
-    showAccount(null);
-    status.textContent = 'Devam etmek için yeniden giriş yap.';
+byId('code-form').onsubmit = event => {
+  event.preventDefault();
+  const value = input.value.trim().toLowerCase();
+  if (!/^[0-9a-f]{64}$/.test(value)) {
+    status.textContent = '64 karakterli senkron kodunu gir veya yeni bir kod oluştur.';
     return;
   }
-  const { data: userData, error } = await client.auth.getUser(token);
-  if (error) throw error;
-
-  // Every database call in this operation uses the same verified session.
-  const database = makeClient(projectUrl, publishableKey, { accessToken: async () => token });
-  const options = {
-    atlas,
-    accountId: userData.user.id,
-    storage: localStorage,
-    transport: createSupabaseProgressTransport(database),
-    resolution: decision
-  };
-  const result = navigator.locks
-    ? await navigator.locks.request('atlas-account-sync:' + atlas, () => syncAtlasProgress(options))
-    : await syncAtlasProgress(options);
-  if (result.status === 'conflict') {
-    conflict = result;
-    const rows = result.conflicts.map(({section, key}) => {
-      const row = document.createElement('li');
-      row.textContent = sectionNames[section] + (section === 'goal' ? '' : ' · ' + key);
-      return row;
-    });
-    byId('conflicts').replaceChildren(...rows);
-    status.textContent = 'Çakışan kayıt sayısı: ' + rows.length;
-    resolutionPanel.hidden = false;
+  localStorage.setItem(storageKey, value);
+  setCode(value);
+  status.textContent = 'Kod kayıtlı. Atlası seçip Şimdi eşitle’ye bas.';
+};
+byId('generate-code').onclick = () => {
+  if (code) {
+    status.textContent = 'Yeni kod oluşturmak için önce bu cihazdaki kodu unut.';
     return;
   }
-  conflict = undefined;
-  status.textContent = {
-    synced: atlasRegions[atlas].label + ' Atlası eşitlendi.',
-    'different-account': 'Bu tarayıcıdaki atlas kayıtları başka bir hesaba bağlı.',
-    'local-changed': 'Bu cihazdaki kayıtlar eşitleme sırasında değişti. Yeniden eşitle.',
-    'cloud-changed': 'Bulut kaydı başka bir cihazda değişti. Yeniden eşitle.'
-  }[result.status];
-}
-
-if (projectUrl && publishableKey) {
+  input.value = hex(crypto.getRandomValues(new Uint8Array(32)));
+  status.textContent = 'Kodu kopyalayıp sakla ve Kodu kullan’a bas.';
+};
+byId('copy-code').onclick = async () => {
   try {
-    // Use the browser SDK through a versioned dependency.
-    const sdk = await import('https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.49.4/+esm');
-    makeClient = sdk.createClient;
-    client = makeClient(projectUrl, publishableKey, { auth: { detectSessionInUrl: false } });
-    const { data } = await client.auth.getSession();
-    showAccount(data.session?.user);
-    status.textContent = '';
+    await navigator.clipboard.writeText(input.value);
+    status.textContent = 'Kod kopyalandı. Bu kod kayıtlarına erişim sağlar.';
   } catch {
-    status.textContent = 'Bulut bağlantısı kurulamadı. Sayfayı yenileyip tekrar dene.';
+    input.type = 'text';
+    input.select();
+    status.textContent = 'Seçili kodu kopyala.';
   }
-} else {
-  status.textContent = 'Bulut eşitlemesi bu ortamda henüz etkinleştirilmedi.';
-}
-
-requestForm.addEventListener('submit', event => {
-  event.preventDefault();
-  run(async () => {
-    const email = byId('email').value.trim();
-    const { error } = await client.auth.signInWithOtp({ email, options: { shouldCreateUser: false } });
-    if (error) throw error;
-    pendingEmail = email;
-    verifyForm.hidden = false;
-    status.textContent = 'E-postandaki giriş kodunu yaz.';
-  }, 'Kod gönderilemedi. Adresi kontrol edip tekrar dene.');
-});
-
-verifyForm.addEventListener('submit', event => {
-  event.preventDefault();
-  run(async () => {
-    const { data, error } = await client.auth.verifyOtp({
-      email: pendingEmail, token: byId('token').value.trim(), type: 'email'
-    });
-    if (error) throw error;
-    verifyForm.reset();
-    showAccount(data.user);
-    status.textContent = 'Giriş yapıldı.';
-  }, 'Giriş kodu doğrulanamadı. Kodu kontrol et veya yeni kod iste.');
-});
-
-byId('sync').onclick = () => run(() => synchronize(), 'Eşitleme tamamlanamadı. Bağlantıyı kontrol edip tekrar dene.');
-byId('choose-local').onclick = () => run(() => synchronize('local'), 'Eşitleme tamamlanamadı. Tekrar dene.');
-byId('choose-cloud').onclick = () => run(() => synchronize('cloud'), 'Eşitleme tamamlanamadı. Tekrar dene.');
-byId('sign-out').onclick = () => run(async () => {
-  const { error } = await client.auth.signOut({ scope: 'local' });
-  if (error) throw error;
-  showAccount(null);
-  status.textContent = 'Çıkış yapıldı.';
-}, 'Çıkış yapılamadı. Tekrar dene.');
+};
+byId('sign-out').onclick = () => {
+  localStorage.removeItem(storageKey);
+  setCode('');
+  status.textContent = 'Kod bu cihazdan kaldırıldı. Atlasa tekrar bağlanmak için aynı kodu gir.';
+};
+byId('sync').onclick = () => synchronize();
+byId('choose-local').onclick = () => synchronize('local');
+byId('choose-cloud').onclick = () => synchronize('cloud');
