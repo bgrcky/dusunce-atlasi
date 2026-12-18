@@ -20,22 +20,19 @@
 <main>
   <a id="atlas-link" href="/">Atlasa dön</a>
   <h1>Bulut eşitlemesi</h1>
-  <form id="request-code" hidden>
-    <label for="email">E-posta adresi</label>
-    <input id="email" type="email" autocomplete="email" required>
-    <button type="submit">Giriş kodu iste</button>
-  </form>
-  <form id="verify-code" hidden>
-    <label for="token">E-postadaki kod</label>
-    <input id="token" inputmode="numeric" autocomplete="one-time-code" pattern="[0-9]+" required>
-    <button type="submit">Giriş yap</button>
+  <form id="code-form">
+    <p>İlk cihazda yeni bir kod oluştur. Diğer cihazlarda aynı kodu gir.</p>
+    <label for="sync-code">Senkron kodu</label>
+    <input id="sync-code" type="password" autocomplete="off" spellcheck="false" size="34" required>
+    <button id="generate-code" type="button">Yeni kod oluştur</button>
+    <button id="copy-code" type="button">Kodu kopyala</button>
+    <button type="submit">Kodu kullan</button>
   </form>
   <section id="sync-controls" hidden>
-    <p id="account"></p>
     <label for="atlas">Eşitlenecek atlas</label>
     <select id="atlas"></select>
     <button id="sync" type="button">Şimdi eşitle</button>
-    <button id="sign-out" type="button">Çıkış yap</button>
+    <button id="sign-out" type="button">Bu cihazda kodu unut</button>
     <div id="resolution" hidden>
       <p>Aynı kayıt iki tarafta da değişmiş. Çakışan alanlarda hangi sürümün kullanılacağını seç.</p>
       <ul id="conflicts"></ul>
