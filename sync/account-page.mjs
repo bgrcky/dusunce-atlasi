@@ -1,9 +1,7 @@
 import { atlasRegions, createSupabaseProgressTransport, syncAtlasProgress } from './account-progress.mjs';
 
-// Set these to the selected Supabase project URL and publishable key after
-// the migration and email-code flow have been verified in that project.
-const projectUrl = '';
-const publishableKey = '';
+const projectUrl = "https://vtyaktxbcudjopbankdj.supabase.co";
+const publishableKey = "sb_publishable_N8PhQal2eSK742Q5s2ARJQ_YgnS96HO";
 
 const byId = id => document.getElementById(id);
 const status = byId('status');
