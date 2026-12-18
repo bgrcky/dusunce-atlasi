@@ -60,32 +60,6 @@ export function mergeProgress(local, cloud, base = emptySnapshot(), choice) {
   return { data, conflicts };
 }
 
-export function createSupabaseProgressTransport(client) {
-  const table = () => client.from('atlas_account_progress');
-  return {
-    async read(atlas) {
-      const { data, error } = await table().select('version,data').eq('atlas', atlas).maybeSingle();
-      if (error) throw error;
-      return data;
-    },
-    async create(atlas, snapshot) {
-      const { data, error } = await table().insert({ atlas, data: snapshot }).select('version,data').single();
-      if (error?.code === '23505') return null;
-      if (error) throw error;
-      return data;
-    },
-    async update(atlas, version, snapshot) {
-      const { data, error } = await client.rpc('save_atlas_account_progress', {
-        p_atlas: atlas,
-        p_expected_version: version,
-        p_data: snapshot
-      }).maybeSingle();
-      if (error) throw error;
-      return data;
-    }
-  };
-}
-
 function commitLocal(storage, changes) {
   const previous = changes.map(([key]) => [key, storage.getItem(key)]);
   try {
