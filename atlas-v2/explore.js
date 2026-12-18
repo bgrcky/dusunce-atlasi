@@ -5,7 +5,6 @@ const seokguram = ['UNESCO Dünya Mirası', 'https://whc.unesco.org/en/list/736'
 const heritage = id => ['UNESCO Dünya Mirası', 'https://whc.unesco.org/en/list/' + id];
 const kyoto = heritage('688/maps');
 const koguryo = heritage('1091');
-const songLandscapes = ['National Palace Museum', 'https://www.npm.gov.tw/Exhibition-Content.aspx?l=2&sno=04011674'];
 const tangeArchive = ['Japonya Ulusal Modern Mimarlık Arşivi', 'https://www.bunka.go.jp/nama/global/eng/archivalcollections/tange/index.html?menu=3-8'];
 const media = {
   'fe-cn-bianzhong': ["Smithsonian · National Museum of Asian Art", "https://collections.si.edu/search/detail/edanmdm%3Afsg_S1987.7", null, "Bronz çan örneğini incele ↗"],
@@ -34,11 +33,11 @@ const media = {
   'fe-add-2-356': ["Hunan İl Müzesi · Google Arts & Culture", "https://artsandculture.google.com/asset/figure-with-dragon-and-phoenix-unknown/rwGuei3g7DFIkA?hl=en"],
   'fe-add-2-357': ["Hubei İl Müzesi", "https://www.hbww.org.cn/lacquerware/index.html", null, "Müzenin lake koleksiyonunu incele ↗"],
   'fe-add-2-358': ["Tokyo Ulusal Müzesi · Cultural Properties Center", "https://cpcp.nich.go.jp/modules/r_db/index.php?controller=dtl&id=45&lang=en&t=db_hukusei"],
-  'fe-add-3-360': ["Smarthistory", "https://smarthistory.org/tomb-of-lady-dai"],
+  'fe-add-3-360': ["Smarthistory", "https://smarthistory.org/funeral-banner-of-lady-dai-xin-zhui/"],
   'fe-add-3-361': ["China Central Television", "https://english.cctv.cn/2025/07/16/ARTIEDxXtqrmPbKZeIVFG8Ts250716.shtml"],
   'fe-add-3-362': ["Museum of Fine Arts, Houston", "https://emuseum.mfah.org/objects/136635/visit", null, "Kabartmanın kâğıt baskısını incele ↗"],
   'fe-add-5-366': ["AMICA · Museum of Fine Arts, Boston", "https://amica.davidrumsey.com/amico1033128-17069.html"],
-  'fe-add-5-369': ["Hōryū-ji Tapınağı", "https://horyuji.or.jp/en/garan/kondo/detail/"],
+  'fe-add-5-369': ["Hōryū-ji Tapınağı", "https://www.horyuji.or.jp/en/garan/kondo/detail/"],
   'fe-add-6-373': ["Pekin Saray Müzesi", "https://www.dpm.org.cn/collection/paint/228226.html"],
   'fe-add-6-375': ["Asian Art Museum", "https://exhibitions.asianart.org/exhibitions/the-heart-of-zen/"],
   'fe-add-7-378': ["Google Arts & Culture", "https://artsandculture.google.com/asset/lofty-mount-lu-0184/dAE_is42nypNoQ"],
@@ -64,12 +63,12 @@ const media = {
   'fe-add-8-290': ['Japonya İmparatorluk Sarayı Ajansı', 'https://kyoto-gosho.kunaicho.go.jp/en/katsura-rikyu/visit'],
   'fe-add-9-293': ['Japonya Ulusal Turizm Kurumu', 'https://faq.japan-travel.jnto.go.jp/en/spot/1710/'],
   'fe-add-9-294': ['Japonya Ulusal Turizm Kurumu', 'https://www.japan.travel/en/spot/1666/'],
-  'fe-add-9-295': ['Vietnam Tourism', 'https://www.vietnamtourism.com/en/hanoi-opera-house-tours-tickets-and-how-to-see-a-performance'],
-  'fe-add-9-296': ['Nanjing Belediyesi · Zhongshan Mountain National Park', 'https://zschina.nanjing.gov.cn/international/english_370/'],
+  'fe-add-9-295': ['Visit Hanoi · Hanoi Belediyesi', 'https://visithanoi.hanoi.gov.vn/hanoi-heritage/hanoi-opera-house-a-symbol-of-the-capitals-architecture-culture-and-art'],
+  'fe-add-9-296': ['Nanjing Belediyesi · Zhongshan Mountain National Park', 'https://zschina.nanjing.gov.cn/lyzx/202506/t20250623_5591074.html'],
   'fe-add-10-297': tangeArchive,
   'fe-add-10-298': tangeArchive,
   'fe-add-10-299': ['Pritzker Mimarlık Ödülü', 'https://www.pritzkerprize.com/laureates/1995'],
-  'fe-add-10-300': ['Sendai Mediatheque', 'https://smt.jp/en/floor.html'],
+  'fe-add-10-300': ['MoMA · Toyo Ito mimari maketi', 'https://www.moma.org/collection/works/1034', null, 'Mimari maketi incele ↗'],
   'fe-add-10-301': ['Pritzker Mimarlık Ödülü', 'https://www.pritzkerprize.com/sites/default/files/file_fields/field_files_inline/2012_essay.pdf#page=1'],
   'fe-add-10-303': ['ArchDaily · VTN Architects', 'https://www.archdaily.com/518304/house-for-trees-vo-trong-nghia-architects'],
   'fe-cn-houmuwu': ['Çin Ulusal Müzesi', 'https://en.chnmuseum.cn/collections_577/collection_highlights_608/artifacts_handed___down_from_ancient_times_612/201911/t20191121_172579.html'],
@@ -77,7 +76,7 @@ const media = {
   'fe-jp-dogu': ['The Metropolitan Museum of Art', 'https://www.metmuseum.org/art/collection/search/45533',
     'https://collectionapi.metmuseum.org/api/collection/v1/iiif/45533/1348485/main-image'],
   'fe-vn-ngoclu': ['Vietnam Ulusal Tarih Müzesi', 'https://vnmh.com.vn/en/Articles/1004/13749/the-ngoc-lu-drum-lsb-5722.html'],
-  'fe-add-4-364': ['Smithsonian · National Museum of Asian Art', 'https://asia.si.edu/explore-art-culture/collections/search/edanmdm%3Afsg_F1914.53/'],
+  'fe-add-4-364': ['Smithsonian · National Museum of Asian Art', 'https://asia.si.edu/education/educator-resources/teaching-china-with-the-smithsonian/explore-by-object/nymph-of-the-luo-river/'],
   'fe-add-6-374': ['National Palace Museum · Google Arts & Culture', 'https://artsandculture.google.com/story/GwUhSlv0zyTfKg?hl=en'],
   'fe-add-6-376': ['Japan Search · National Diet Library', 'https://jpsearch.go.jp/en/gallery/ndl-14J962qEkjE'],
   'fe-add-6-377': ['The Metropolitan Museum of Art', 'https://www.metmuseum.org/art/collection/search/36029',
@@ -113,8 +112,8 @@ const media = {
   'fe-add-8-292': heritage('678'),
   'fe-add-10-302': ['Zaha Hadid Architects', 'https://www.zaha-hadid.com/2019/03/21/dongdaemun-design-plaza-celebrates-its-5th-anniversary/'],
   'fe-add-4-365': koguryo,
-  'fe-add-6-371': songLandscapes,
-  'fe-add-6-372': songLandscapes,
+  'fe-add-6-371': ['National Palace Museum', 'https://digitalarchive.npm.gov.tw/opendata/Pub/DetailEng/14563?dep=P&mode=full'],
+  'fe-add-6-372': ['National Palace Museum', 'https://digitalarchive.npm.gov.tw/Collection/Detail?dep=P&id=47'],
   'fe-add-8-387': ['The Metropolitan Museum of Art', 'https://www.metmuseum.org/art/collection/search/55736',
     'https://collectionapi.metmuseum.org/api/collection/v1/iiif/55736/140201/main-image'],
   'fe-add-8-390': ['UNESCO Somut Olmayan Kültürel Miras', 'https://ich.unesco.org/en/USL/craft-of-making-ong-h-folk-woodblock-printings-01737'],

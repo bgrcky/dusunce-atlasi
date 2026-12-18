@@ -1342,12 +1342,12 @@
       "author": "Kuzey Hindistan klasik icra geleneği",
       "date": "Erken modern dönem; yaşayan gelenek",
       "description": "Rāganın ağır açılımını ve ölçülü kompozisyonu birleştiren ses geleneği.",
-      "source": "https://folkways.si.edu/genre/india",
+      "source": "https://folkways.si.edu/nirmalya-dey/dhrupad/india-world/music/album/smithsonian",
       "media": [
         "Smithsonian Folkways",
-        "https://folkways.si.edu/genre/india",
+        "https://folkways.si.edu/nirmalya-dey/dhrupad/india-world/music/album/smithsonian",
         null,
-        "Arşivdeki icraları aç ↗"
+        "Nirmalya Dey’in Dhrupad albümünü aç ↗"
       ]
     },
     {
@@ -2056,7 +2056,7 @@
       "author": "Sawai Pratap Singh ve Lal Chand Ustad",
       "date": "1799",
       "description": "Dar açıklıklı cephe, sokağa bakışı ve hava dolaşımını birlikte düzenler.",
-      "source": "https://whc.unesco.org/en/list/1605/"
+      "source": "https://www.tourism.rajasthan.gov.in/hawa-mahal.html"
     },
     {
       "id": "in-coverage-a-kolkata-government-house",
@@ -2228,7 +2228,8 @@
       "title": "Godān",
       "author": "Premchand",
       "date": "1936",
-      "description": "Borç, toprak ve aile yükümlülükleri bir köylü ailesinin hayatında kesişir."
+      "description": "Borç, toprak ve aile yükümlülükleri bir köylü ailesinin hayatında kesişir.",
+      "source": "https://books.google.com/books/about/The_Gift_of_a_Cow.html?id=Zn-Q0QEACAAJ"
     },
     {
       "id": "in-coverage-a-ahmedabad-mill-owners-association-building",
@@ -2278,7 +2279,8 @@
       "title": "Call of the Valley",
       "author": "Shivkumar Sharma, Hariprasad Chaurasia ve Brij Bhushan Kabra",
       "date": "1967",
-      "description": "Santur, bansuri ve gitarla günün saatlerini izleyen çalgısal albüm."
+      "description": "Santur, bansuri ve gitarla günün saatlerini izleyen çalgısal albüm.",
+      "source": "https://music.apple.com/us/album/call-of-the-valley/1789340619"
     },
     {
       "id": "in-coverage-m-shakti-with-john-mclaughlin",
@@ -2298,7 +2300,8 @@
       "title": "Chaiyya Chaiyya",
       "author": "A. R. Rahman, Gulzar, Sukhwinder Singh ve Sapna Awasthi",
       "date": "1998",
-      "description": "Dil Se filmi için bestelenen şarkı, şiirsel söz ile vurmalı ağırlıklı film müziğini birleştirir."
+      "description": "Dil Se filmi için bestelenen şarkı, şiirsel söz ile vurmalı ağırlıklı film müziğini birleştirir.",
+      "source": "https://music.apple.com/us/song/1130322151"
     },
     {
       "id": "in-coverage-m-chants-of-india",
@@ -2318,7 +2321,8 @@
       "title": "Küçük Şeylerin Tanrısı",
       "author": "Arundhati Roy",
       "date": "1997",
-      "description": "Bir ailenin geçmişine dönen roman, çocukluk hafızasını kast ve toplumsal tabularla birlikte işler."
+      "description": "Bir ailenin geçmişine dönen roman, çocukluk hafızasını kast ve toplumsal tabularla birlikte işler.",
+      "source": "https://thebookerprizes.com/the-booker-library/books/the-god-of-small-things"
     }
   ],
   "routes": [

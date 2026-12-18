@@ -1005,7 +1005,7 @@
       "author": "Meşrutiyet hareketi",
       "date": "1905–1911",
       "description": "Meclis ve anayasa, iktidarın sınırları üzerine çatışmanın merkezine yerleşti.",
-      "source": "https://www.iranicaonline.org/articles/constitutional-revolution-vi/"
+      "source": "https://www.iranicaonline.org/articles/constitutional-revolution/"
     },
     {
       "id": "me-dede",
@@ -1257,8 +1257,8 @@
       "date": "1993–1997",
       "description": "Fotoğraf, Farsça yazı ve beden aracılığıyla devrim, bakış ve temsil arasındaki gerilimi kurar.",
       "media": [
-        "MoMA",
-        "https://www.moma.org/artists/8349-shirin-neshat",
+        "The Metropolitan Museum of Art",
+        "https://www.metmuseum.org/art/collection/search/486834",
         null,
         "Kurumun sayfasını incele ↗"
       ]
@@ -1356,7 +1356,8 @@
       "title": "Sinuhe’nin Öyküsü",
       "author": "Anonim Orta Krallık yazarı",
       "date": "MÖ 2. binyıl başları",
-      "description": "Sürgün, yabancı ülkede yükselme ve Mısır’a dönüş üzerinden aidiyet ile krallığı işler."
+      "description": "Sürgün, yabancı ülkede yükselme ve Mısır’a dönüş üzerinden aidiyet ile krallığı işler.",
+      "source": "https://collezionepapiri.museoegizio.it/en-GB/document/640"
     },
     {
       "id": "me-coverage-a-hattusa",
@@ -1420,7 +1421,8 @@
       "title": "Ur akort tableti · UET VII 74",
       "author": "Mezopotamyalı yazıcılar",
       "date": "MÖ 2. binyıl",
-      "description": "Telli çalgıyı farklı dizilere ayarlama işlemlerini listeleyen çivi yazılı belge."
+      "description": "Telli çalgıyı farklı dizilere ayarlama işlemlerini listeleyen çivi yazılı belge.",
+      "source": "https://cdli.earth/artifacts/347039"
     },
     {
       "id": "me-coverage-m-asurbanipal-kabartmalarindaki-elamli-calgicilar",
@@ -2122,7 +2124,8 @@
       "title": "Bibliotheca Alexandrina",
       "author": "Snøhetta ve ortakları",
       "date": "2002",
-      "description": "Eğimli disk ve katmanlı okuma salonu, kütüphaneyi kentin kıyı cephesine açar."
+      "description": "Eğimli disk ve katmanlı okuma salonu, kütüphaneyi kentin kıyı cephesine açar.",
+      "source": "https://www.snohetta.com/projects/bibliotheca-alexandrina"
     },
     {
       "id": "me-coverage-a-louvre-abu-dhabi",
@@ -2132,7 +2135,8 @@
       "title": "Louvre Abu Dhabi",
       "author": "Jean Nouvel",
       "date": "2017",
-      "description": "Geçirgen kubbe, deniz kıyısındaki galeri kümeleri üzerinde ışık ve gölgeyi düzenler."
+      "description": "Geçirgen kubbe, deniz kıyısındaki galeri kümeleri üzerinde ışık ve gölgeyi düzenler.",
+      "source": "https://www.louvreabudhabi.ae/en/about-us/architecture"
     },
     {
       "id": "me-coverage-a-filistin-muzesi",
@@ -2142,7 +2146,8 @@
       "title": "Filistin Müzesi",
       "author": "Heneghan Peng Architects",
       "date": "2016",
-      "description": "Taş teraslar ve kırıklı plan, müze yapısını yamacın tarımsal peyzajına bağlar."
+      "description": "Taş teraslar ve kırıklı plan, müze yapısını yamacın tarımsal peyzajına bağlar.",
+      "source": "https://www.palmuseum.org/en/about/the-building"
     },
     {
       "id": "me-coverage-m-taksim-trio",
@@ -2193,7 +2198,8 @@
       "title": "Hayfa’ya Dönüş",
       "author": "Gassân Kenefânî",
       "date": "1969 civarı",
-      "description": "1948’de kentten ayrılan bir ailenin geri dönüşü hafıza, kimlik ve aidiyeti karşı karşıya getirir."
+      "description": "1948’de kentten ayrılan bir ailenin geri dönüşü hafıza, kimlik ve aidiyeti karşı karşıya getirir.",
+      "source": "https://www.publishersweekly.com/9780894108655"
     }
   ],
   "routes": [
