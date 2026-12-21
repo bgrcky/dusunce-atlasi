@@ -995,6 +995,7 @@ document.getElementById('dashboardBtn').addEventListener('click', renderDashboar
       firstHit.scrollIntoView({behavior:'smooth', block:'center', inline:'center'});
     }
   });
+  if(input.value.trim()) input.dispatchEvent(new Event('input'));
   window.addEventListener('keydown', (e)=>{
     if(e.key==='/' && document.activeElement!==input){ e.preventDefault(); input.focus(); }
     if(e.key==='Escape' && document.activeElement===input){ input.value=''; input.dispatchEvent(new Event('input')); input.blur(); }
