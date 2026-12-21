@@ -234,6 +234,10 @@
   .node.read .t{text-decoration:none}
   .node.read .card-read{color:var(--teal-tx)}
   .node :is(.chk,.note-btn):focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+  .atlas-layer-nav{display:flex;gap:6px;flex-wrap:wrap;margin:0 0 12px}
+  .atlas-layer-nav .nav-btn{min-height:32px;padding:4px 10px}
+  .atlas-layer-nav .nav-btn[aria-pressed="true"]{background:var(--amber-bg);border-color:var(--gold);color:var(--gold)}
+  #m2App .atlas-layer-nav{margin:0 0 8px}
 </style>
 </head>
 <body>
@@ -241,6 +245,7 @@
 <header>
   <h1>Düşünce Atlası — okuma haritası</h1>
   <div class="epigraph">10 dönem · 194 eser · MÖ 5. yüzyıldan günümüze — felsefe, tarih, müzik, mimari ve roman bir arada · <a href="giris.html" class="intro-link">dönemler üzerine →</a></div>
+  <nav class="atlas-layer-nav" id="atlasLayers" aria-label="Atlas katmanları"></nav>
   <div class="search-wrap">
     <svg class="search-icon" viewBox="0 0 24 24" width="13" height="13" fill="none"><circle cx="10.5" cy="10.5" r="6.5" stroke="currentColor" stroke-width="1.6"/><path d="M20 20l-4.5-4.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
     <input type="text" id="searchInput" placeholder="Eser veya yazar ara…" autocomplete="off">
@@ -654,6 +659,9 @@ function renderNode(key, titleTxt, subTxt, pos, tierClass, tagHtml, promptTxt, w
   el.className = 'node '+tierClass+(readState[key]?' read':'');
   el.style.left = pos.x+'px'; el.style.top = pos.y+'px'; el.style.width = pos.w+'px'; el.style.height = pos.h+'px';
   el.dataset.eser = key;
+  if (['tier-Muzik', 'tier-Mimari', 'tier-Roman'].includes(tierClass)) {
+    el.dataset.layerPeriod = (pos.x - LEFT) / (COLW + GAP_X);
+  }
   const wikiHtml = wikiUrl ? '<a href="'+wikiUrl+'" target="_blank" rel="noopener" class="wiki">Wikipedia ↗</a>' : '';
   const ozetHtml = ozetUrl ? '<a href="'+ozetUrl+'" target="_blank" rel="noopener" class="ozet-link">Atlas ↗</a>' : '';
   const nk = nedenKavram[titleTxt];
@@ -858,25 +866,28 @@ romanNumerals.forEach((label,ci)=>{
   });
   navErasEl.appendChild(btn);
 });
-const navLayersEl = document.getElementById('navLayers');
 const layerTargets = [
-  ['Batı', 0],
-  ['Doğu', navDoguY],
-  ['Müzik', navMuzikY],
-  ['Mimari', navMimariY],
-  ['Roman', navRomanY]
+  ['Felsefe', 0, 'philosophy'],
+  ['Müzik', navMuzikY, 'music'],
+  ['Mimari', navMimariY, 'architecture'],
+  ['Edebiyat', navRomanY, 'literature']
 ];
-layerTargets.forEach(([label,y])=>{
+const layerMenus = [document.getElementById('atlasLayers'), document.getElementById('navLayers')];
+function jumpToLayer(y) {
+  const headerBottom = document.querySelector('header').getBoundingClientRect().height;
+  const mapTop = window.scrollY + mapEl.getBoundingClientRect().top;
+  const top = y === 0 ? 0 : mapTop + y * (window.__atlasZoom || 1) - headerBottom - 12;
+  window.scrollTo({top: Math.max(0, top), behavior:'smooth'});
+}
+layerMenus.forEach(menu => layerTargets.forEach(([label, y, key]) => {
   const btn = document.createElement('button');
+  btn.type = 'button';
   btn.className = 'nav-btn nav-btn-wide';
   btn.textContent = label;
-  btn.addEventListener('click', ()=>{
-    const top = fitContent ? window.scrollY + mapEl.getBoundingClientRect().top +
-      y*(window.__atlasZoom || 1)-20 : y-90;
-    window.scrollTo({top: Math.max(0,top), behavior:'smooth'});
-  });
-  navLayersEl.appendChild(btn);
-});
+  btn.dataset.atlasLayer = key;
+  btn.addEventListener('click', () => jumpToLayer(y));
+  menu.appendChild(btn);
+}));
 
 // --- Rotalar (curated reading paths + layer-level highlights) ---
 const ROTALAR = [
