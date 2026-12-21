@@ -37,3 +37,48 @@
     height:42px!important;
   }
 }
+
+/* Navigation and work details share the same desktop gutter. */
+@media (min-width:701px){
+  body{--atlas-side-width:clamp(250px,29vw,370px)}
+  body:has(#navPanel:not(.collapsed),.v5-card.open)>:is(header,.scroll){
+    margin-inline-end:calc(var(--atlas-side-width) + 32px);
+    width:auto!important;
+  }
+  #navPanel:not(.collapsed), body>.v5-card.open{
+    box-sizing:border-box;
+    top:16px!important;
+    right:16px!important;
+    bottom:16px!important;
+    width:var(--atlas-side-width)!important;
+    max-width:none!important;
+  }
+  #navPanel:not(.collapsed) .nav-body{max-height:calc(100dvh - 84px)!important}
+  body>.v5-card.open{
+    height:auto!important;
+    max-height:calc(100dvh - 32px);
+    border:1px solid var(--border);
+    border-radius:6px;
+    overflow-wrap:anywhere;
+  }
+  body:has(>.v5-card.open) #navPanel{visibility:hidden}
+}
+
+body>.v5-card:not(.open){visibility:hidden}
+body>.v5-card::before{display:none!important}
+
+@media (max-width:700px){
+  body>.v5-card.open{
+    height:auto!important;
+    max-height:82dvh;
+    overscroll-behavior:contain;
+    padding-bottom:max(22px,env(safe-area-inset-bottom))!important;
+    overflow-wrap:anywhere;
+  }
+  body>.v5-card.open .v5-close{
+    position:sticky;
+    top:0;
+    float:right;
+    z-index:2;
+  }
+}
