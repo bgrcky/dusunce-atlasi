@@ -271,7 +271,7 @@
   <button id="zoomReset" class="zoom-btn" aria-label="Sıfırla" style="font-size:11px">⤾</button>
 </div>
 <div id="navPanel" class="nav-panel">
-  <button id="navToggle" class="nav-toggle" aria-label="Gezinme panelini aç">
+  <button id="navToggle" class="nav-toggle" aria-label="Gezinme panelini kapat" aria-controls="navBody" aria-expanded="true">
     <svg viewBox="0 0 24 24" width="19" height="19" fill="none">
       <circle cx="12" cy="12" r="9.5" stroke="var(--gold)" stroke-width="1"/>
       <path d="M12 3v2M12 19v2M3 12h2M19 12h2" stroke="var(--gold)" stroke-width="1"/>
@@ -951,8 +951,16 @@ ROTALAR.forEach(route=>{
   btn.addEventListener('click', ()=> applyRoute(route, btn));
   navRoutesEl.appendChild(btn);
 });
-document.getElementById('navToggle').addEventListener('click', ()=>{
-  document.getElementById('navPanel').classList.toggle('collapsed');
+const navPanel = document.getElementById('navPanel');
+const navToggle = document.getElementById('navToggle');
+function setNavigationCollapsed(collapsed){
+  navPanel.classList.toggle('collapsed', collapsed);
+  navToggle.setAttribute('aria-expanded', String(!collapsed));
+  navToggle.setAttribute('aria-label', collapsed ? 'Gezinme panelini aç' : 'Gezinme panelini kapat');
+}
+setNavigationCollapsed(navPanel.classList.contains('collapsed'));
+navToggle.addEventListener('click', () => {
+  setNavigationCollapsed(!navPanel.classList.contains('collapsed'));
 });
 document.getElementById('dashboardBtn').addEventListener('click', renderDashboard);
 
@@ -982,7 +990,10 @@ document.getElementById('dashboardBtn').addEventListener('click', renderDashboar
       if(match){ hitCount++; if(!firstHit) firstHit = n; }
     });
     countEl.textContent = hitCount ? hitCount+' sonuç' : 'sonuç yok';
-    if(firstHit) firstHit.scrollIntoView({behavior:'smooth', block:'center', inline:'center'});
+    if(firstHit) {
+      setNavigationCollapsed(true);
+      firstHit.scrollIntoView({behavior:'smooth', block:'center', inline:'center'});
+    }
   });
   window.addEventListener('keydown', (e)=>{
     if(e.key==='/' && document.activeElement!==input){ e.preventDefault(); input.focus(); }
