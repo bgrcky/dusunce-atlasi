@@ -221,6 +221,19 @@
   .legend-toggle summary::before{content:"▸ ";display:inline-block;transition:transform .15s}
   .legend-toggle[open] summary::before{content:"▾ "}
   .legend-toggle .legend{margin-top:8px}
+  .node{display:flex;flex-direction:column}
+  #map .node .t{font-size:15px;line-height:1.2;font-weight:700}
+  #map .node .s{font:11px/1.25 var(--font-body);margin-top:4px}
+  #map .node .why{font:11px/1.35 var(--font-body);-webkit-line-clamp:2}
+  .node .row2{margin-top:auto;padding-top:5px;gap:9px;flex-shrink:0}
+  .node .card-read{display:inline-flex;gap:3px;align-items:center;white-space:nowrap;cursor:pointer;
+    font:10px/1.2 var(--font-body);color:var(--text-sec)}
+  .node .card-read .chk{margin:0}
+  .node .note-btn{min-width:23px;min-height:20px;padding:0 3px}
+  .node.read{opacity:.78}
+  .node.read .t{text-decoration:none}
+  .node.read .card-read{color:var(--teal-tx)}
+  .node :is(.chk,.note-btn):focus-visible{outline:2px solid var(--gold);outline-offset:2px}
 </style>
 </head>
 <body>
@@ -646,10 +659,10 @@ function renderNode(key, titleTxt, subTxt, pos, tierClass, tagHtml, promptTxt, w
   const nk = nedenKavram[titleTxt];
   const whyHtml = nk ? '<div class="why">'+nk.neden+'</div><div class="kw">'+nk.kw.join(' · ')+'</div>' : '';
   const hasNote = notesState[key] && notesState[key].trim();
-  const noteBtnHtml = '<button class="note-btn'+(hasNote?' has-note':'')+'" title="Not al" data-eser="'+key.replace(/"/g,'&quot;')+'">✎</button>';
+  const noteBtnHtml = '<button class="note-btn'+(hasNote?' has-note':'')+'" title="Not al" aria-label="Not al" data-eser="'+key.replace(/"/g,'&quot;')+'">✎</button>';
   el.innerHTML = '<div class="row1"><div class="titlewrap"><div class="t">'+titleTxt+'</div><div class="s">'+subTxt+'</div></div>'+(tagHtml||'')+'</div>'+
     whyHtml+
-    '<div class="row2"><input type="checkbox" class="chk" '+(readState[key]?'checked':'')+'>'+noteBtnHtml+ozetHtml+wikiHtml+'</div>';
+    '<div class="row2"><label class="card-read"><input type="checkbox" class="chk" '+(readState[key]?'checked':'')+'>Okundu</label>'+noteBtnHtml+ozetHtml+wikiHtml+'</div>';
   const chk = el.querySelector('.chk');
   chk.addEventListener('click', e=>e.stopPropagation());
   chk.addEventListener('change', async ()=>{
