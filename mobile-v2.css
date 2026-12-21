@@ -16,3 +16,18 @@
     cursor: pointer;
   }
 }
+
+@media (max-width:700px){
+  #m2App .m2-book{padding:14px 13px;background:var(--card)}
+  #m2App .m2-book.is-read{opacity:1;border-left-color:var(--teal-bd)}
+  #m2App .m2-book.is-read .m2-book-title{text-decoration:none}
+  #m2App .m2-book-head>div{min-width:0}
+  #m2App .m2-book-title{font-size:18px;overflow-wrap:anywhere}
+  #m2App .m2-author{font:12px/1.35 var(--font-body);margin-top:4px;overflow-wrap:anywhere}
+  #m2App .m2-why{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden}
+  #m2App .m2-actions{border-top:1px solid var(--border);padding-top:8px;gap:8px;flex-wrap:wrap}
+  #m2App .m2-actions button{font:600 12px/1.2 var(--font-body);min-height:36px;padding:6px 8px}
+  #m2App .m2-note{border:0;border-radius:4px;background:transparent;color:var(--text-sec);cursor:pointer}
+  #m2App .m2-check[aria-pressed="true"]{color:var(--teal-tx);border-color:var(--teal-bd)}
+  #m2App .m2-actions button:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+}
