@@ -28,8 +28,10 @@
     @media(max-width:700px){
       .v5-path.route-readable{width:94vw!important;padding:17px 16px 14px!important;max-height:65vh}
       .route-readable h3{font-size:22px!important}
-      .route-readable .route-card{flex-basis:178px;min-height:108px}
-      .route-readable .route-link{flex-basis:120px}
+      .route-readable .route-flow{flex-direction:column;overflow-x:visible}
+      .route-readable .route-card{flex:none;min-height:0}
+      .route-readable .route-link{flex:none;padding:4px 0}
+      .route-readable .route-arrow{transform:rotate(90deg)}
     }
   `;
   document.head.appendChild(style);
