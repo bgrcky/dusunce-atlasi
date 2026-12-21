@@ -237,7 +237,10 @@
   .atlas-layer-nav{display:flex;gap:6px;flex-wrap:wrap;margin:0 0 12px}
   .atlas-layer-nav .nav-btn{min-height:32px;padding:4px 10px}
   .atlas-layer-nav .nav-btn[aria-pressed="true"]{background:var(--amber-bg);border-color:var(--gold);color:var(--gold)}
-  #m2App .atlas-layer-nav{margin:0 0 8px}
+  #m2App .atlas-layer-nav,
+  #m2App .civilizations{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:4px;margin:0 0 8px}
+  #m2App .atlas-layer-nav .nav-btn,
+  #m2App .civilizations a{display:grid;place-items:center;box-sizing:border-box;width:100%;min-width:0;min-height:38px;padding:4px 2px;font-size:clamp(10px,3.4vw,14px);line-height:1.2;text-align:center;white-space:nowrap}
 </style>
 </head>
 <body>
