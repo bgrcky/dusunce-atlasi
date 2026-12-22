@@ -679,6 +679,7 @@ function renderNode(key, titleTxt, subTxt, pos, tierClass, tagHtml, promptTxt, w
   el.className = 'node '+tierClass+(readState[key]?' read':'');
   el.style.left = pos.x+'px'; el.style.top = pos.y+'px'; el.style.width = pos.w+'px'; el.style.height = pos.h+'px';
   el.dataset.eser = key;
+  el.dataset.periodIndex = (pos.x - LEFT) / (COLW + GAP_X);
   if (['tier-Muzik', 'tier-Mimari', 'tier-Roman'].includes(tierClass)) {
     el.dataset.layerPeriod = (pos.x - LEFT) / (COLW + GAP_X);
   }
