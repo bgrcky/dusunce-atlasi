@@ -125,10 +125,40 @@
 };
  const payload=document.getElementById('fe-data');
  const map=payload ? JSON.parse(payload.textContent).map : null;
- const periodArt=map?.periods.map(({id})=>{
-   const entry=regional[id];
-   return entry && [fp(entry[0]),entry[1],commons+'File:'+encodeURIComponent(entry[0])];
- });
+ function commonsArt(entry){
+   if(!entry)return null;
+   const [file,caption]=entry;
+   return [fp(file),caption,commons+'File:'+encodeURIComponent(file)];
+ }
+ const periodArt=map?.periods.map(({id})=>commonsArt(regional[id]));
+ const placeArt={
+   'me-kent':[
+     [/Mısır/u,['Egypt.Saqqara.DjosersPyramid.01.jpg','Sakkara, Mısır · Eski Krallık mirası, Coser Piramidi']]
+   ],
+   'fe-5':[
+     [/Japonya/u,['Horyuji temple near Nara.jpg','Nara, Japonya · Hōryū-ji, erken Japon Budist mimarisi']],
+     [/Kore/u,['Seokgatap.jpg','Gyeongju, Kore · Bulguksa, Birleşik Silla dönemi']]
+   ]
+ };
+ const representativePlaces={
+   'me-kent':/Mezopotamya|Irak/u,'me-vahiy':/İran/u,'me-yorum':/İran|Irak|Mezopotamya/u,
+   'me-tercume':/Irak|Mezopotamya/u,'me-akil':/İran/u,'me-tasavvuf':/Anadolu|Türkiye/u,
+   'me-imparatorluk':/Osmanlı|Anadolu|Türkiye/u,'me-reform':/Osmanlı|Anadolu|Türkiye/u,
+   'me-ulus':/Türkiye|Anadolu/u,'me-elestiri':/Filistin/u
+ };
+ function regionalWorkArt(node,period,index){
+   const title=node.querySelector('.t')?.textContent;
+   const record=map.records.find(work=>work.period===period && work.title===title);
+   if(title==='Ptahhotep’in Öğütleri' && period==='me-kent'){
+     return commonsArt(['Papyrus Prisse 194 1.jpg','Mısır · Prisse Papirüsü’nde Ptahhotep’in Öğütleri']);
+   }
+   const place=record?.region;
+   if(!place)return null;
+   const local=placeArt[period]?.find(([pattern])=>pattern.test(place));
+   if(local)return commonsArt(local[1]);
+   const relevant=representativePlaces[period] ?? (period.startsWith('fe-') ? /Çin/u : /Hindistan|Hint altkıtası|Güney Asya/u);
+   return relevant.test(place) ? periodArt[index] : null;
+ }
  const west=[[fp('Parthenon from west.jpg'),'Atina · Antik Yunan'],[fp('Cicero Denounces Catiline in the Roman Senate by Cesare Maccari - 3.jpg'),'Roma · cumhuriyet ve yurttaşlık'],[fp('Meister von San Vitale in Ravenna 003.jpg'),'Ravenna · inanç ve Orta Çağ'],[fp('A view of Santa Maria del Fiore.jpg'),'Floransa · Rönesans'],[fp('Declaration of the Rights of Man and of the Citizen in 1789.jpg'),'Haklar · devrim ve egemenlik'],[fp('Glass; the interior of a factory with men at work. Engraving Wellcome V0024059EL.jpg'),'Sanayi · emek ve üretim'],[fp('Nietzsche1882.jpg'),'Nietzsche · modernitenin krizi'],[fp('Berlin-1945.jpg'),'1945 · yıkım ve anlam arayışı'],[fp('Daniel Kahneman (3283955327) (cropped).jpg'),'Kahneman · karar ve davranış'],[fp('John Berger-2009 (1).jpg'),'Berger · imge, temsil ve bakış']];
  const east=[[fp('Portrait of Konfucius, 18th century.jpg'),'Konfüçyüs · erdem ve toplumsal düzen'],[fp('Dschuang-Dsi-Schmetterlingstraum-Zhuangzi-Butterfly-Dream.jpg'),'Zhuangzi · doğa, yol ve uyum'],[fp('Gandhara Buddha (tnm).jpeg'),'Buda · benlik, acı ve kurtuluş'],[fp('Maqamat hariri.jpg'),'Bağdat · akıl, vahiy ve tercüme'],[fp('Whirling dervishes in Galata Mawlawi House, 1870.png'),'Tasavvuf · içsel tecrübe'],[fp('Bust of Ibn Khaldun (Casbah of Bejaia, Algeria) (cropped).jpg'),'İbn Haldun · toplum, devlet ve tarih'],[fp('Omoumi Mamalik Mahrousi Shahani. (General map of the protected countries. Ottoman Empire). Istanbul. Matbaa-i Amire. 1312 (IA dr omoumi-mamalik-mahrousi-shahani-general-map-of-the-protected-countries-o-13186000).jpg'),'Matbaa · teknoloji ve modernleşme'],[fp('Rabindranath Tagore in 1909.jpg'),'Tagore · modernlik ve kimlik'],[fp('Edward Said and Daniel Barenboim in Sevilla, 2002 Crop.jpg'),'Said · temsil ve sömürge sonrası düşünce'],[fp('Shanghai skyline from the bund.jpg'),'Çok merkezli dünya · küresel düşünce']];
  function isCompare(){return document.getElementById('compareBtn')?.classList.contains('active')||new URLSearchParams(location.search).get('katman')==='karsilastir'}
@@ -140,7 +170,8 @@
    const {panel,key}=event.detail;
    const node=document.querySelector('#map .node[data-eser="'+CSS.escape(key)+'"]');
    const index=node?.dataset.periodIndex;
-   const image=index===undefined ? null : current()[Number(index)];
+   const period=map?.periods[Number(index)]?.id;
+   const image=period ? regionalWorkArt(node,period,Number(index)) : map ? null : current()[Number(index)];
    if(!image)return;
    const media=document.createElement('div');
    media.className='editorial-detail-media';
@@ -156,7 +187,7 @@
      source.target='_blank';
      source.rel='noopener';
      source.style.color='inherit';
-     source.textContent=image[1];
+     source.textContent=(image===periodArt?.[Number(index)] ? 'Dönemden · ' : '')+image[1];
      source.title='Görsel kaynağı ve lisansı';
      caption.replaceChildren(source);
    }
