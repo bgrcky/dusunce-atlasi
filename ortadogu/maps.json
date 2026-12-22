@@ -2095,6 +2095,26 @@
       "description": "Yalı hayatında aile, arzular ve toplumsal konum arasındaki gerilimleri izleyen roman."
     },
     {
+      "id": "me-shidyaq-leg-over-leg",
+      "period": "me-reform",
+      "category": "Edebiyat",
+      "region": "Lübnan · Paris",
+      "title": "es-Sâk ale’s-sâk",
+      "author": "Ahmed Fâris eş-Şidyâk",
+      "date": "1855",
+      "description": "Yazarın alter egosu Fâriyâk’ın hayatını anlatan eser, Arapçanın ifade imkânlarıyla oynarken dinî otoriteyi ve toplumsal alışkanlıkları hicivle sorgular.",
+      "concepts": [
+        "hiciv",
+        "dil",
+        "toplumsal eleştiri"
+      ],
+      "priority": "Önerilen",
+      "academic": [
+        "NYU Press · Library of Arabic Literature",
+        "https://nyupress.org/9780814729373/leg-over-leg/"
+      ]
+    },
+    {
       "id": "me-coverage-a-ankara-gari",
       "period": "me-ulus",
       "category": "Mimari",
@@ -2300,6 +2320,26 @@
       "date": "1969 civarı",
       "description": "1948’de kentten ayrılan bir ailenin geri dönüşü hafıza, kimlik ve aidiyeti karşı karşıya getirir.",
       "source": "https://www.publishersweekly.com/9780894108655"
+    },
+    {
+      "id": "me-satrapi-persepolis",
+      "period": "me-elestiri",
+      "category": "Edebiyat",
+      "region": "İran · Avusturya",
+      "title": "Persepolis · Çizgi Roman",
+      "author": "Marjane Satrapi",
+      "date": "2000–2003, Fransızca ilk yayım",
+      "description": "Otobiyografik çizgi roman, Satrapi’nin İran Devrimi ve İran-Irak Savaşı sırasında büyümesini, Avusturya’daki gençliğini ve İran’a dönüşünü anlatır. Siyasal dönüşümü aile hayatı, okul ve göç deneyimi üzerinden gösterir.",
+      "concepts": [
+        "İran Devrimi",
+        "göç",
+        "otobiyografi"
+      ],
+      "priority": "Önerilen",
+      "academic": [
+        "Bibliothèque nationale et universitaire de Strasbourg · Persepolis dosyası",
+        "https://www.bnu.fr/sites/default/files/media/2023-03/Dossier%20p%C3%A9dagogique%20ENSEIGNANT_comp.pdf#page=5"
+      ]
     }
   ],
   "routes": [
@@ -2377,6 +2417,7 @@
       "question": "Eğitim reformu bireyi ve kamusal hayatı nasıl değiştirir?",
       "records": [
         "me-tahtawi",
+        "me-shidyaq-leg-over-leg",
         "me-afghani",
         "me-abduh",
         "me-amin",
@@ -2402,7 +2443,8 @@
         "me-ali",
         "me-said",
         "me-arkoun",
-        "me-soroush"
+        "me-soroush",
+        "me-satrapi-persepolis"
       ]
     }
   ],
@@ -2630,6 +2672,20 @@
       "label": "Kenefânî’nin iki anlatısında sınırı geçme, yerinden edilme ve eve dönme deneyimlerini karşılaştır",
       "source": "https://www.encyclopedia.com/arts/culture-magazines/men-sun",
       "type": "karsilastirma"
+    },
+    {
+      "fromId": "me-tahtawi",
+      "toId": "me-shidyaq-leg-over-leg",
+      "type": "karsilastirma",
+      "label": "Paris deneyimini, Tahtâvî’nin gözlemleri ve Şidyâk’ın hicivli anlatısı üzerinden karşılaştır",
+      "source": "https://nyupress.org/9780814729373/leg-over-leg/"
+    },
+    {
+      "fromId": "me-said",
+      "toId": "me-satrapi-persepolis",
+      "type": "karsilastirma",
+      "label": "Bölgeyi kimin anlattığı sorusunu Şarkiyatçılık eleştirisiyle Satrapi’nin kişisel anlatısı üzerinden karşılaştır",
+      "source": "https://www.bnu.fr/sites/default/files/media/2023-03/Dossier%20p%C3%A9dagogique%20ENSEIGNANT_comp.pdf#page=5"
     }
   ],
   "world": [
