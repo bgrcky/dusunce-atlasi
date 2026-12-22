@@ -1674,6 +1674,26 @@
       "description": "Heykel ve kabartmalardaki telli çalgılar bölgenin dolaşan müzik imgelerini gösterir."
     },
     {
+      "id": "in-purananuru",
+      "period": "in-3",
+      "category": "Edebiyat",
+      "region": "Hindistan · Tamil bölgesi",
+      "title": "Puṟanāṉūṟu",
+      "author": "Çeşitli Caṅkam şairleri",
+      "date": "Erken tarihî dönem; şiirlerin ve derlemenin tarihi farklılık gösterir",
+      "description": "Savaş, yas, cömertlik ve hükümdarlık üzerine şiirler, erken Tamil dünyasının kamusal hayatını farklı seslerden anlatır.",
+      "priority": "Önerilen",
+      "concepts": [
+        "Caṅkam",
+        "kamusal şiir",
+        "hükümdarlık"
+      ],
+      "academic": [
+        "Central Institute of Classical Tamil",
+        "https://library.cict.in/pub/cict-bkd-40.html"
+      ]
+    },
+    {
       "id": "in-coverage-a-ajanta-magara-1",
       "period": "in-4",
       "category": "Mimari",
@@ -1777,6 +1797,46 @@
       "description": "Kaṇṇaki’nin adalet arayışı şehir hayatı, ticaret ve sahne sanatlarıyla birlikte anlatılır."
     },
     {
+      "id": "in-tirukkural",
+      "period": "in-4",
+      "category": "Edebiyat",
+      "region": "Hindistan · Tamil bölgesi",
+      "title": "Tirukkuṟaḷ",
+      "author": "Tiruvaḷḷuvar’a atfedilir",
+      "date": "MÖ 3. yy–MS 5. yy arasında tarihlendirilir; tartışmalı",
+      "description": "Kısa beyitler erdemi, toplum ve yönetim hayatını, ayrıca aşkı ele alır. Klasik Tamil ahlak düşüncesine giriş sağlar.",
+      "priority": "Önerilen",
+      "concepts": [
+        "erdem",
+        "yönetim",
+        "aşk"
+      ],
+      "academic": [
+        "Central Institute of Classical Tamil",
+        "https://library.cict.in/pub/cict-bkd-9.html"
+      ]
+    },
+    {
+      "id": "in-padartha",
+      "period": "in-4",
+      "category": "Felsefe",
+      "region": "Hint altkıtası",
+      "title": "Padārthadharmasaṅgraha",
+      "author": "Praśastapāda",
+      "date": "5. yy civarı",
+      "description": "Vaiśeṣika geleneğinde var olanları töz, nitelik, hareket, tümellik, tikellik ve ayrılmaz ilişki olmak üzere altı kategoriyle açıklar.",
+      "priority": "Önerilen",
+      "concepts": [
+        "Vaiśeṣika",
+        "varlık kategorileri",
+        "töz"
+      ],
+      "academic": [
+        "Journal of Indian and Buddhist Studies",
+        "https://www.jstage.jst.go.jp/article/ibk/72/3/72_1157/_article/-char/en"
+      ]
+    },
+    {
       "id": "in-coverage-a-mahabalipuram-kiyi-tapinagi",
       "period": "in-5",
       "category": "Mimari",
@@ -1869,6 +1929,46 @@
       "author": "Āṇṭāḷ",
       "date": "MS 8.–9. yüzyıl civarı, tartışmalı",
       "description": "Otuz ilahi, mevsimlik adanma ritüelini genç kadınların toplu sesiyle kurar."
+    },
+    {
+      "id": "in-tantravarttika",
+      "period": "in-5",
+      "category": "Felsefe",
+      "region": "Hint altkıtası",
+      "title": "Tantravārttika",
+      "author": "Kumārila Bhaṭṭa",
+      "date": "7. yy civarı",
+      "description": "Pūrva Mīmāṃsā geleneğinde Vedik ritüel buyruklarının nasıl yorumlandığını ve dilin uygulamaya nasıl yön verdiğini inceler.",
+      "priority": "Önerilen",
+      "concepts": [
+        "Mīmāṃsā",
+        "yorum",
+        "ritüel"
+      ],
+      "academic": [
+        "Stanford Encyclopedia of Philosophy",
+        "https://plato.stanford.edu/archives/spr2024/entries/kumaarila/"
+      ]
+    },
+    {
+      "id": "in-tattvopaplava",
+      "period": "in-5",
+      "category": "Felsefe",
+      "region": "Hindistan · Güney Hindistan (muhtemel)",
+      "title": "Tattvopaplavasimha",
+      "author": "Jayarāśi Bhaṭṭa",
+      "date": "MS 800–840 civarı",
+      "description": "Algı ve çıkarım gibi bilgi araçlarına getirilen tanımları sınar. Cārvāka geleneğiyle ilişkilendirilen yöntemsel şüpheciliğe bir örnektir.",
+      "priority": "Önerilen",
+      "concepts": [
+        "Cārvāka",
+        "şüphecilik",
+        "pramāṇa"
+      ],
+      "academic": [
+        "Stanford Encyclopedia of Philosophy",
+        "https://plato.stanford.edu/entries/jayaraasi/"
+      ]
     },
     {
       "id": "in-coverage-a-somanathapura-kesava-tapinagi",
@@ -2357,8 +2457,11 @@
       "question": "Geçerli bilgiyi nasıl sınarız?",
       "records": [
         "in-nyaya",
-        "in-dharmakirti",
+        "in-padartha",
         "in-vast",
+        "in-dharmakirti",
+        "in-tantravarttika",
+        "in-tattvopaplava",
         "in-gangesha"
       ]
     },
@@ -2425,6 +2528,16 @@
         "in-national",
         "in-caste",
         "in-constitution"
+      ]
+    },
+    {
+      "id": "tamil-klasikleri",
+      "label": "Tamil Klasikleri",
+      "question": "Şiir ve anlatı kamusal hayatı, erdemi ve adaleti nasıl işler?",
+      "records": [
+        "in-purananuru",
+        "in-tirukkural",
+        "in-coverage-e-cilappatikaram"
       ]
     }
   ],
@@ -2582,6 +2695,34 @@
       "type": "kavramsal_gecis",
       "label": "Hukuki eşitlik ve fiilî özgürlüklerin karşılaştırılması",
       "source": ""
+    },
+    {
+      "fromId": "in-purananuru",
+      "toId": "in-tirukkural",
+      "type": "karsilastirma",
+      "label": "Kamusal şiirde hükümdarlık ve cömertlikten beyitlerde erdem ve yönetim tartışmasına",
+      "source": "https://library.cict.in/pub/cict-bkd-40.html"
+    },
+    {
+      "fromId": "in-nyaya",
+      "toId": "in-padartha",
+      "type": "karsilastirma",
+      "label": "Bilginin araçları ile bilginin konusu olan varlık kategorileri arasında karşılaştırma",
+      "source": "https://plato.stanford.edu/archives/spr2024/entries/language-india/chronology.html"
+    },
+    {
+      "fromId": "in-dharmakirti",
+      "toId": "in-tattvopaplava",
+      "type": "karsilastirma",
+      "label": "Geçerli bilginin ölçütleri ve bu ölçütlere yöneltilen şüpheler",
+      "source": "https://plato.stanford.edu/entries/jayaraasi/"
+    },
+    {
+      "fromId": "in-shatapatha",
+      "toId": "in-tantravarttika",
+      "type": "karsilastirma",
+      "label": "Vedik ritüelin açıklanması ve ritüel buyruklarının yorumlanması",
+      "source": "https://plato.stanford.edu/archives/spr2024/entries/kumaarila/"
     }
   ]
 }
