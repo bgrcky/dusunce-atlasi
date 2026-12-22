@@ -17,7 +17,16 @@
    '<div class="v5-block"><label>Katman</label><div>'+esc(layer)+'</div></div>'+
    (tags.length?'<div class="v5-block"><label>Etiketler</label><div>'+tags.map(x=>'<span class="v5-tag">'+esc(x)+'</span>').join('')+'</div></div>':'');
   panel.classList.add('open');
-  panel.querySelector('.v5-close').onclick=()=>panel.classList.remove('open');
+  panel.setAttribute('aria-hidden','false');
+  panel.scrollTop=0;
+  panel.querySelector('h2').id='atlas-work-title';
+  const close=panel.querySelector('.v5-close');
+  close.setAttribute('aria-label','Eser detayını kapat');
+  close.onclick=()=>{
+   panel.classList.remove('open');
+   panel.setAttribute('aria-hidden','true');
+  };
+  close.focus({preventScroll:true});
   document.dispatchEvent(new CustomEvent('atlas-work-opened',{detail:{panel,key:eser}}));
   return true;
  }
