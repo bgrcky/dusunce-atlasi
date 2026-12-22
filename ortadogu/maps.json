@@ -2370,7 +2370,8 @@
         "me-abd-al-jabbar-mughni",
         "me-maimo",
         "me-soroush"
-      ]
+      ],
+      "showTransitions": true
     },
     {
       "id": "me-kanit",
@@ -2482,8 +2483,8 @@
       "fromId": "me-mishnah",
       "toId": "me-talmud",
       "type": "yorum",
-      "label": "Mişna’nın hükümleri Babil Talmudu’nda tartışılır",
-      "source": ""
+      "label": "Mişna, Babil Talmudu’nun etrafında örgütlendiği temel metindir; sonraki hahamlar Mişna’daki hükümleri tartışır ve yorumlar.",
+      "source": "https://doi.org/10.1093/acrefore/9780199381135.013.9160"
     },
     {
       "fromId": "me-talmud",
@@ -2496,8 +2497,8 @@
       "fromId": "me-quran",
       "toId": "me-risala",
       "type": "yorum",
-      "label": "Vahiy metninden hukuki çıkarımın yöntemine",
-      "source": ""
+      "label": "Şâfiî’nin er-Risâle’si, Kur’an ve sünnetin hukuki hüküm çıkarırken nasıl birlikte okunduğunu açıklar.",
+      "source": "https://nyupress.org/9781479809028/the-epistle-on-legal-theory/"
     },
     {
       "fromId": "me-philo",
@@ -2643,8 +2644,9 @@
       "fromId": "me-saadia",
       "toId": "me-abd-al-jabbar-mughni",
       "type": "karsilastirma",
-      "label": "Arapça kelâmda Yahudi ve Mu‘tezilî düşünürlerin akıl ile inanç arasındaki ilişkiyi nasıl kurduğunu karşılaştır",
-      "source": "https://plato.stanford.edu/entries/saadya/"
+      "label": "Saadia’nın Yahudi inancını akıl yürütmeyle açıklamasını, Kādî Abdülcebbâr’ın Mu‘tezile kelâmında ilâhî adalet ve insan sorumluluğunu temellendirmesiyle karşılaştır.",
+      "source": "https://plato.stanford.edu/entries/saadya/",
+      "contextSource": "https://www.iranicaonline.org/articles/abd-al-jabbar-b-ahmad/"
     },
     {
       "fromId": "me-sina",
@@ -2712,6 +2714,46 @@
       "label": "İbn Rüşd’ün Aristotelesçi savunusunun ardından Sühreverdî’nin İbn Sînâ geleneğini ışık metafiziği ve bilgi anlayışı üzerinden nasıl eleştirdiğine bak.",
       "source": "https://plato.stanford.edu/entries/suhrawardi/",
       "contextSource": "https://doi.org/10.1017/CCOL0521817439.010"
+    },
+    {
+      "fromId": "me-philo",
+      "toId": "me-mishnah",
+      "type": "karsilastirma",
+      "label": "Filon’un yaratılış anlatısını Yunan felsefesinin kavramlarıyla okumasını, Mişna’nın sözlü hukuk geleneğini düzenleme biçimiyle karşılaştır.",
+      "source": "https://plato.stanford.edu/entries/philo/",
+      "contextSource": "https://www.cambridge.org/core/books/abs/cambridge-history-of-judaism/mishnah/82329DB516085375FA61D3C7F42CA902"
+    },
+    {
+      "fromId": "me-talmud",
+      "toId": "me-quran",
+      "type": "karsilastirma",
+      "label": "Babil Talmudu’ndaki haham tartışmalarından Kur’an’a geçerken, iki gelenekte kutsal metin ile onu açıklayan yorumun ilişkisini karşılaştır.",
+      "source": "https://doi.org/10.1093/acrefore/9780199381135.013.9160",
+      "contextSource": "https://doi.org/10.1017/CHO9781139424912.006"
+    },
+    {
+      "fromId": "me-risala",
+      "toId": "me-saadia",
+      "type": "karsilastirma",
+      "label": "Şâfiî’nin hukuki delili nasıl temellendirdiğini, Saadia’nın Yahudi inanç önermelerini akıl yürütmeyle nasıl savunduğuyla karşılaştır.",
+      "source": "https://nyupress.org/9781479809028/the-epistle-on-legal-theory/",
+      "contextSource": "https://plato.stanford.edu/entries/saadya/"
+    },
+    {
+      "fromId": "me-abd-al-jabbar-mughni",
+      "toId": "me-maimo",
+      "type": "karsilastirma",
+      "label": "Kādî Abdülcebbâr’ın kelâmî delillendirmesini, İbn Meymûn’un vahiy dili ile felsefî akıl yürütmeyi bağdaştırma yöntemiyle karşılaştır.",
+      "source": "https://www.iranicaonline.org/articles/abd-al-jabbar-b-ahmad/",
+      "contextSource": "https://plato.stanford.edu/entries/maimonides-islamic/"
+    },
+    {
+      "fromId": "me-maimo",
+      "toId": "me-soroush",
+      "type": "karsilastirma",
+      "label": "İbn Meymûn’un kutsal metnin felsefî yorumuna yaklaşımından, Sürûş’un dinî bilginin başka bilgi alanlarıyla birlikte nasıl değiştiği sorusuna geç.",
+      "source": "https://plato.stanford.edu/entries/maimonides-islamic/",
+      "contextSource": "https://doi.org/10.1177/01914537221101318"
     }
   ],
   "world": [
