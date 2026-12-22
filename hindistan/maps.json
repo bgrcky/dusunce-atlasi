@@ -2240,6 +2240,26 @@
       "description": "Bir saray sanatçısının hayatı üzerinden geç dönem Lucknow’un toplumsal ve kültürel dünyası anlatılır."
     },
     {
+      "id": "in-ghalib-urdu",
+      "period": "in-8",
+      "category": "Edebiyat",
+      "region": "Britanya Hindistanı · Delhi",
+      "title": "Gazeller ve Mektuplar",
+      "author": "Mirza Esedullah Han Gālib",
+      "date": "19. yy",
+      "description": "Urdu gazelleri arzu, kayıp ve belirsizliği yoğun imgelerle işler. Mektupları, 1857 sonrasında Delhi’de değişen gündelik hayata kişisel bir bakış sunar.",
+      "priority": "Önerilen",
+      "concepts": [
+        "Urdu gazeli",
+        "mektup",
+        "1857"
+      ],
+      "academic": [
+        "Columbia University Press",
+        "https://cup.columbia.edu/book/ghalib/9780231182072/"
+      ]
+    },
+    {
       "id": "in-coverage-a-victoria-memorial",
       "period": "in-9",
       "category": "Mimari",
@@ -2330,6 +2350,26 @@
       "date": "1936",
       "description": "Borç, toprak ve aile yükümlülükleri bir köylü ailesinin hayatında kesişir.",
       "source": "https://books.google.com/books/about/The_Gift_of_a_Cow.html?id=Zn-Q0QEACAAJ"
+    },
+    {
+      "id": "in-iqbal-bang",
+      "period": "in-9",
+      "category": "Edebiyat",
+      "region": "Britanya Hindistanı · Lahor",
+      "title": "Bāng-e Darā’dan Seçmeler",
+      "author": "Muhammed İkbal",
+      "date": "1924, derlemenin yayımı",
+      "description": "Urdu şiir derlemesinde “Tarāna-e-Hindī” ile “Tarāna-e-Millī”, yurt ve topluluk fikrinin farklı biçimlerini karşılaştırmaya imkân verir.",
+      "priority": "Önerilen",
+      "concepts": [
+        "aidiyet",
+        "yurt",
+        "Urdu şiiri"
+      ],
+      "academic": [
+        "International Iqbal Society",
+        "https://www.iqbal.com.pk/poetical-works/1027-poetical-works/kuliyat-e-iqbal-urdu/bang-e-dra.html"
+      ]
     },
     {
       "id": "in-coverage-a-ahmedabad-mill-owners-association-building",
@@ -2423,6 +2463,26 @@
       "date": "1997",
       "description": "Bir ailenin geçmişine dönen roman, çocukluk hafızasını kast ve toplumsal tabularla birlikte işler.",
       "source": "https://thebookerprizes.com/the-booker-library/books/the-god-of-small-things"
+    },
+    {
+      "id": "in-manto-toba",
+      "period": "in-10",
+      "category": "Edebiyat",
+      "region": "Pakistan · Lahor ve Pencap sınırı",
+      "title": "Toba Tek Singh",
+      "author": "Saadat Hasan Manto",
+      "date": "1950’lerin ilk yarısı",
+      "description": "Bölünme sonrasında bir akıl hastanesindeki insanların Hindistan ile Pakistan arasında değiş tokuş edilmesi, yeni sınırların ev ve aidiyet duygusunu nasıl parçaladığını gösterir.",
+      "priority": "Önerilen",
+      "concepts": [
+        "1947 Bölünmesi",
+        "sınır",
+        "aidiyet"
+      ],
+      "academic": [
+        "Cambridge University Press · Aditi Chandra",
+        "https://doi.org/10.1017/9781009345187.005"
+      ]
     }
   ],
   "routes": [
@@ -2538,6 +2598,16 @@
         "in-purananuru",
         "in-tirukkural",
         "in-coverage-e-cilappatikaram"
+      ]
+    },
+    {
+      "id": "urdu-edebiyati",
+      "label": "Urdu Edebiyatı ve Düşüncesi",
+      "question": "Delhi’nin dönüşümünden 1947 Bölünmesi’ne uzanan süreçte ev ve aidiyet nasıl anlatılır?",
+      "records": [
+        "in-ghalib-urdu",
+        "in-iqbal-bang",
+        "in-manto-toba"
       ]
     }
   ],
@@ -2723,6 +2793,18 @@
       "type": "karsilastirma",
       "label": "Vedik ritüelin açıklanması ve ritüel buyruklarının yorumlanması",
       "source": "https://plato.stanford.edu/archives/spr2024/entries/kumaarila/"
+    },
+    {
+      "fromId": "in-ghalib-urdu",
+      "toId": "in-iqbal-bang",
+      "type": "karsilastirma",
+      "label": "Gālib’in gazel ve mektuplarındaki kişisel ses ile İkbal’in topluluğa seslenen şiirini karşılaştır"
+    },
+    {
+      "fromId": "in-iqbal-bang",
+      "toId": "in-manto-toba",
+      "type": "karsilastirma",
+      "label": "İkbal’in şiirlerinde yurt ve topluluk fikrinden Manto’nun yeni sınırların yarattığı kopuş anlatısına"
     }
   ]
 }
