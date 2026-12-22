@@ -249,6 +249,11 @@
   .reading-route-list li{flex:0 0 200px;position:relative;min-width:0}
   .reading-route-list li+li::before{content:'→';position:absolute;left:-16px;top:22px;color:var(--gold)}
   .reading-route-stop{width:100%;height:100%;min-height:110px;text-align:left;display:grid;align-content:start;gap:6px;padding:12px;white-space:normal;overflow-wrap:anywhere}
+  .reading-route-with-transitions .reading-route-stop{height:auto}
+  .reading-route-transition{margin-top:10px;padding:9px 10px;border-left:2px solid var(--gold);font:13px/1.45 system-ui,sans-serif}
+  .reading-route-transition strong,.reading-route-transition a{color:var(--gold)}
+  .reading-route-transition p{margin:5px 0}
+  .reading-route-transition a{display:inline-block;margin-right:10px}
   .reading-route-stop strong{font:700 16px/1.25 var(--font-display)}
   .reading-route-stop span{font:11px/1.4 var(--font-mono);color:var(--gold)}
   @media(max-width:700px){
@@ -941,10 +946,11 @@ function focusOnNode(node){
   });
 }
 
-function showReadingRoute(label, nodes){
+function showReadingRoute(label, nodes, transitions = []){
   const dialog = document.getElementById('readingRoute');
   const list = dialog.querySelector('.reading-route-list');
   dialog.querySelector('h2').textContent = label;
+  list.classList.toggle('reading-route-with-transitions', transitions.length > 0);
   list.replaceChildren(...nodes.map((node, index)=>{
     const item = document.createElement('li');
     const stop = document.createElement('button');
@@ -965,6 +971,30 @@ function showReadingRoute(label, nodes){
       node.querySelector('.t').click();
     });
     item.append(stop);
+    const transition = transitions[index];
+    if(transition && index < nodes.length - 1){
+      const note = document.createElement('div');
+      note.className = 'reading-route-transition';
+      const type = document.createElement('strong');
+      type.textContent = {
+        karsilastirma:'Tematik karşılaştırma',
+        elestiri_cevap:'Doğrudan yanıt',
+        dogrudan_etki:'Belgelenmiş etki'
+      }[transition.type] || 'Bağlantı';
+      const description = document.createElement('p');
+      description.textContent = transition.label;
+      note.append(type, description);
+      [transition.source, transition.contextSource].forEach((url, sourceIndex)=>{
+        if(!url) return;
+        const link = document.createElement('a');
+        link.href = url;
+        link.target = '_blank';
+        link.rel = 'noopener';
+        link.textContent = sourceIndex ? 'İkinci kaynak ↗' : 'Kaynak ↗';
+        note.append(link);
+      });
+      item.append(note);
+    }
     return item;
   }));
   dialog.scrollTop = 0;
@@ -1015,7 +1045,7 @@ function applyRoute(route, btn){
     });
   }
   const nodes = keys.map(key=>document.querySelector('.node[data-eser="'+CSS.escape(key)+'"]')).filter(Boolean);
-  if(nodes.length) showReadingRoute(route.label, nodes);
+  if(nodes.length) showReadingRoute(route.label, nodes, nodes.length === keys.length ? route.transitions : undefined);
 }
 
 ROTALAR.forEach(route=>{
