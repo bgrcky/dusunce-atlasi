@@ -1776,6 +1776,26 @@
       ]
     },
     {
+      "id": "me-narek-lamentations",
+      "period": "me-akil",
+      "category": "Edebiyat",
+      "region": "Van Gölü çevresi · Narek",
+      "title": "Ağıtlar Kitabı",
+      "author": "Narekli Grigor",
+      "date": "10. yy sonu–11. yy başı",
+      "description": "Klasik Ermenice dua şiirlerinde şair, kusurlarıyla yüzleşmesini ve bağışlanma umudunu Tanrı’ya yönelen bir iç konuşma olarak anlatır.",
+      "concepts": [
+        "Ermenice dua şiiri",
+        "bağışlanma",
+        "manevi tecrübe"
+      ],
+      "priority": "Önerilen",
+      "academic": [
+        "Library of Congress · Narekli Grigor",
+        "https://www.loc.gov/item/77971104/"
+      ]
+    },
+    {
       "id": "me-coverage-a-bagdat-mustansiriyye-medresesi",
       "period": "me-tasavvuf",
       "category": "Mimari",
@@ -1960,6 +1980,26 @@
       "author": "Fuzûlî",
       "date": "16. yüzyıl",
       "description": "Klasik aşk anlatısı ayrılık ve arayışı Türkçe mesnevi biçiminde yeniden kurar."
+    },
+    {
+      "id": "me-dede-korkut",
+      "period": "me-imparatorluk",
+      "category": "Edebiyat",
+      "region": "Anadolu · Azerbaycan · Oğuz kültür çevresi",
+      "title": "Dede Korkut Kitabı",
+      "author": "Anonim Oğuz anlatı geleneği",
+      "date": "Daha eski sözlü anlatılar; yazıya geçirilmesi 15.–16. yy dolaylarında, tartışmalı",
+      "description": "Oğuz boylarının çatışmaları, aile ilişkileri ve yiğitlik anlayışı şiirle düzyazının iç içe geçtiği hikâyelerle anlatılır. Kopuzlu ozan Dede Korkut, anlatılarda ad verir, öğüt söyler ve dua eder.",
+      "concepts": [
+        "sözlü aktarım",
+        "kopuz",
+        "Oğuz anlatıları"
+      ],
+      "priority": "Önerilen",
+      "academic": [
+        "TDV İslâm Ansiklopedisi · Dede Korkut",
+        "https://islamansiklopedisi.org.tr/dede-korkut"
+      ]
     },
     {
       "id": "me-coverage-a-nuruosmaniye-camii",
@@ -2147,6 +2187,26 @@
       "description": "Anlatıcı, tekrar eden imgeler ve kesintili hatıralar üzerinden yalnızlık ve yabancılaşmayı kurar."
     },
     {
+      "id": "me-kanafani-men-sun",
+      "period": "me-ulus",
+      "category": "Edebiyat",
+      "region": "Filistin · Irak ve Kuveyt sınır hattı",
+      "title": "Güneşteki Adamlar",
+      "author": "Gassan Kenefânî",
+      "date": "1960’ların başı",
+      "description": "Üç Filistinli mülteci iş bulmak umuduyla Irak’tan Kuveyt’e geçmeye çalışır. Yolculuk, yerinden edilmenin, geçim arayışının ve sınırların hayatlarını nasıl belirlediğini gösterir.",
+      "concepts": [
+        "mültecilik",
+        "sınır",
+        "geçim"
+      ],
+      "priority": "Önerilen",
+      "academic": [
+        "World Literature and Its Times · Men in the Sun",
+        "https://www.encyclopedia.com/arts/culture-magazines/men-sun"
+      ]
+    },
+    {
       "id": "me-coverage-a-azadi-kulesi",
       "period": "me-elestiri",
       "category": "Mimari",
@@ -2293,6 +2353,7 @@
       "question": "İnsanın deneyimi bilgiye nasıl dönüşür?",
       "records": [
         "me-gatha",
+        "me-narek-lamentations",
         "me-arabi",
         "me-rumi",
         "me-sadra"
@@ -2548,6 +2609,27 @@
       "type": "karsilastirma",
       "label": "Metafizik ile kelâmın Tanrı ve insanın eylemleri üzerine hangi sorulardan hareket ettiğini karşılaştır",
       "source": "https://www.iranicaonline.org/articles/abd-al-jabbar-b-ahmad/"
+    },
+    {
+      "fromId": "me-narek-lamentations",
+      "toId": "me-rumi",
+      "label": "Dua şiirindeki iç hesaplaşma ile Mesnevî’deki manevi dönüşümü karşılaştır",
+      "source": "https://www.loc.gov/item/77971104/",
+      "type": "karsilastirma"
+    },
+    {
+      "fromId": "me-dede-korkut",
+      "toId": "me-evliya",
+      "label": "Oğuz anlatılarındaki ozanlık ile Seyahatnâme’nin sözlü kültüre dair gözlemlerini karşılaştır",
+      "source": "https://islamansiklopedisi.org.tr/dede-korkut",
+      "type": "karsilastirma"
+    },
+    {
+      "fromId": "me-kanafani-men-sun",
+      "toId": "me-coverage-e-hayfaya-donus",
+      "label": "Kenefânî’nin iki anlatısında sınırı geçme, yerinden edilme ve eve dönme deneyimlerini karşılaştır",
+      "source": "https://www.encyclopedia.com/arts/culture-magazines/men-sun",
+      "type": "karsilastirma"
     }
   ],
   "world": [
