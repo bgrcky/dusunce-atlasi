@@ -2385,7 +2385,8 @@
         "me-rushd",
         "me-suh",
         "me-sadra"
-      ]
+      ],
+      "showTransitions": true
     },
     {
       "id": "me-mistik",
@@ -2531,14 +2532,14 @@
       "toId": "me-ghazali",
       "type": "elestiri_cevap",
       "label": "Gazzâlî, Meşşâî metafiziğin kesinlik iddialarını sınar",
-      "source": ""
+      "source": "https://plato.stanford.edu/entries/al-ghazali/"
     },
     {
       "fromId": "me-ghazali",
       "toId": "me-rushd",
       "type": "elestiri_cevap",
-      "label": "İbn Rüşd, Tutarsızlık’taki itirazlara yanıt verir",
-      "source": ""
+      "label": "İbn Rüşd, Gazzâlî’nin filozoflara yönelttiği itirazlara Tutarsızlığın Tutarsızlığı’nda doğrudan yanıt verir.",
+      "source": "https://plato.stanford.edu/entries/al-ghazali/"
     },
     {
       "fromId": "me-sina",
@@ -2558,7 +2559,7 @@
       "fromId": "me-suh",
       "toId": "me-sadra",
       "type": "dogrudan_etki",
-      "label": "İşrâkî metafiziğin İsfahan geleneğindeki etkisi",
+      "label": "Molla Sadrâ, Sühreverdî’nin İşrâk geleneğinden yararlanır ve varlığın önceliğini savunarak ondan ayrılır.",
       "source": "https://plato.stanford.edu/entries/mulla-sadra/"
     },
     {
@@ -2635,8 +2636,8 @@
       "fromId": "me-kindi",
       "toId": "me-hunayn-galen",
       "type": "karsilastirma",
-      "label": "Arapça felsefe yazımı ile Yunanca metinlerin Süryanice ve Arapçaya taşınmasını aynı dönemin iki pratiği olarak karşılaştır",
-      "source": "https://scholarworks.iu.edu/journals/index.php/tmr/article/view/23312/0"
+      "label": "Kindî’nin Arapça felsefe yazımı ile Huneyn’in Süryanice ve Arapçaya çeviri pratiğini aynı dönemin iki bilgi üretme biçimi olarak karşılaştır.",
+      "source": "https://plato.stanford.edu/entries/arabic-islamic-greek/"
     },
     {
       "fromId": "me-saadia",
@@ -2649,8 +2650,9 @@
       "fromId": "me-sina",
       "toId": "me-abd-al-jabbar-mughni",
       "type": "karsilastirma",
-      "label": "Metafizik ile kelâmın Tanrı ve insanın eylemleri üzerine hangi sorulardan hareket ettiğini karşılaştır",
-      "source": "https://www.iranicaonline.org/articles/abd-al-jabbar-b-ahmad/"
+      "label": "İbn Sînâ’nın zorunlu varlık tartışmasından, Kādî Abdülcebbâr’ın ilâhî adalet ile insanın eylemlerinden sorumlu oluşunu nasıl bağdaştırdığına geç.",
+      "source": "https://plato.stanford.edu/entries/ibn-sina/",
+      "contextSource": "https://www.iranicaonline.org/articles/abd-al-jabbar-b-ahmad/"
     },
     {
       "fromId": "me-narek-lamentations",
@@ -2686,6 +2688,30 @@
       "type": "karsilastirma",
       "label": "Bölgeyi kimin anlattığı sorusunu Şarkiyatçılık eleştirisiyle Satrapi’nin kişisel anlatısı üzerinden karşılaştır",
       "source": "https://www.bnu.fr/sites/default/files/media/2023-03/Dossier%20p%C3%A9dagogique%20ENSEIGNANT_comp.pdf#page=5"
+    },
+    {
+      "fromId": "me-hunayn-galen",
+      "toId": "me-sina",
+      "type": "karsilastirma",
+      "label": "Huneyn’in yazma nüshaları değerlendirirken neye dayandığını, İbn Sînâ’nın metafizik iddialarını nasıl temellendirdiğiyle karşılaştır.",
+      "source": "https://scholarworks.iu.edu/journals/index.php/tmr/article/view/23312/0",
+      "contextSource": "https://plato.stanford.edu/entries/ibn-sina/"
+    },
+    {
+      "fromId": "me-abd-al-jabbar-mughni",
+      "toId": "me-ghazali",
+      "type": "karsilastirma",
+      "label": "Mu‘tezilî kelâmda insanın eylemlerinden sorumlu oluşunu, Gazzâlî’nin ilâhî kudret ve nedensellik tartışmasıyla karşılaştır.",
+      "source": "https://www.iranicaonline.org/articles/abd-al-jabbar-b-ahmad/",
+      "contextSource": "https://plato.stanford.edu/entries/al-ghazali/"
+    },
+    {
+      "fromId": "me-rushd",
+      "toId": "me-suh",
+      "type": "karsilastirma",
+      "label": "İbn Rüşd’ün Aristotelesçi savunusunun ardından Sühreverdî’nin İbn Sînâ geleneğini ışık metafiziği ve bilgi anlayışı üzerinden nasıl eleştirdiğine bak.",
+      "source": "https://plato.stanford.edu/entries/suhrawardi/",
+      "contextSource": "https://doi.org/10.1017/CCOL0521817439.010"
     }
   ],
   "world": [
