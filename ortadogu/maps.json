@@ -1643,6 +1643,26 @@
       "description": "Cimrilik hikâyeleri gündelik hayatı, toplumsal davranışları ve söz oyunlarını bir araya getirir."
     },
     {
+      "id": "me-hunayn-galen",
+      "period": "me-tercume",
+      "category": "Felsefe",
+      "region": "Irak · Abbâsî Bağdat çevresi",
+      "title": "Galen Çevirileri Üzerine Risâle",
+      "author": "Huneyn b. İshak",
+      "date": "9. yy ortası",
+      "description": "Huneyn, Galen’e ait hangi metinlerin Süryaniceye ve Arapçaya çevrildiğini, çevirileri kimin yaptığını ve yazma nüshaların niteliğini kaydeder. Risâle, bir metnin yeni bir okur çevresine nasıl ulaştığını çevirmenin kendi anlatısından izlemeyi sağlar.",
+      "concepts": [
+        "çeviri",
+        "yazma nüshalar",
+        "bilginin aktarımı"
+      ],
+      "priority": "Önerilen",
+      "academic": [
+        "The Medieval Review · John C. Lamoreaux’nun eleştirel yayını üzerine",
+        "https://scholarworks.iu.edu/journals/index.php/tmr/article/view/23312/0"
+      ]
+    },
+    {
       "id": "me-coverage-a-el-ezher-camii",
       "period": "me-akil",
       "category": "Mimari",
@@ -1734,6 +1754,26 @@
       "author": "Fahreddin Es‘ad Gürgânî",
       "date": "11. yüzyıl",
       "description": "Bir aşk ve saray anlatısı, bağlılık ile siyasal yükümlülükler arasındaki gerilimi işler."
+    },
+    {
+      "id": "me-abd-al-jabbar-mughni",
+      "period": "me-akil",
+      "category": "Felsefe",
+      "region": "İran · Rey ve Râmhürmüz",
+      "title": "el-Muğnî · Tevhid ve Adalet",
+      "author": "Kādî Abdülcebbâr",
+      "date": "10. yy sonu–11. yy başı",
+      "description": "Mu‘tezile kelâmının kapsamlı metni, Tanrı’nın birliği ve adaleti ile insanın kendi eylemlerinden sorumlu oluşu arasındaki ilişkiyi tartışır. İnanç önermelerinin akıl yürütmeyle nasıl savunulduğunu görmek için bir okuma durağı sunar.",
+      "concepts": [
+        "Mu‘tezile",
+        "ilâhî adalet",
+        "insan sorumluluğu"
+      ],
+      "priority": "Önerilen",
+      "academic": [
+        "Encyclopaedia Iranica · Kādî Abdülcebbâr",
+        "https://www.iranicaonline.org/articles/abd-al-jabbar-b-ahmad/"
+      ]
     },
     {
       "id": "me-coverage-a-bagdat-mustansiriyye-medresesi",
@@ -2227,6 +2267,7 @@
         "me-quran",
         "me-risala",
         "me-saadia",
+        "me-abd-al-jabbar-mughni",
         "me-maimo",
         "me-soroush"
       ]
@@ -2237,7 +2278,9 @@
       "question": "Bir metafizik iddia hangi koşullarda kanıt sayılır?",
       "records": [
         "me-kindi",
+        "me-hunayn-galen",
         "me-sina",
+        "me-abd-al-jabbar-mughni",
         "me-ghazali",
         "me-rushd",
         "me-suh",
@@ -2484,6 +2527,27 @@
       "type": "karsilastirma",
       "label": "Tematik karşılaştırma: Dinî bilginin tarihsel koşulları",
       "source": ""
+    },
+    {
+      "fromId": "me-kindi",
+      "toId": "me-hunayn-galen",
+      "type": "karsilastirma",
+      "label": "Arapça felsefe yazımı ile Yunanca metinlerin Süryanice ve Arapçaya taşınmasını aynı dönemin iki pratiği olarak karşılaştır",
+      "source": "https://scholarworks.iu.edu/journals/index.php/tmr/article/view/23312/0"
+    },
+    {
+      "fromId": "me-saadia",
+      "toId": "me-abd-al-jabbar-mughni",
+      "type": "karsilastirma",
+      "label": "Arapça kelâmda Yahudi ve Mu‘tezilî düşünürlerin akıl ile inanç arasındaki ilişkiyi nasıl kurduğunu karşılaştır",
+      "source": "https://plato.stanford.edu/entries/saadya/"
+    },
+    {
+      "fromId": "me-sina",
+      "toId": "me-abd-al-jabbar-mughni",
+      "type": "karsilastirma",
+      "label": "Metafizik ile kelâmın Tanrı ve insanın eylemleri üzerine hangi sorulardan hareket ettiğini karşılaştır",
+      "source": "https://www.iranicaonline.org/articles/abd-al-jabbar-b-ahmad/"
     }
   ],
   "world": [
