@@ -2354,7 +2354,8 @@
         "me-farabi",
         "me-khaldun",
         "me-kinal"
-      ]
+      ],
+      "showTransitions": true
     },
     {
       "id": "me-yorum",
@@ -2455,15 +2456,17 @@
       "fromId": "me-ur",
       "toId": "me-hammurabi",
       "type": "gelenek_devami",
-      "label": "Mezopotamya yasa derlemelerinde kralın adalet iddiası",
-      "source": ""
+      "label": "Ur-Nammu ve Hammurabi derlemelerini, Mezopotamya’da hükümdarın adaleti sağlama görevini nasıl yazıya döktüğünü görmek için birlikte oku.",
+      "source": "https://api.pageplace.de/preview/DT0400.9781316997314_A49238981/preview-9781316997314_A49238981.pdf#page=38",
+      "contextSource": "https://www.louvre.fr/en/the-code-of-hammurabi"
     },
     {
       "fromId": "me-hammurabi",
       "toId": "me-amos",
       "type": "karsilastirma",
-      "label": "Tematik karşılaştırma: Adalet hangi otorite adına talep edilir?",
-      "source": ""
+      "label": "Hammurabi’nin adaleti koruyan hükümdar olarak sunduğu portreyi, Amos’un yoksullara yapılan haksızlıklara ve yargıdaki adaletsizliğe itirazıyla karşılaştır.",
+      "source": "https://www.louvre.fr/en/the-code-of-hammurabi",
+      "contextSource": "https://bible.usccb.org/bible/amos/5"
     },
     {
       "fromId": "me-ptah",
@@ -2581,8 +2584,9 @@
       "fromId": "me-farabi",
       "toId": "me-khaldun",
       "type": "karsilastirma",
-      "label": "Tematik karşılaştırma: Şehir ve toplumsal iş birliği",
-      "source": ""
+      "label": "Fârâbî’nin erdemli şehrin nasıl yönetilmesi gerektiği sorusunu, İbn Haldun’un hanedanların dayanışmayla nasıl yükseldiği ve zamanla nasıl zayıfladığına dair açıklamasıyla karşılaştır.",
+      "source": "https://plato.stanford.edu/entries/al-farabi-soc-rel/",
+      "contextSource": "https://plato.stanford.edu/entries/medieval-political/"
     },
     {
       "fromId": "me-khaldun",
@@ -2754,6 +2758,22 @@
       "label": "İbn Meymûn’un kutsal metnin felsefî yorumuna yaklaşımından, Sürûş’un dinî bilginin başka bilgi alanlarıyla birlikte nasıl değiştiği sorusuna geç.",
       "source": "https://plato.stanford.edu/entries/maimonides-islamic/",
       "contextSource": "https://doi.org/10.1177/01914537221101318"
+    },
+    {
+      "fromId": "me-amos",
+      "toId": "me-farabi",
+      "type": "karsilastirma",
+      "label": "Amos’un adaletsiz uygulamalara itirazından, Fârâbî’nin ortak iyiliğe yönelen bir şehrin nasıl kurulacağı sorusuna geç.",
+      "source": "https://bible.usccb.org/bible/amos/5",
+      "contextSource": "https://plato.stanford.edu/entries/al-farabi-soc-rel/"
+    },
+    {
+      "fromId": "me-khaldun",
+      "toId": "me-kinal",
+      "type": "karsilastirma",
+      "label": "İbn Haldun’un devletin toplumsal dayanaklarına ilişkin çözümlemesini, Kınalızâde’nin yönetim ahlakı ve adalet dairesiyle birlikte oku.",
+      "source": "https://plato.stanford.edu/entries/medieval-political/",
+      "contextSource": "https://islamansiklopedisi.org.tr/ahlak-i-alai"
     }
   ],
   "world": [
