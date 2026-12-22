@@ -2400,7 +2400,8 @@
         "me-arabi",
         "me-rumi",
         "me-sadra"
-      ]
+      ],
+      "showTransitions": true
     },
     {
       "id": "me-devlet",
@@ -2577,8 +2578,9 @@
       "fromId": "me-arabi",
       "toId": "me-rumi",
       "type": "karsilastirma",
-      "label": "Tematik karşılaştırma: Manevi bilginin anlatım biçimleri",
-      "source": ""
+      "label": "İbn Arabî’nin peygamberler etrafında kurduğu hikmet anlatımıyla Mevlânâ’nın manevi öğretiyi şiir ve hikâyeler üzerinden aktarmasını karşılaştır.",
+      "source": "https://hurqalya.ucmerced.edu/node/4711",
+      "contextSource": "https://academic.oup.com/book/12688"
     },
     {
       "fromId": "me-farabi",
@@ -2774,6 +2776,30 @@
       "label": "İbn Haldun’un devletin toplumsal dayanaklarına ilişkin çözümlemesini, Kınalızâde’nin yönetim ahlakı ve adalet dairesiyle birlikte oku.",
       "source": "https://plato.stanford.edu/entries/medieval-political/",
       "contextSource": "https://islamansiklopedisi.org.tr/ahlak-i-alai"
+    },
+    {
+      "fromId": "me-gatha",
+      "toId": "me-narek-lamentations",
+      "type": "karsilastirma",
+      "label": "Gathalar’daki Ahura Mazda’ya seslenen ilahilerle Narekli Grigor’un Tanrı’ya yönelen Ermenice dua şiirlerini, ilahî olana hitap biçimleri üzerinden karşılaştır.",
+      "source": "https://www.iranicaonline.org/articles/gathas/",
+      "contextSource": "https://www.loc.gov/item/77971104/"
+    },
+    {
+      "fromId": "me-narek-lamentations",
+      "toId": "me-arabi",
+      "type": "karsilastirma",
+      "label": "Narekli Grigor’un dua ve iç hesaplaşmasından, İbn Arabî’nin peygamberlere atfettiği hikmetler üzerinden insanın ilahî olanla ilişkisini nasıl anlattığına geç.",
+      "source": "https://www.loc.gov/item/77971104/",
+      "contextSource": "https://hurqalya.ucmerced.edu/node/4711"
+    },
+    {
+      "fromId": "me-rumi",
+      "toId": "me-sadra",
+      "type": "karsilastirma",
+      "label": "Mesnevî’de şiirle anlatılan manevi dönüşümü, Molla Sadrâ’nın felsefî araştırmayı dört manevi yolculuk etrafında düzenlemesiyle birlikte oku.",
+      "source": "https://academic.oup.com/book/12688",
+      "contextSource": "https://plato.stanford.edu/entries/mulla-sadra/"
     }
   ],
   "world": [
