@@ -18,6 +18,7 @@
    (tags.length?'<div class="v5-block"><label>Etiketler</label><div>'+tags.map(x=>'<span class="v5-tag">'+esc(x)+'</span>').join('')+'</div></div>':'');
   panel.classList.add('open');
   panel.querySelector('.v5-close').onclick=()=>panel.classList.remove('open');
+  document.dispatchEvent(new CustomEvent('atlas-work-opened',{detail:{panel,key:eser}}));
   return true;
  }
  document.addEventListener('click',e=>{
