@@ -2413,7 +2413,8 @@
         "me-kinal",
         "me-katip",
         "me-tahtawi"
-      ]
+      ],
+      "showTransitions": true
     },
     {
       "id": "me-reform",
@@ -2800,6 +2801,22 @@
       "label": "Mesnevî’de şiirle anlatılan manevi dönüşümü, Molla Sadrâ’nın felsefî araştırmayı dört manevi yolculuk etrafında düzenlemesiyle birlikte oku.",
       "source": "https://academic.oup.com/book/12688",
       "contextSource": "https://plato.stanford.edu/entries/mulla-sadra/"
+    },
+    {
+      "fromId": "me-kinal",
+      "toId": "me-katip",
+      "label": "Kınalızâde’nin adaleti ve yöneticinin görevlerini merkeze alan düzen anlayışını, Kâtib Çelebi’nin dinî ve ilmî anlaşmazlıkları kanıta dayanarak ele alma önerisiyle karşılaştır.",
+      "source": "https://islamansiklopedisi.org.tr/ahlak-i-alai",
+      "contextSource": "https://islamansiklopedisi.org.tr/mizanul-hak",
+      "type": "karsilastirma"
+    },
+    {
+      "fromId": "me-katip",
+      "toId": "me-tahtawi",
+      "label": "Kâtib Çelebi’nin Osmanlı ilim hayatındaki tartışmalara içeriden yönelttiği eleştiriden, Tahtâvî’nin Paris’te eğitim ve toplum hayatına dair gözlemlerine geç.",
+      "source": "https://islamansiklopedisi.org.tr/mizanul-hak",
+      "contextSource": "https://saqibooks.com/books/saqi/an-imam-in-paris/",
+      "type": "karsilastirma"
     }
   ],
   "world": [
