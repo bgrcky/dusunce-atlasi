@@ -2428,7 +2428,8 @@
         "me-amin",
         "me-teha",
         "me-ali"
-      ]
+      ],
+      "showTransitions": true
     },
     {
       "id": "me-beden",
@@ -2437,7 +2438,8 @@
       "records": [
         "me-amin",
         "me-saadawi"
-      ]
+      ],
+      "showTransitions": true
     },
     {
       "id": "me-bakis",
@@ -2450,7 +2452,8 @@
         "me-arkoun",
         "me-soroush",
         "me-satrapi-persepolis"
-      ]
+      ],
+      "showTransitions": true
     }
   ],
   "links": [
@@ -2602,8 +2605,9 @@
       "fromId": "me-afghani",
       "toId": "me-abduh",
       "type": "dogrudan_etki",
-      "label": "Islahat düşüncesi ve entelektüel ortaklık",
-      "source": ""
+      "label": "Efgānî’nin reddiyesini Arapçaya aktaran ve ondan etkilenen Abduh’un, Tevhid Risalesi’nde akıl ile inanç arasındaki ilişkiyi nasıl kurduğuna bak.",
+      "source": "https://oup.silverchair-cdn.com/book-minimal/21273/chapter-minimal/180951524",
+      "contextSource": "https://www.rep.routledge.com/articles/biographical/abduh-muhammad-1849-1905/v-1/sections/faith-and-reason"
     },
     {
       "fromId": "me-rushd",
@@ -2623,22 +2627,25 @@
       "fromId": "me-amin",
       "toId": "me-saadawi",
       "type": "karsilastirma",
-      "label": "Tematik karşılaştırma: Aile, eğitim ve toplumsal cinsiyet",
-      "source": ""
+      "label": "Kāsım Emîn’in eğitim ve aile düzenine odaklanan reform önerileriyle Nevâl es-Sa‘dâvî’nin kadın bedeni ve cinsellik üzerindeki toplumsal otoriteye itirazını karşılaştır.",
+      "source": "https://www.cambridge.org/core/journals/international-journal-of-middle-east-studies/article/other-legacy-of-qasim-amin-the-view-from-1908/C8815B083C949AC1AC9B2C943F1A33E8",
+      "contextSource": "https://www.aljazeera.com/news/2021/3/21/nawal-el-saadawi-egyptian-author-women-rights-icon-dies"
     },
     {
       "fromId": "me-ali",
       "toId": "me-said",
       "type": "karsilastirma",
-      "label": "Tematik karşılaştırma: Modernlik, bağımlılık ve temsil",
-      "source": ""
+      "label": "Âl-i Ahmed’in teknolojik ve kültürel bağımlılık eleştirisinden, Said’in Doğu hakkında bilgi üretme gücünün kimde olduğunu sorgulamasına geç.",
+      "source": "https://www.mazdapublishers.com/book/gharbzadegi",
+      "contextSource": "https://www.penguinrandomhouse.com/books/159783/orientalism-by-edward-w-said/"
     },
     {
       "fromId": "me-arkoun",
       "toId": "me-soroush",
       "type": "karsilastirma",
-      "label": "Tematik karşılaştırma: Dinî bilginin tarihsel koşulları",
-      "source": ""
+      "label": "Arkoun’un İslam düşüncesini tarihsel koşulları içinde inceleme önerisini, Sürûş’un dinî bilginin diğer bilgi alanlarıyla birlikte değiştiği görüşüyle karşılaştır.",
+      "source": "https://www.jstage.jst.go.jp/article/ajames/11/0/11_KJ00004403701/_article/-char/en",
+      "contextSource": "https://doi.org/10.1177/01914537221101318"
     },
     {
       "fromId": "me-kindi",
@@ -2689,7 +2696,8 @@
       "toId": "me-shidyaq-leg-over-leg",
       "type": "karsilastirma",
       "label": "Paris deneyimini, Tahtâvî’nin gözlemleri ve Şidyâk’ın hicivli anlatısı üzerinden karşılaştır",
-      "source": "https://nyupress.org/9780814729373/leg-over-leg/"
+      "source": "https://nyupress.org/9780814729373/leg-over-leg/",
+      "contextSource": "https://saqibooks.com/books/saqi/an-imam-in-paris/"
     },
     {
       "fromId": "me-said",
@@ -2816,6 +2824,62 @@
       "label": "Kâtib Çelebi’nin Osmanlı ilim hayatındaki tartışmalara içeriden yönelttiği eleştiriden, Tahtâvî’nin Paris’te eğitim ve toplum hayatına dair gözlemlerine geç.",
       "source": "https://islamansiklopedisi.org.tr/mizanul-hak",
       "contextSource": "https://saqibooks.com/books/saqi/an-imam-in-paris/",
+      "type": "karsilastirma"
+    },
+    {
+      "fromId": "me-shidyaq-leg-over-leg",
+      "toId": "me-afghani",
+      "label": "Şidyâk’ın dil ve otoriteyi hicivle sorgulamasını, Efgānî’nin tabiatçılığa karşı yürüttüğü düşünsel polemikle karşılaştır.",
+      "source": "https://nyupress.org/9780814729373/leg-over-leg/",
+      "contextSource": "https://oup.silverchair-cdn.com/book-minimal/21273/chapter-minimal/180951524",
+      "type": "karsilastirma"
+    },
+    {
+      "fromId": "me-abduh",
+      "toId": "me-amin",
+      "label": "Abduh’un dinî düşünce ve eğitimde yenilenme arayışından, Kāsım Emîn’in kadınların eğitimi ve aile hayatıyla ilgili reform önerilerine geç.",
+      "source": "https://www.rep.routledge.com/articles/biographical/abduh-muhammad-1849-1905/v-1/sections/faith-and-reason",
+      "contextSource": "https://www.cambridge.org/core/journals/international-journal-of-middle-east-studies/article/other-legacy-of-qasim-amin-the-view-from-1908/C8815B083C949AC1AC9B2C943F1A33E8",
+      "type": "karsilastirma"
+    },
+    {
+      "fromId": "me-amin",
+      "toId": "me-teha",
+      "label": "Kāsım Emîn’in kadınların eğitimi üzerine önerilerini, Tâhâ Hüseyin’in eğitimin Mısır’ın kültürel geleceğindeki yeri üzerine düşünceleriyle birlikte oku.",
+      "source": "https://www.cambridge.org/core/journals/international-journal-of-middle-east-studies/article/other-legacy-of-qasim-amin-the-view-from-1908/C8815B083C949AC1AC9B2C943F1A33E8",
+      "contextSource": "https://history.hanover.edu/courses/excerpts/261hus.html",
+      "type": "karsilastirma"
+    },
+    {
+      "fromId": "me-teha",
+      "toId": "me-ali",
+      "label": "Tâhâ Hüseyin’in Avrupa ile kültürel ve eğitsel ortaklık arayışını, Celâl Âl-i Ahmed’in Batı’ya teknolojik ve kültürel bağımlılık eleştirisiyle karşılaştır.",
+      "source": "https://history.hanover.edu/courses/excerpts/261hus.html",
+      "contextSource": "https://www.mazdapublishers.com/book/gharbzadegi",
+      "type": "karsilastirma"
+    },
+    {
+      "fromId": "me-antun",
+      "toId": "me-ali",
+      "label": "Ferâh Antûn’un İbn Rüşd üzerinden bilim ve din arasındaki ilişkiyi tartışmasını, Celâl Âl-i Ahmed’in İran’da Batı’ya bağımlılık eleştirisiyle yan yana oku.",
+      "source": "https://brill.com/display/book/9789047441465/9789047441465_webready_content_text.pdf#page=87",
+      "contextSource": "https://www.mazdapublishers.com/book/gharbzadegi",
+      "type": "karsilastirma"
+    },
+    {
+      "fromId": "me-said",
+      "toId": "me-arkoun",
+      "label": "Said’in Doğu’yu tanımlayan söylemleri sorgulamasını, Arkoun’un İslam düşüncesinin kendi yorum geleneklerini tarihsel incelemeye açmasıyla karşılaştır.",
+      "source": "https://www.penguinrandomhouse.com/books/159783/orientalism-by-edward-w-said/",
+      "contextSource": "https://www.jstage.jst.go.jp/article/ajames/11/0/11_KJ00004403701/_article/-char/en",
+      "type": "karsilastirma"
+    },
+    {
+      "fromId": "me-soroush",
+      "toId": "me-satrapi-persepolis",
+      "label": "Sürûş’un devrim sonrası İran’da dinî bilginin nasıl değiştiğine ilişkin tartışmasından, Satrapi’nin devrim ve göçü gündelik hayat üzerinden anlatmasına geç.",
+      "source": "https://doi.org/10.1177/01914537221101318",
+      "contextSource": "https://www.bnu.fr/sites/default/files/media/2023-03/Dossier%20p%C3%A9dagogique%20ENSEIGNANT_comp.pdf#page=5",
       "type": "karsilastirma"
     }
   ],
