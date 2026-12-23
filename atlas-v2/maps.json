@@ -6571,6 +6571,13 @@
             "fe-add-4-45",
             "fe-add-4-46",
             "fe-add-4-47"
+          ],
+          "transitions": [
+            {"type":"karsilastirma","label":"Tao Te Ching’de zorlamadan eyleme fikrini, Zhuangzi’nin yerleşik yargıları ve bakış açılarını sorgulayan öyküleriyle birlikte oku."},
+            {"type":"karsilastirma","label":"Zhuangzi’de doğallığın özgür yaşamla ilişkisini, Huainanzi’nin kozmik düzen ile yönetimi birlikte ele alış biçimiyle karşılaştır."},
+            {"type":"karsilastirma","label":"Huainanzi’nin kozmoloji ve yönetim sentezinden, Tao Te Ching Yorumu’nun varlık ile yokluk arasındaki ilişkiyi nasıl açıkladığına geç."},
+            {"type":"karsilastirma","label":"Tao Te Ching Yorumu’nda yokluğun temel ilke olarak nasıl ele alındığına bak. Ardından Zhuangzi Yorumu’nda varlıkların kendiliğinden oluşuna odaklan."},
+            {"type":"karsilastirma","label":"Zhuangzi Yorumu’nun kendi doğasına uygun yaşam vurgusunu, Baopuzi’nin ölümsüzlük arayışına bağladığı simya ve uygulama anlayışıyla karşılaştır."}
           ]
         },
         {

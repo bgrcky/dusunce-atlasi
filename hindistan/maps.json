@@ -2552,6 +2552,13 @@
         "in-shankara",
         "in-ramanuja",
         "in-madhva"
+      ],
+      "transitions": [
+        {"type":"karsilastirma","label":"Bṛhadāraṇyaka’nın benlik üzerine diyaloglarını, Chāndogya’nın varoluş ile benlik arasındaki ilişkiyi öğretim sahneleriyle anlatma biçimiyle birlikte oku."},
+        {"type":"karsilastirma","label":"Chāndogya’nın benlik ve varoluş üzerine sorularından, Bhagavadgītā’nın bu arayışı görev, eylem ve adanmışlıkla ilişkilendirme biçimine geç."},
+        {"type":"karsilastirma","label":"Bhagavadgītā’nın bilgi ve eyleme verdiği yerden, Śaṅkara’nın Brahmasūtra Yorumu’nda kurtuluş için benlik ile Brahman’ın birliğini bilmeye verdiği yere geç."},
+        {"type":"karsilastirma","label":"Śaṅkara’nın ikiliksizlik yorumunu, Rāmānuja’nın bireyin ve dünyanın Brahman’la ilişkisini nitelikli ikiliksizlik üzerinden açıklamasıyla karşılaştır."},
+        {"type":"karsilastirma","label":"Rāmānuja’nın birlik içinde farklılığa verdiği yeri, Madhva’nın Tanrı, benlikler ve dünya arasındaki ayrımı koruyan yorumuyla karşılaştır."}
       ]
     },
     {
