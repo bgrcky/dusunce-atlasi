@@ -245,6 +245,9 @@
   .reading-route::backdrop{background:rgb(0 0 0 / 55%)}
   .reading-route-return{display:inline-flex;margin:0 0 12px;min-height:36px;padding:6px 10px}
   .reading-route-head{display:flex;justify-content:space-between;align-items:start;gap:12px}
+  .reading-route-intro{margin:12px 0 0;max-width:64ch;overflow-wrap:anywhere}
+  .reading-route-intro p{margin:0 0 8px;font:14px/1.5 system-ui,sans-serif}
+  .reading-route-start{max-width:100%;white-space:normal;text-align:left}
   .reading-route h2{margin:0;font:700 24px var(--font-display)}
   .reading-route-list{margin:14px 0 0;padding:4px;display:flex;gap:18px;overflow-x:auto;list-style:none}
   .reading-route-list li{flex:0 0 200px;position:relative;min-width:0}
@@ -926,7 +929,7 @@ const ROTALAR = [
   ]},
   { id:'bati', label:'Batı Düşüncesi', eserler: () => flat.map(f=>f.eser) },
   { id:'dogu', label:'Doğu Düşüncesi', eserler: () => dflat.map(f=>f.eser) },
-  { id:'iktidar', label:'İktidarın Tarihi', eserler:[
+  { id:'iktidar', label:'İktidarın Tarihi', question:"İktidar nasıl kurulur, neye dayanır ve gündelik hayatı nasıl biçimlendirir?", eserler:[
     "Devlet","Prens","Leviathan","Toplum Sözleşmesi","Komünist Manifesto","Hapishanenin Doğuşu"
   ], transitions: [
     {"type":"karsilastirma","label":"Platon’un adalet ve iyi yönetim üzerine kurduğu şehirden, Machiavelli’nin değişken koşullarda iktidarın nasıl korunacağı sorusuna geç."},
@@ -935,7 +938,7 @@ const ROTALAR = [
     {"type":"karsilastirma","label":"Toplum Sözleşmesi’nde siyasal meşruiyetin nasıl kurulduğu sorusundan, Komünist Manifesto’da mülkiyet ve sınıf ilişkilerinin siyasal düzeni nasıl biçimlendirdiği sorusuna geç."},
     {"type":"karsilastirma","label":"Manifesto’nun sınıf ve mülkiyet üzerinden açıkladığı iktidarı, Hapishanenin Doğuşu’nda gözetim, sınav ve gündelik disiplin üzerinden işleyen iktidarla karşılaştır."}
   ]},
-  { id:'iyi-yasam', label:'İyi Yaşam Rotası', eserler:[
+  { id:'iyi-yasam', label:'İyi Yaşam Rotası', question:"İyi bir yaşam alışkanlıklarla mı, yargılarımızla mı, yoksa verdiğimiz anlamla mı kurulur?", eserler:[
     "Nikomakhos'a Etik","El Kitabı","Kendime Düşünceler","Denemeler","Böyle Buyurdu Zerdüşt","İnsanın Anlam Arayışı"
   ], transitions: [
     {"type":"karsilastirma","label":"Erdemin alışkanlık ve pratik bilgelikle geliştiğini tartışan Aristoteles’ten, Epiktetos’un hangi yargıların ve seçimlerin bize bağlı olduğu sorusuna geç."},
@@ -944,7 +947,7 @@ const ROTALAR = [
     {"type":"karsilastirma","label":"Montaigne’in kendi yargılarını sorgulama alışkanlığından, Nietzsche’nin Zerdüşt aracılığıyla devralınan değerleri sorgulamasına geç."},
     {"type":"karsilastirma","label":"Nietzsche’nin değer yaratma sorunuyla Frankl’ın somut koşullar içinde anlam bulma ve sorumluluk üstlenme yaklaşımını birlikte oku."}
   ]},
-  { id:'modern-insan', label:'Modern İnsan Rotası', eserler:[
+  { id:'modern-insan', label:'Modern İnsan Rotası', question:"Toplumun beklentileri suçluluk, yabancılaşma ve özgürlük deneyimimizi nasıl şekillendirir?", eserler:[
     "roman:Suç ve Ceza","Ahlakın Soykütüğü","Uygarlığın Huzursuzluğu","roman:Dönüşüm","roman:Yabancı","Özgürlükten Kaçış"
   ], transitions: [
     {"type":"karsilastirma","label":"Suç ve Ceza’da Raskolnikov’un kendi eylemine kural dışı bir gerekçe bulma çabasından, Ahlakın Soykütüğü’nün suçluluk ve vicdanın hangi tarihsel koşullarda biçimlendiği sorusuna geç."},
@@ -999,7 +1002,7 @@ document.addEventListener('atlas-work-opened', event=>{
   };
 });
 
-function showReadingRoute(label, nodes, transitions = []){
+function showReadingRoute({label, question}, nodes, transitions = []){
   const dialog = document.getElementById('readingRoute');
   const list = dialog.querySelector('.reading-route-list');
   dialog.querySelector('h2').textContent = label;
@@ -1055,6 +1058,13 @@ function showReadingRoute(label, nodes, transitions = []){
     }
     return item;
   }));
+  const intro = dialog.querySelector('.reading-route-intro');
+  intro.hidden = !question;
+  intro.querySelector('p').textContent = question || '';
+  const start = intro.querySelector('button');
+  const firstStop = list.querySelector('.reading-route-stop');
+  start.textContent = 'Başla · ' + firstStop.querySelector('strong').textContent;
+  start.onclick = () => firstStop.click();
   dialog.scrollTop = 0;
   list.scrollLeft = 0;
   if(!dialog.open) dialog.showModal();
@@ -1103,7 +1113,7 @@ function applyRoute(route, btn){
     });
   }
   const nodes = keys.map(key=>document.querySelector('.node[data-eser="'+CSS.escape(key)+'"]')).filter(Boolean);
-  if(nodes.length) showReadingRoute(route.label, nodes, nodes.length === keys.length ? route.transitions : undefined);
+  if(nodes.length) showReadingRoute(route, nodes, nodes.length === keys.length ? route.transitions : undefined);
 }
 
 ROTALAR.forEach(route=>{
@@ -1285,6 +1295,10 @@ main();
   <div class="reading-route-head">
     <h2 id="readingRouteTitle"></h2>
     <form method="dialog"><button class="nav-btn" autofocus>Kapat</button></form>
+  </div>
+  <div class="reading-route-intro" hidden>
+    <p></p>
+    <button class="nav-btn reading-route-start" type="button"></button>
   </div>
   <ol class="reading-route-list"></ol>
 </dialog>

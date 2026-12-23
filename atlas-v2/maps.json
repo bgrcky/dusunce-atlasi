@@ -6549,6 +6549,7 @@
         {
           "id": "etik",
           "label": "Konfüçyüsçü Ahlak",
+          "question": "Kişi kendini nasıl yetiştirir ve bu çaba aileden yönetime nasıl yansır?",
           "records": [
             "fe-cn-lunyu",
             "fe-cn-mengzi",
@@ -6574,6 +6575,7 @@
         {
           "id": "dao",
           "label": "Taoizm ve Doğa",
+          "question": "Doğallık ve kendiliğindenlik, nasıl yaşayacağımıza ve nasıl yöneteceğimize dair ne söyler?",
           "records": [
             "fe-cn-daodejing",
             "fe-cn-zhuangzi",
@@ -6593,6 +6595,7 @@
         {
           "id": "budizm",
           "label": "Budizm ve Zihin",
+          "question": "Uyanış nasıl anlaşılır ve bu kavrayış gündelik pratikte nasıl sürdürülür?",
           "records": [
             "fe-add-4-49",
             "fe-add-4-50",
@@ -6622,6 +6625,7 @@
         {
           "id": "iktidar",
           "label": "Devlet ve İktidar",
+          "question": "Yönetim erdeme, yasaya veya halkın egemenliğine dayandığında ne değişir?",
           "records": [
             "fe-cn-lunyu",
             "fe-cn-mozi",
@@ -6647,6 +6651,7 @@
         {
           "id": "estetik",
           "label": "Sanat ve Estetik",
+          "question": "Bir hareketi, nesneyi ya da gündelik bir mekânı estetik bir deneyime dönüştüren nedir?",
           "records": [
             "fe-cn-zhuangzi",
             "fe-add-7-96",
@@ -6668,6 +6673,7 @@
         {
           "id": "modern",
           "label": "Modernleşme ve Kimlik",
+          "question": "Modernleşmeyle birlikte birey, yurttaş ve toplum kendini nasıl yeniden tanımlar?",
           "records": [
             "fe-add-9-132",
             "fe-add-9-138",
@@ -6697,6 +6703,7 @@
         {
           "id": "tibet",
           "label": "Tibet Budizmi",
+          "question": "Tibet Budizmi’nde etik, kavrayış ve meditasyon uyanış yolunda nasıl birleşir?",
           "records": [
             "fe-add-6-83",
             "fe-add-6-84",
@@ -6720,6 +6727,7 @@
         {
           "id": "vietnam",
           "label": "Vietnam Düşüncesi",
+          "question": "Vietnam’da manevi eğitimden yurttaşlığa uzanan tartışmalarda kişi ve toplum nasıl düşünülür?",
           "records": [
             "fe-add-6-80",
             "fe-add-6-81",
