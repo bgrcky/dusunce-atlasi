@@ -104,7 +104,7 @@ h = h.replace('</head>', () => styles.map(path => '<link rel="stylesheet" href="
 const script = path => '<script src="' + path + '"><' + '/script>';
 const payload = JSON.stringify({ map: m, western: raw.western }).replace(/</g,'\\u003c');
 h = h.replace('</body>', () => '<script id="fe-data" type="application/json">' + payload + '<' + '/script>' +
-  script('./parity.js?v=far-east-idea-links-1') + scripts.map(path => script(asset(path))).join('') +
+  script('./parity.js?v=far-east-idea-links-1') + scripts.map(path => script(path === 'features.js' ? '/features.js?v=atlas-idea-links-3' : asset(path))).join('') +
   script('./explore.js?v=' + version) + '</body>');
 document.open();document.write(h);document.close()})().catch(e=>{document.body.textContent='Harita yüklenemedi: '+e.message});
 </script></body></html>

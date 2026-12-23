@@ -17,7 +17,7 @@ h = h.replace(/<title>[\s\S]*?<\/title>/i, '<title>Düşünce Atlası — Orta D
 const script = path => '<script src="' + path + '"><' + '/script>';
 const payload = JSON.stringify({ map: m, western: raw.western }).replace(/</g,'\\u003c');
 h = h.replace('</body>', () => '<script id="fe-data" type="application/json">' + payload + '<' + '/script>' +
-  script('./parity.js?v=' + version + '-sources') + scripts.map(path => script(asset(path))).join('') +
+  script('./parity.js?v=' + version + '-sources') + scripts.map(path => script(path === 'features.js' ? '/features.js?v=atlas-idea-links-3' : asset(path))).join('') +
   script('/atlas-v2/explore.js?v=' + version) + '</body>');
 document.open();document.write(h);document.close()})().catch(e=>{document.body.textContent='Orta Doğu Atlası yüklenemedi: '+e.message});
 </script></body></html>
