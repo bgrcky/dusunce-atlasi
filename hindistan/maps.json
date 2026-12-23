@@ -2496,6 +2496,12 @@
         "in-anatta",
         "in-vast",
         "in-shankara"
+      ],
+      "transitions": [
+        {"type":"karsilastirma","label":"Bṛhadāraṇyaka’daki benliği bilme sorusunu, Chāndogya’da benliğin varoluşun temeliyle ilişkilendirildiği öğretim sahnelerinde izle."},
+        {"type":"karsilastirma","label":"Chāndogya’nın benliğin gerçekliğini araştıran diyaloglarını, Anattalakkhaṇa Sutta’nın beden ve zihinsel süreçleri kalıcı bir benlik saymayı sorgulayan çözümlemesiyle karşılaştır."},
+        {"type":"karsilastirma","label":"Anattalakkhaṇa Sutta’nın benlik sayılabilecek kalıcı bir unsur arayışından, Otuz Dize’nin deneyim ve bilişin nasıl oluştuğuna dair çözümlemesine geç."},
+        {"type":"karsilastirma","label":"Vasubandhu’nun bilişin oluşumuna odaklanan açıklamasını, Śaṅkara’nın benliği Brahman’dan ayrı görmeyen Upanişad yorumuyla karşılaştır."}
       ]
     },
     {
@@ -2509,6 +2515,13 @@
         "in-mmk",
         "in-shanti",
         "in-buddhadhamma"
+      ],
+      "transitions": [
+        {"type":"karsilastirma","label":"İlk söylemin orta yol anlayışını, Ācārāṅga Sūtra’nın münzevi yaşama ve canlılara zarar vermeme yükümlülüğüne verdiği yerle karşılaştır."},
+        {"type":"karsilastirma","label":"Ācārāṅga’nın davranışa dönük öğütlerinden, Tattvārthasūtra’nın bu yükümlülükleri Caynacı gerçeklik ve kurtuluş öğretisi içinde nasıl düzenlediğine geç."},
+        {"type":"karsilastirma","label":"Tattvārthasūtra’nın gerçeklik kategorilerini, Nāgārjuna’nın olayların bağımsız bir doğaya sahip olup olmadığını sorgulamasıyla karşılaştır."},
+        {"type":"karsilastirma","label":"Orta Yolun Temel Dizeleri’nde boşluğun nasıl temellendirildiğine bak. Ardından Śāntideva’da bu tür bir bilgeliğin şefkat ve sabırla nasıl birleştiğini izle."},
+        {"type":"karsilastirma","label":"Śāntideva’nın başkalarının iyiliğine adanan uygulamalarından, Ambedkar’ın Budist etiği eşitlik ve toplumsal adalet açısından yeniden okumasına geç."}
       ]
     },
     {
@@ -2523,6 +2536,14 @@
         "in-tantravarttika",
         "in-tattvopaplava",
         "in-gangesha"
+      ],
+      "transitions": [
+        {"type":"karsilastirma","label":"Nyāya Sūtra’nın güvenilir bilgiye hangi yollarla ulaşıldığı sorusunu, Padārthadharmasaṅgraha’nın bilginin konusu olan varlıkları sınıflandırmasıyla birlikte oku."},
+        {"type":"karsilastirma","label":"Vaiśeṣika’nın töz ve nitelik gibi kategorilerinden, Otuz Dize’nin deneyimde nesne ve özne ayrımının nasıl oluştuğunu inceleyen yaklaşımına geç."},
+        {"type":"karsilastirma","label":"Otuz Dize’nin deneyimin oluşumuna ilişkin açıklamasını, Dharmakīrti’nin algı ve çıkarımın güvenilirliğini nasıl sınadığıyla birlikte oku."},
+        {"type":"karsilastirma","label":"Dharmakīrti’nin algı ve çıkarıma verdiği yerden, Kumārila’nın Vedik sözün ritüel yükümlülükler konusunda nasıl bilgi verdiği sorusuna geç."},
+        {"type":"karsilastirma","label":"Tantravārttika’da metne dayanarak nasıl hüküm verildiğini incele. Ardından Tattvopaplavasimha’nın bilgi araçlarını tanımlamak için kullanılan ölçütleri nasıl sorguladığına bak."},
+        {"type":"karsilastirma","label":"Tattvopaplavasimha’nın bilgi araçlarına yönelttiği itirazları, Tattvacintāmaṇi’nin geçerli çıkarımın koşullarını ayrıntılandırmasıyla karşılaştır."}
       ]
     },
     {
@@ -2582,6 +2603,13 @@
         "in-guru",
         "in-majma",
         "in-sirrakbar"
+      ],
+      "transitions": [
+        {"type":"karsilastirma","label":"Bhagavadgītā’da adanmışlığın görev ve bilgiyle ilişkisini gördükten sonra, Śrībhāṣya’da bireyin adandığı ilkeyle bağının nasıl açıklandığına bak."},
+        {"type":"karsilastirma","label":"Śrībhāṣya’nın felsefi yorumuyla, Fawāʾid al-Fuʾād’ın manevi eğitimi sohbetler üzerinden aktarma biçimini karşılaştır."},
+        {"type":"karsilastirma","label":"Çiştî sohbetlerinde manevi eğitimin nasıl aktarıldığını, Guru Granth Sahib’de hatırlama ve hizmetin ilahi şiir yoluyla nasıl işlendiğiyle karşılaştır."},
+        {"type":"karsilastirma","label":"Guru Granth Sahib’de birlik fikrinin şiirle ifade edilişinden, Dârâ Şükûh’un farklı düşünce geleneklerinin kavramları arasında karşılıklar aramasına geç."},
+        {"type":"karsilastirma","label":"Macmaʿu’l-bahreyn’de kavramlar arasında kurulan karşılıkları, Sirr-i Ekber’de Upanişadların Farsçaya çevrilmesi sırasında ortaya çıkan yorum sorularıyla birlikte oku."}
       ]
     },
     {
@@ -2592,6 +2620,10 @@
         "in-rigveda",
         "in-natya",
         "in-abhinava"
+      ],
+      "transitions": [
+        {"type":"karsilastirma","label":"Ṛgveda’da şiir ve sesin ritüeldeki yerini, Nāṭyaśāstra’da söz, müzik ve hareketin seyirciye yönelik birlikte kullanımından ayırarak karşılaştır."},
+        {"type":"karsilastirma","label":"Nāṭyaśāstra’nın hangi sahne öğelerinin rasa uyandırdığına ilişkin açıklamasından, Abhinavabhāratī’nin seyircinin bu duyguyu nasıl deneyimlediği sorusuna geç."}
       ]
     },
     {
@@ -2605,6 +2637,13 @@
         "in-national",
         "in-caste",
         "in-constitution"
+      ],
+      "transitions": [
+        {"type":"karsilastirma","label":"Arthaśāstra’nın devlet idaresi ve diplomasiye bakışını, Aśoka Fermanları’nın hükümdarın topluluklar arası saygıya ilişkin sorumluluğunu nasıl ifade ettiğiyle karşılaştır."},
+        {"type":"karsilastirma","label":"Fermanların yöneticiye yüklediği ahlaki görevlerden, Gandhi’nin özyönetimde birey ve topluluğa yüklediği etik sorumluluğa geç."},
+        {"type":"karsilastirma","label":"Gandhi’nin özyönetimi gündelik yaşamla ilişkilendirmesini, Tagore’un örgütlü ulusçuluğun insan ilişkilerine etkisi hakkındaki eleştirisiyle birlikte oku."},
+        {"type":"karsilastirma","label":"Tagore’un ulus fikrine yönelttiği soruların ardından, Ambedkar’la birlikte bir toplumun kendi içindeki kast eşitsizliğine bak."},
+        {"type":"karsilastirma","label":"Kastın Yok Edilmesi’nin toplumsal hiyerarşi eleştirisini, anayasanın ayrımcılık yasağı ve eşit yurttaşlık hükümleriyle birlikte oku."}
       ]
     },
     {
@@ -2615,6 +2654,10 @@
         "in-purananuru",
         "in-tirukkural",
         "in-coverage-e-cilappatikaram"
+      ],
+      "transitions": [
+        {"type":"karsilastirma","label":"Puṟanāṉūṟu’da savaş, yas ve cömertliğin şiirle anlatılmasını, Tirukkuṟaḷ’ın erdem ve yönetim üzerine kısa öğütleriyle karşılaştır."},
+        {"type":"karsilastirma","label":"Tirukkuṟaḷ’ın yönetim ahlakına dair ilkelerinden, Cilappatikāram’da bir yargı haksızlığının ve adalet arayışının olaylar üzerinden anlatılmasına geç."}
       ]
     },
     {
@@ -2625,6 +2668,10 @@
         "in-ghalib-urdu",
         "in-iqbal-bang",
         "in-manto-toba"
+      ],
+      "transitions": [
+        {"type":"karsilastirma","label":"Gālib’in kayıp ve değişimi gazel ve mektupla anlatma biçiminden, İkbâl’in şiirde yurt ve topluluk fikrini farklı biçimlerde kurmasına geç."},
+        {"type":"karsilastirma","label":"İkbâl’in yurt ve topluluk imgelerini, Manto’nun Bölünme sonrasında sınır çizmenin ev ve aidiyet duygusuna ne yaptığına dair anlatısıyla karşılaştır."}
       ]
     }
   ],

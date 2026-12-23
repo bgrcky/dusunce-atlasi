@@ -6605,6 +6605,18 @@
             "fe-add-7-99",
             "fe-add-10-151",
             "fe-add-10-157"
+          ],
+          "transitions": [
+            {"type":"karsilastirma","label":"Lotus Sutra’da öğretinin dinleyene göre farklılaşmasını, Vimalakirti Sutra’da bir laik uygulayıcının diyaloglarla yerleşik ayrımları sorgulatmasıyla birlikte oku."},
+            {"type":"karsilastirma","label":"Vimalakirti Sutra’nın diyaloglarla açtığı ikilik sorunundan, Zhao Lun’un boşluk düşüncesini Çin düşünce diliyle tartışmasına geç."},
+            {"type":"karsilastirma","label":"Zhao Lun’un boşluğu açıklayan akıl yürütmelerini, Platform Sutra’nın ani uyanış ve zihnin doğası hakkındaki öğretim sahneleriyle karşılaştır."},
+            {"type":"karsilastirma","label":"Platform Sutra’da zihnin doğasına yönelen dikkatten, Altın Aslan’da biçim, madde ve parçaların karşılıklı ilişkisini görünür kılan benzetmeye geç."},
+            {"type":"karsilastirma","label":"Altın Aslan’ın kavrayışı bir örnekle açıklamasından, Zihni Geliştirmenin Sırları’nın uyanıştan sonra hangi eğitimin devam etmesi gerektiği sorusuna geç."},
+            {"type":"karsilastirma","label":"Jinul’un ani uyanışla aşamalı eğitimi birlikte ele alışını, Dōgen’in Zen pratiğiyle aydınlanmayı birbirinden koparmayan yaklaşımıyla karşılaştır."},
+            {"type":"karsilastirma","label":"Dōgen’in pratiğin aydınlanmayla ilişkisine verdiği önemle, Atiśa’nın farklı kapasitelere göre düzenlediği yol aşamalarını birlikte oku."},
+            {"type":"karsilastirma","label":"Aydınlanma Yolunun Lambası’nın kısa yol haritasında açılan aşamaları, Lamrim Chenmo’nun bunları daha kapsamlı bir eğitim düzeni içinde ele alışında izle."},
+            {"type":"karsilastirma","label":"Lamrim Chenmo’da boşluğun eğitim içindeki yerinden, Din ve Hiçlik’in boşluk düşüncesini modern nihilizm sorunuyla karşı karşıya getirmesine geç."},
+            {"type":"karsilastirma","label":"Din ve Hiçlik’in varoluşu sorgulayan dilinden, Farkındalık Mucizesi’nin aynı dikkat meselesini gündelik eylemler üzerinden düşündüren alıştırmalarına geç."}
           ]
         },
         {
@@ -6620,6 +6632,16 @@
             "fe-add-8-115",
             "fe-add-9-124",
             "fe-add-10-154"
+          ],
+          "transitions": [
+            {"type":"karsilastirma","label":"Konuşmalar’da aileden başlayarak genişleyen sorumluluğu, Mozi’nin ilgiyi yakınlık derecesine bağlamayan yaklaşımıyla karşılaştır."},
+            {"type":"karsilastirma","label":"Mozi’nin toplumsal yarara göre değerlendirdiği yönetimden, Lord Shang’ın Kitabı’nın yasalar ve teşvikler yoluyla davranışı nasıl yönlendirdiğine geç."},
+            {"type":"karsilastirma","label":"Lord Shang’ın Kitabı’ndaki yaptırım ve ödül düzenini, Han Feizi’nin yöneticinin görevlileri denetlemek için kullandığı yöntemlerle birlikte oku."},
+            {"type":"karsilastirma","label":"Han Feizi’nin iktidarı korumaya dönük yönetim tekniklerini, Chunqiu Fanlu’nun hükümdarlığı ahlak ve kozmik düzenle ilişkilendiren yorumuyla karşılaştır."},
+            {"type":"karsilastirma","label":"Chunqiu Fanlu’nun hükümdarlığı geniş bir düzenle ilişkilendirmesinden, Şafağı Beklemek’in hükümdar yetkisini kamusal yarar üzerinden sorgulamasına geç."},
+            {"type":"karsilastirma","label":"Şafağı Beklemek’teki yetki ve kamusal yarar sorununu, Halkı Yönetmek Üzerine Öğütler’de yerel idarenin günlük adalet ve refah görevleri üzerinden izle."},
+            {"type":"karsilastirma","label":"Yerel görevlilerin halka karşı yükümlülüklerinden, Halkın Üç İlkesi’nin halk egemenliği ve geçim meselelerini siyasal programa dönüştürmesine geç."},
+            {"type":"karsilastirma","label":"Halkın Üç İlkesi’nin ulus ölçeğindeki siyasal programını, Dünya Tarihinin Yapısı’nın siyasal ve ekonomik düzeni mübadele biçimleri üzerinden dünya ölçeğinde okumasıyla karşılaştır."}
           ]
         },
         {
@@ -6633,6 +6655,14 @@
             "fe-add-9-137",
             "fe-add-10-150",
             "fe-add-10-149"
+          ],
+          "transitions": [
+            {"type":"karsilastirma","label":"Zhuangzi’de becerinin katı kurallara indirgenemediğini gösteren öykülerden, Çiçeğin Aktarımı’nda oyuncunun ustalığı nasıl edinip seyirciye hissettirdiğine geç."},
+            {"type":"karsilastirma","label":"Nō sahnesinde hareket ve zamanlamanın etkisinden, Çay Kitabı’nda gündelik bir buluşmanın araçlar, mekân ve davranışlarla estetik bir deneyime dönüşmesine geç."},
+            {"type":"karsilastirma","label":"Çay Kitabı’nın sade gündelik düzenini, Iki’nin Yapısı’nın kent hayatında belirli tavır ve ilişkilerden doğan estetik duyarlılığı çözümlemesiyle karşılaştır."},
+            {"type":"karsilastirma","label":"Iki’nin Yapısı’nda bir tavrı estetik kılan öğeleri izledikten sonra, Gölgelerin Övgüsü’nde mekânın duyusal etkisini değiştiren ışığa ve malzemeye bak."},
+            {"type":"karsilastirma","label":"Gölgelerin Övgüsü’nde belirsiz ışığın bir mekânı algılama biçimini değiştirmesini, Çin Sanatının Ruhu’nun sanat ile doğa arasındaki ilişkiye verdiği yerle karşılaştır."},
+            {"type":"karsilastirma","label":"Çin Sanatının Ruhu’nun felsefi kavramlarla açıkladığı estetik tercihleri, Güzelliğin Yolu’nun toplumsal yaşam ve tarihsel değişim içinde nasıl ele aldığıyla birlikte oku."}
           ]
         },
         {
@@ -6650,6 +6680,18 @@
             "fe-add-9-126",
             "fe-add-10-156",
             "fe-add-10-153"
+          ],
+          "transitions": [
+            {"type":"karsilastirma","label":"Eğitimin bireysel bağımsızlığa nasıl katkı sağladığı sorusundan, Üç Sarhoşun Söyleşisi’nin savaş ve demokrasi hakkındaki karşıt görüşleri sahnelemesine geç."},
+            {"type":"karsilastirma","label":"Üç Sarhoşun Söyleşisi’ndeki siyasal seçeneklerin ardından, Yeni Yurttaş’ta bu tartışmalarda söz ve sorumluluk alacak yurttaşın nasıl yetişeceğine bak."},
+            {"type":"karsilastirma","label":"Yeni Yurttaş’ın kamusal sorumluluk çağrısını, Kadınların Kurtuluşu Üzerine’nin kamusal hayata katılımı sınırlayan ekonomik ve siyasal bağımlılıkları sorgulamasıyla birlikte oku."},
+            {"type":"karsilastirma","label":"Kadınların Kurtuluşu Üzerine’nin özgürleşmeyi hiyerarşiler üzerinden tartışmasını, Donggyeong Daejeon’un insanın manevi konumunu göksel ilkeyle ilişkilendirmesiyle karşılaştır."},
+            {"type":"karsilastirma","label":"Donggyeong Daejeon’un manevi öğretisinden, Kore’nin Acı Tarihi’nin egemenlik kaybını tarihsel anlatı ve millî bilinç üzerinden işlemesine geç."},
+            {"type":"karsilastirma","label":"Kore’nin Acı Tarihi’nde topluluğun geçmişini anlatma sorunundan, İyinin Araştırılması’nda benlik ve ahlaki bilginin deneyimden nasıl hareketle düşünüldüğüne geç."},
+            {"type":"karsilastirma","label":"İyinin Araştırılması’nın deneyimi başlangıç almasını, Doğu ve Batı Kültürleri’nin farklı toplumları yaşam yönelimleri üzerinden karşılaştırmasıyla birlikte oku."},
+            {"type":"karsilastirma","label":"Doğu ve Batı Kültürleri’nin toplumları ayırt etmek için kullandığı yönelimler yerine, Çelişki Üzerine’nin değişimi açıklamak için bir durumdaki karşıt eğilimleri nasıl incelediğine bak."},
+            {"type":"karsilastirma","label":"Çelişki Üzerine’nin diyalektik çözümlemesinden, Fenomenoloji ve Diyalektik Materyalizm’in yaşanan deneyim ile maddi tarih koşullarını nasıl birlikte düşündüğüne geç."},
+            {"type":"karsilastirma","label":"Deneyimin tarihsel koşulları sorusunu, Asya Bir Yöntem Olarak’ın düşüncenin coğrafi konumunu ve Batı’yı ölçü alma alışkanlığını sorgulamasıyla genişlet."}
           ]
         },
         {
@@ -6664,6 +6706,15 @@
             "fe-add-7-100",
             "fe-add-9-147",
             "fe-add-10-159"
+          ],
+          "transitions": [
+            {"type":"karsilastirma","label":"Atiśa’nın farklı manevi kapasitelere göre düzenlediği yolu, Kurtuluşun Mücevher Süsü’nün Mahayana uygulamalarını aşamalı biçimde açıklamasıyla birlikte oku."},
+            {"type":"karsilastirma","label":"Kurtuluşun Mücevher Süsü’nün uygulama düzeninden, Üç Yemin’in farklı bağlanma biçimlerinin aynı uygulayıcının hayatında nasıl birleşebileceği sorusuna geç."},
+            {"type":"karsilastirma","label":"Üç Yemin’deki etik yükümlülüklerden, Yedi Hazine’nin Dzogchen’de görüş ve uygulamanın ilişkisine dair açıklamalarına geç."},
+            {"type":"karsilastirma","label":"Yedi Hazine’deki Dzogchen yaklaşımını, Lamrim Chenmo’nun kavrayış ve pratiği aşamalı bir eğitim düzeninde konumlandırmasıyla karşılaştır."},
+            {"type":"karsilastirma","label":"Lamrim Chenmo’da yaşam boyunca geliştirilen pratiklerden, Tibet Ölüler Kitabı’nda ölümle yeniden doğuş arasındaki geçiş için verilen rehberliğe geç."},
+            {"type":"karsilastirma","label":"Tibet Ölüler Kitabı’nın geçiş anında neyin tanınacağına ilişkin rehberliğini, Kesinliğin Feneri’nin akıl yürütme ve meditasyonla kesin kavrayışa nasıl varılacağını tartışmasıyla karşılaştır."},
+            {"type":"karsilastirma","label":"Kesinliğin Feneri’nde Budist uygulama içinde ele alınan kavrayıştan, Yeni Binyıl İçin Etik’te farklı inançlardan insanların paylaşabileceği merhamet ve sorumluluk anlayışına geç."}
           ]
         },
         {
@@ -6679,6 +6730,16 @@
             "fe-add-9-145",
             "fe-add-10-156",
             "fe-add-10-157"
+          ],
+          "transitions": [
+            {"type":"karsilastirma","label":"Khóa Hư Lục’ta manevi eğitimin tövbe ve meditasyonla düzenlenmesini, Tuệ Trung’un şiir ve konuşmalarında yerleşik ikilikleri sorgulamasıyla birlikte oku."},
+            {"type":"karsilastirma","label":"Bir laik ustanın sözlerinin ve şiirlerinin aktarılmasından, Thiền Uyển Tập Anh’ın ustaların yaşamları ve silsileleri üzerinden bir geleneğin hafızasını kurmasına geç."},
+            {"type":"karsilastirma","label":"Thiền Uyển Tập Anh’ın kişileri ve öğretim bağlarını düzenleyişini, Vân Đài Loại Ngữ’nün doğa ve toplum bilgisini konulara ayırmasıyla karşılaştır."},
+            {"type":"karsilastirma","label":"Vân Đài Loại Ngữ’de klasik bilginin sınıflandırılmasından, Trúc Lâm Tông Chỉ Nguyên Thanh’da farklı geleneklerin kavramlarının aynı diyalog içinde yorumlanmasına geç."},
+            {"type":"karsilastirma","label":"Dinî ve felsefi kavramlar arasında kurulan diyalogdan, Ahlak Konuşmaları’nın toplumsal ahlakı yurttaşlık ve reform üzerinden tartışmasına geç."},
+            {"type":"karsilastirma","label":"Ahlak Konuşmaları’nın yurttaşa ve reforma yönelen sorularını, Devrimci Yol’un bağımsızlık için siyasal eğitim ve örgütlenmeyi nasıl ele aldığıyla karşılaştır."},
+            {"type":"karsilastirma","label":"Devrimci Yol’da kolektif eylemin nasıl örgütleneceği sorusundan, Fenomenoloji ve Diyalektik Materyalizm’de deneyimin maddi tarih koşullarıyla nasıl ilişkilendirildiğine geç."},
+            {"type":"karsilastirma","label":"Fenomenoloji ve Diyalektik Materyalizm’in deneyimi felsefi ve tarihsel düzlemde ele almasını, Farkındalık Mucizesi’nin dikkati gündelik eylemlerde geliştiren pratiğiyle karşılaştır."}
           ]
         }
       ]
