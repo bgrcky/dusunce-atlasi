@@ -6559,6 +6559,16 @@
             "fe-add-7-87",
             "fe-add-7-89",
             "fe-add-8-115"
+          ],
+          "transitions": [
+            {"type":"karsilastirma","label":"Konuşmalar’da ritüel ve örnek davranışla yetişen erdemin, Mengzi’de insandaki ahlaki eğilimlerin geliştirilmesiyle nasıl ilişkilendirildiğini izle."},
+            {"type":"karsilastirma","label":"Mengzi’nin ahlaki başlangıçların insanda bulunduğu görüşünü, Xunzi’nin eğilimleri eğitim ve ritüelle dönüştürme vurgusuyla karşılaştır."},
+            {"type":"karsilastirma","label":"Xunzi’nin eğitim ve ritüelin kişiyi nasıl biçimlendirdiği sorusundan, Daxue’nin kişisel gelişimi aile ve devlet düzenine bağlayan aşamalarına geç."},
+            {"type":"karsilastirma","label":"Daxue’de kişinin kendini yetiştirmesinden kamusal düzene uzanan çizgiyi, Zhongyong’un içtenlik ve davranışta ölçüyü koruma vurgusuyla birlikte oku."},
+            {"type":"yorum","label":"Zhongyong’u okuduktan sonra Zhu Xi’nin Dört Kitap Yorumları’nda bu metni Daxue, Konuşmalar ve Mengzi ile birlikte nasıl ele aldığına bak."},
+            {"type":"karsilastirma","label":"Zhu Xi’nin klasikler üzerinden yürüttüğü ilke araştırmasını, Wang Yangming’in ahlaki bilginin eylemden ayrılamayacağı görüşüyle karşılaştır."},
+            {"type":"karsilastirma","label":"Wang Yangming’in bilgiyle eylemi bir arada düşünmesini, Yi Hwang’ın ahlaki dikkati ve öz eğitimi diyagramlar aracılığıyla öğretmesiyle karşılaştır."},
+            {"type":"karsilastirma","label":"Bilgeliğin On Diyagramı’ndaki öz eğitimden, Halkı Yönetmek Üzerine Öğütler’de yöneticinin dürüstlük, adalet ve halkın refahına ilişkin somut görevlerine geç."}
           ]
         },
         {

@@ -2539,6 +2539,16 @@
         "in-buddhadhamma",
         "in-development",
         "in-gender"
+      ],
+      "transitions": [
+        {"type":"karsilastirma","label":"Phule’nin kast ayrıcalığı eleştirisini, Tarabai Shinde’nin kadınlar ve erkekler için farklı ahlaki ölçüler uygulanmasına yönelttiği itirazla birlikte oku."},
+        {"type":"karsilastirma","label":"Shinde’nin ahlaki çifte standart eleştirisinden, Ramabai’nin yüksek kasttan kadınlar için evlilik, eğitim ve dulluğun getirdiği somut kısıtları incelemesine geç."},
+        {"type":"karsilastirma","label":"Ramabai’nin kadınların gündelik hayatındaki kısıtları görünür kılması, Gandhi’nin özyönetimin gündelik hayatta nasıl yaşandığı sorusunu kimin özgürleşebildiği açısından yeniden sorduruyor."},
+        {"type":"karsilastirma","label":"Gandhi’nin özyönetim anlayışını, Ambedkar’ın toplumsal eşitliğin önündeki kast hiyerarşisini hedef alan eleştirisiyle karşılaştır."},
+        {"type":"karsilastirma","label":"Ambedkar’ın kastı ayakta tutan toplumsal ve dinî otoriteye yönelik eleştirisinden, anayasanın eşit yurttaşlık ve ayrımcılık yasağı için kurduğu hukuki çerçeveye geç."},
+        {"type":"karsilastirma","label":"Anayasanın eşitliği haklar ve kurumlarla güvenceye alma yaklaşımını, Ambedkar’ın Budist öğretiyi etik bir topluluk ve toplumsal adalet açısından yorumlamasıyla birlikte oku."},
+        {"type":"karsilastirma","label":"Ambedkar’ın adil bir topluluğun etik temelleri sorusundan, Sen’in kalkınmayı insanların gerçekte neleri yapabildiğine ve hangi seçeneklere sahip olduğuna bakarak değerlendirmesine geç."},
+        {"type":"karsilastirma","label":"Sen’in gerçek seçeneklere odaklanan özgürlük anlayışını, Menon’un aile ve hukukta cinsiyet düzeninin bu seçenekleri nasıl biçimlendirdiğine dair sorularıyla birlikte oku."}
       ]
     },
     {
