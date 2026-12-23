@@ -949,7 +949,7 @@ function focusOnNode(node){
 
 let routeReturn = null;
 let openingRouteWork = false;
-document.addEventListener('click', event=>{
+window.addEventListener('click', event=>{
   if(!openingRouteWork && event.target.closest('#map .node .t')) routeReturn = null;
 }, true);
 document.addEventListener('atlas-work-opened', event=>{
