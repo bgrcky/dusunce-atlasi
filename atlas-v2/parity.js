@@ -48,7 +48,18 @@
   ];
   const links = [
     ...map.links.map(({from, to, label}) => [from, to, label, types[label]]),
-    ...newLinks
+    ...newLinks,
+    ["fe-cn-yijing","fe-add-3-36","Değişimler Kitabı’nın kozmik değişim örüntülerini, Huainanzi’nin kozmik düzeni yönetimle ilişkilendiren yaklaşımıyla karşılaştır.","karsilastirma"],
+    ["fe-cn-lunyu","fe-cn-mozi","Konuşmalar’daki aile ve ritüel sorumluluklarını Mozi’nin ayrım gözetmeyen ilgi anlayışıyla karşılaştır.","karsilastirma"],
+    ["fe-cn-yijing","fe-add-3-39","Değişimler Kitabı’nın kehanet geleneğindeki rolünü, Lunheng’in kehanet ve alamet açıklamalarına yönelttiği eleştirilerle birlikte oku.","karsilastirma"],
+    ["fe-add-4-49","fe-add-4-50","Lotus Sutra’nın farklı öğretim yollarına verdiği yeri, Vimalakirti Sutra’nın bir laik uygulayıcı üzerinden sunduğu bilgelik anlayışıyla karşılaştır.","karsilastirma"],
+    ["fe-add-5-52","fe-add-6-79","Platform Sutra’da öne çıkan ani uyanışı, Zihni Geliştirmenin Sırları’nda uyanış sonrasında süren aşamalı eğitimle birlikte oku.","karsilastirma"],
+    ["fe-add-5-52","fe-add-6-72","Platform Sutra ani uyanışa vurgu yapar. Shōbōgenzō, Zen pratiği ile aydınlanmanın nasıl birlikte düşünülebileceğini ele alır.","karsilastirma"],
+    ["fe-add-6-80","fe-add-10-157","Khóa Hư Lục’taki tövbe ve meditasyon öğütlerini, Farkındalık Mucizesi’nin gündelik dikkat alıştırmalarıyla karşılaştır.","karsilastirma"],
+    ["fe-add-8-102","fe-add-8-115","Şafağı Beklemek hükümdarın yetkisini sorgular. Halkı Yönetmek Üzerine Öğütler adalet ve kamu yararını yerel yöneticinin görevleri üzerinden ele alır.","karsilastirma"],
+    ["fe-add-9-130","fe-add-9-132","Kadınların Kurtuluşu Üzerine toplumsal bağımlılığın koşullarını inceler. Eğitim Üzerine Teşvik bireysel bağımsızlıkta eğitime yer verir.","karsilastirma"],
+    ["fe-add-9-142","fe-add-9-133","Donggyeong Daejeon’un göksel ilkeyi manevi yaşamla ilişkilendirme biçimini, İyinin Araştırılması’nın ahlakı deneyim üzerinden düşünme biçimiyle karşılaştır.","karsilastirma"],
+    ["fe-add-9-133","fe-add-10-156","İyinin Araştırılması saf deneyimden yola çıkar. Fenomenoloji ve Diyalektik Materyalizm deneyimi materyalist tarih anlayışıyla ilişkilendirir.","karsilastirma"]
   ].map(([from, to, label, type, source]) => [key(byId.get(from)), key(byId.get(to)), label, type, null, source]);
   const ideas = map.routes.map(route => ({
     label: route.label,

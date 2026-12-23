@@ -29,7 +29,12 @@
     ["Özgürlükten Kaçış","İnsanın Anlam Arayışı","modern bireyin kaygısı → özgürlük, sorumluluk ve anlam","karsilastirma","orta"],
     ["Düşlerin Yorumu","Özgürlükten Kaçış","psikanalitik bilinçdışı → toplumsal karakter ve özgürlük psikolojisi","dogrudan_etki","yüksek"],
     ["Amerika'da Demokrasi","Özgürlük Üzerine","çoğunluk baskısı problemi → bireysellik ve özgürlük savunusu","dogrudan_etki","yüksek"],
-    ["İtiraflar","Summa Theologica","Hristiyan içsellik ve irade → skolastik teolojik sentez","gelenek_devami","yüksek"]
+    ["İtiraflar","Summa Theologica","Hristiyan içsellik ve irade → skolastik teolojik sentez","gelenek_devami","yüksek"],
+    ["Varlık ve Zaman","Sisifos Söyleni","Heidegger’de sonluluğun varoluşu nasıl açtığını, Camus’de ölüm bilincinin yaşamın anlamı sorusunu nasıl keskinleştirdiğiyle karşılaştır.","karsilastirma","orta"],
+    ["Totalitarizmin Kaynakları","Hapishanenin Doğuşu","Arendt’in totaliter tahakküm incelemesini, Foucault’nun gözetim ve disiplinin gündelik kurumlarda nasıl işlediğine dair çözümlemesiyle karşılaştır.","karsilastirma","orta"],
+    ["Devlet","Bir Adalet Teorisi","Platon adil kenti işlevler arasındaki düzenle, Rawls ise toplumun temel kurumlarını düzenleyen adalet ilkeleriyle inceler.","karsilastirma","orta"],
+    ["Düşlerin Yorumu","Hızlı ve Yavaş Düşünme","Freud’un bilinçdışı arzular kavramını, Kahneman’ın hızlı ve otomatik yargılar için kullandığı bilişsel açıklamayla karşılaştır.","karsilastirma","orta"],
+    ["Hapishanenin Doğuşu","Görme Biçimleri","Foucault için görünürlük bir gözetim aracıdır. Berger, kimin baktığı ve kimin bakılan kişi olduğu üzerinden görsel temsilin iktidarını sorgular.","karsilastirma","orta"]
   ],
   "removedEdges": [
     {"from":"Deliliğe Övgü","to":"Prens","reason":"Kronolojik ve Rönesans bağlamı ortak olsa da mevcut grafik için yeterince güçlü doğrudan etki, cevap veya kavramsal zorunluluk göstermiyor; rota üretirken yanıltıcı bir köprü oluşturuyordu."}

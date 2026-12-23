@@ -2805,6 +2805,13 @@
       "toId": "in-manto-toba",
       "type": "karsilastirma",
       "label": "İkbal’in şiirlerinde yurt ve topluluk fikrinden Manto’nun yeni sınırların yarattığı kopuş anlatısına"
-    }
+    },
+    {"fromId":"in-dhamma","toId":"in-dhammacakka","type":"karsilastirma","label":"Dhammapada’nın dikkat ve davranış öğütlerini, ilk söylemin orta yol ve acının sona ermesi üzerine kurduğu çerçeveyle birlikte oku.","source":""},
+    {"fromId":"in-dhamma","toId":"in-ashoka","type":"karsilastirma","label":"Dhammapada kişisel davranışa seslenir. Aśoka Fermanları, topluluklar arası saygıyı ve ahlaki sorumluluğu yönetim diliyle ifade eder.","source":""},
+    {"fromId":"in-gita","toId":"in-yoga","type":"karsilastirma","label":"Bhagavadgītā’nın eylem, görev ve bağlılık anlayışını, Yoga Sūtra’nın zihni eğitmek için tarif ettiği uygulamayla karşılaştır.","source":""},
+    {"fromId":"in-mmk","toId":"in-shanti","type":"karsilastirma","label":"Orta Yolun Temel Dizeleri’nin boşluk çözümlemesini, Bodhisattvanın Yaşam Yolu’nda bilgeliğin şefkat pratiğiyle nasıl birleştiğiyle birlikte oku.","source":""},
+    {"fromId":"in-fawaid","toId":"in-guru","type":"karsilastirma","label":"Çiştî sohbet kayıtlarının manevi eğitimi aktarma biçimini, Guru Granth Sahib’in ilahi şiir aracılığıyla hatırlama ve hizmeti işlemesiyle karşılaştır.","source":""},
+    {"fromId":"in-ramabai","toId":"in-gender","type":"karsilastirma","label":"Ramabai’nin evlilik, eğitim ve dulluk üzerine eleştirisini, Seeing Like a Feminist’in aile ve yurttaşlıkta cinsiyet düzenini sorgulamasıyla birlikte oku.","source":""},
+    {"fromId":"in-hind","toId":"in-national","type":"karsilastirma","label":"Gandhi’nin özyönetimi etik bir pratik olarak ele alışını, Tagore’un örgütlü ulusçuluğun insan ilişkileri üzerindeki etkisine dair eleştirisiyle karşılaştır.","source":""}
   ]
 }
