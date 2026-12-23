@@ -243,6 +243,7 @@
   #m2App .civilizations a{display:grid;place-items:center;box-sizing:border-box;width:100%;min-width:0;min-height:38px;padding:4px 2px;font-size:clamp(10px,3.4vw,14px);line-height:1.2;text-align:center;white-space:nowrap}
   .reading-route{box-sizing:border-box;width:min(960px,94vw);max-height:85dvh;padding:20px;color:var(--text);background:var(--bg);border:1px solid var(--gold);border-radius:12px}
   .reading-route::backdrop{background:rgb(0 0 0 / 55%)}
+  .reading-route-return{display:inline-flex;margin:0 0 12px;min-height:36px;padding:6px 10px}
   .reading-route-head{display:flex;justify-content:space-between;align-items:start;gap:12px}
   .reading-route h2{margin:0;font:700 24px var(--font-display)}
   .reading-route-list{margin:14px 0 0;padding:4px;display:flex;gap:18px;overflow-x:auto;list-style:none}
@@ -946,6 +947,40 @@ function focusOnNode(node){
   });
 }
 
+let routeReturn = null;
+let openingRouteWork = false;
+window.addEventListener('click', event=>{
+  if(!openingRouteWork && event.target.closest('#map .node .t')) routeReturn = null;
+}, true);
+document.addEventListener('atlas-work-opened', event=>{
+  if(!routeReturn) return;
+  const {panel} = event.detail;
+  const close = panel.querySelector('.v5-close');
+  if(!close) return;
+  const back = document.createElement('button');
+  back.type = 'button';
+  back.className = 'nav-btn reading-route-return';
+  back.textContent = '← Rotaya dön';
+  close.after(back);
+  const origin = routeReturn;
+  const observer = new MutationObserver(()=>{
+    if(panel.classList.contains('open') && back.isConnected) return;
+    observer.disconnect();
+    if(routeReturn === origin && !panel.classList.contains('open')) routeReturn = null;
+  });
+  observer.observe(panel,{attributes:true,attributeFilter:['class'],childList:true});
+  back.onclick = ()=>{
+    routeReturn = null;
+    observer.disconnect();
+    close.click();
+    origin.dialog.showModal();
+    origin.dialog.scrollTop = origin.top;
+    origin.list.scrollLeft = origin.left;
+    origin.stop.focus({preventScroll:true});
+    origin.stop.scrollIntoView({block:'nearest',inline:'nearest'});
+  };
+});
+
 function showReadingRoute(label, nodes, transitions = []){
   const dialog = document.getElementById('readingRoute');
   const list = dialog.querySelector('.reading-route-list');
@@ -964,11 +999,14 @@ function showReadingRoute(label, nodes, transitions = []){
     author.textContent = node.querySelector('.s').textContent;
     stop.append(number, title, author);
     stop.addEventListener('click', ()=>{
+      routeReturn = {dialog,list,stop,top:dialog.scrollTop,left:list.scrollLeft};
       dialog.close();
       if(!document.body.classList.contains('m2-active') || document.body.classList.contains('m2-desktop-mode')){
         focusOnNode(node);
       }
-      node.querySelector('.t').click();
+      openingRouteWork = true;
+      try { node.querySelector('.t').click(); }
+      finally { openingRouteWork = false; }
     });
     item.append(stop);
     const transition = transitions[index];
